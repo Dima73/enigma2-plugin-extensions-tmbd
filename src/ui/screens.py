@@ -73,6 +73,7 @@ JS_RUNTIMES = (("deno", "deno"), ("node", "node"), ("bun", "bun"), ("quickjs", "
 MOVIE = "movie"
 TV = "tv"
 PERSON = "person"
+PIC_BATCH_MS = 60  # decoded pictures are shown together after this time (one redraw)
 CAST_SLOTS = 7
 THUMB_SLOTS = 9
 
@@ -544,6 +545,10 @@ class TmdbBase(Screen, HelpableScreen):
 		self.delay_timer = eTimer()
 		self.delay_timer.callback.append(self.run_delayed)
 		self.delayed = None
+		# decoded pictures are put on the screen together: one redraw instead of one per picture
+		self.pic_queue = {}
+		self.pic_timer = eTimer()
+		self.pic_timer.callback.append(self.flush_pics)
 		self.resolving = False
 		self.onClose.append(self.mark_closed)
 		if not isdir(TEMP_DIR):
@@ -610,6 +615,8 @@ class TmdbBase(Screen, HelpableScreen):
 	def mark_closed(self):
 		self.alive = False
 		self.delay_timer.stop()
+		self.pic_timer.stop()
+		self.pic_queue = {}
 		self.picloads = {}
 
 	# ---------------------------------------------------------------- async
@@ -648,7 +655,7 @@ class TmdbBase(Screen, HelpableScreen):
 		if not path or not exists(path):
 			path = fallback
 		if not path or not exists(path):
-			self[widget].hide()
+			self.queue_pic(widget, None)
 			return
 		loader = self.picloads.get(widget)
 		if loader is None:
@@ -665,6 +672,26 @@ class TmdbBase(Screen, HelpableScreen):
 			return
 		ptr = loader.getData()
 		if ptr is not None:
+			self.queue_pic(widget, ptr)
+
+	def queue_pic(self, widget, ptr):
+		"""Collect the decoded pictures (None: hide the widget) for PIC_BATCH_MS and show them
+		in one go: every single change of a picture is a redraw of the screen, and with large
+		transparent layers several redraws per key look like a shutter."""
+		self.pic_queue[widget] = ptr
+		if not self.pic_timer.isActive():
+			self.pic_timer.start(PIC_BATCH_MS, True)
+
+	def flush_pics(self):
+		queue, self.pic_queue = self.pic_queue, {}
+		if not getattr(self, "alive", False):
+			return
+		for widget, ptr in queue.items():
+			if not self.has_widget(widget):
+				continue
+			if ptr is None:
+				self[widget].hide()
+				continue
 			try:
 				self[widget].instance.setPixmap(ptr.__deref__())
 			except AttributeError:
