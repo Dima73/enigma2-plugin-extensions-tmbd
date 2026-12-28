@@ -185,6 +185,7 @@ config.plugins.tmbd.backdropQuality = ConfigSelection(default="1280x720", choice
 config.plugins.tmbd.adult = ConfigYesNo(default=False)
 config.plugins.tmbd.cert = ConfigYesNo(default=False)
 config.plugins.tmbd.apiKey = ConfigText(default="intern", fixed_size=False)
+config.plugins.tmbd.screen_style = ConfigSelection(default="new", choices=[("new", _("TMDB (cast, trailers, images...)")), ("classic", _("classic TMBD"))])
 
 try:
 	screenWidth = getDesktop(0).size().width()
@@ -290,14 +291,14 @@ def showServiceInformations2(self, profile=False):
 				eventname = cutName(epg_name)
 				if config.plugins.tmbd.menu_profile.value == "0":
 					if config.plugins.tmbd.profile.value == "0":
-						self.session.open(TMBD, eventname)
+						self.session.open(TMBDScreen, eventname)
 					else:
 						self.session.open(KinoRu, eventname)
 				else:
 					if profile:
 						self.session.open(KinoRu, eventname)
 					else:
-						self.session.open(TMBD, eventname)
+						self.session.open(TMBDScreen, eventname)
 		except:
 			pass
 		self.close()
@@ -357,7 +358,7 @@ class TMBDEPGSelection(EPGSelection):
 			eventname = cutName(name)
 		if self.openPlugin:
 			if config.plugins.tmbd.profile.value == "0":
-				self.session.open(TMBD, eventname)
+				self.session.open(TMBDScreen, eventname)
 			else:
 				self.session.open(KinoRu, eventname)
 		else:
@@ -366,6 +367,20 @@ class TMBDEPGSelection(EPGSelection):
 
 testOK = None
 movie2 = ""
+
+
+def TMBDScreen(session, eventName="", callbackNeeded=False, movielist=False):  # noqa: N802 - used like a screen class
+	"""themoviedb.org search: the TMDB screens (as in the TMDB plugin of OpenATV), or the
+	classic TMBD screen. The movie list keeps the classic one: it saves the poster and the
+	info for the poster preview."""
+	if movielist or callbackNeeded or config.plugins.tmbd.screen_style.value == "classic":
+		return TMBD(session, eventName, callbackNeeded, movielist)
+	try:
+		from .ui.screens import TmdbScreen
+	except Exception as err:  # python3-requests missing
+		print("[TMBD] TMDB screens not available, classic screen: %s" % err)
+		return TMBD(session, eventName, callbackNeeded, movielist)
+	return TmdbScreen(session, eventName)
 
 
 class TMBD(Screen):
@@ -1704,6 +1719,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 			list.append((_('Behavior after searching trailers'), config.plugins.tmbd.yt_start))
 		list.append((_('Select folder for covers'), config.plugins.tmbd.cover_dir))
 		if config.plugins.tmbd.profile.value == "0":
+			list.append((_("Search screen"), config.plugins.tmbd.screen_style))
 			list.append((_("Country (age rating / streaming)"), config.plugins.tmbd.region))
 			list.append((_("Show details if single result"), config.plugins.tmbd.firsthit))
 			list.append((_("Show backdrop images"), config.plugins.tmbd.backdrop))
@@ -3267,7 +3283,7 @@ class EventChoiseList:
 		else:
 			if config.plugins.tmbd.no_event.value:
 				if config.plugins.tmbd.profile.value == "0":
-					self.session.open(TMBD, eventname, False)
+					self.session.open(TMBDScreen, eventname, False)
 				else:
 					self.session.open(KinoRu, eventname, False)
 
@@ -3282,7 +3298,7 @@ class EventChoiseList:
 		global eventname, eventname_now, eventname_next
 		eventname = eventname_now
 		if config.plugins.tmbd.profile.value == "0":
-			self.session.open(TMBD, eventname, False)
+			self.session.open(TMBDScreen, eventname, False)
 		else:
 			self.session.open(KinoRu, eventname, False)
 
@@ -3290,7 +3306,7 @@ class EventChoiseList:
 		global eventname, eventname_now, eventname_next
 		eventname = eventname_next
 		if config.plugins.tmbd.profile.value == "0":
-			self.session.open(TMBD, eventname, False)
+			self.session.open(TMBDScreen, eventname, False)
 		else:
 			self.session.open(KinoRu, eventname, False)
 
@@ -3333,14 +3349,14 @@ class MovielistProfileList(Screen):
 		if sel == _("kinopoisk.ru"):
 			self.session.open(KinoRu, self.eventname, movielist=True)
 		if sel == _("themoviedb.org"):
-			self.session.open(TMBD, self.eventname, movielist=True)
+			self.session.open(TMBDScreen, self.eventname, movielist=True)
 
 
 def eventinfo(session, eventName="", **kwargs):
 	if eventName != "":
 		eventName = cutName(eventName)
 		if config.plugins.tmbd.profile.value == "0":
-			session.open(TMBD, eventName)
+			session.open(TMBDScreen, eventName)
 		else:
 			session.open(KinoRu, eventName)
 	else:
@@ -3366,7 +3382,7 @@ def main3(session, eventName="", **kwargs):
 			if epg_name:
 				eventname = cutName(epg_name)
 				if config.plugins.tmbd.profile.value == "0":
-					session.open(TMBD, eventname)
+					session.open(TMBDScreen, eventname)
 				else:
 					session.open(KinoRu, eventname)
 				return
@@ -3375,13 +3391,13 @@ def main3(session, eventName="", **kwargs):
 			eventName = event.getEventName().split("(")[0].strip()
 			eventname = cutName(eventName)
 			if config.plugins.tmbd.profile.value == "0":
-				session.open(TMBD, eventname)
+				session.open(TMBDScreen, eventname)
 			else:
 				session.open(KinoRu, eventname)
 		else:
 			if config.plugins.tmbd.no_event.value:
 				if config.plugins.tmbd.profile.value == "0":
-					session.open(TMBD, eventname)
+					session.open(TMBDScreen, eventname)
 				else:
 					session.open(KinoRu, eventname)
 	else:
@@ -3433,13 +3449,13 @@ class TMBDInfoBar:
 				eventName = event.getEventName().split("(")[0].strip()
 				eventname = cutName(eventName)
 				if config.plugins.tmbd.profile.value == "0":
-					self.session.open(TMBD, eventname)
+					self.session.open(TMBDScreen, eventname)
 				else:
 					self.session.open(KinoRu, eventname)
 			else:
 				if config.plugins.tmbd.no_event.value:
 					if config.plugins.tmbd.profile.value == "0":
-						self.session.open(TMBD, eventname)
+						self.session.open(TMBDScreen, eventname)
 					else:
 						self.session.open(KinoRu, eventname)
 		else:
@@ -3487,7 +3503,7 @@ class TMBDInfoBar:
 		else:
 			if config.plugins.tmbd.no_event.value:
 				if config.plugins.tmbd.profile.value == "0":
-					self.session.open(TMBD, eventname, False)
+					self.session.open(TMBDScreen, eventname, False)
 				else:
 					self.session.open(KinoRu, eventname, False)
 
@@ -3502,7 +3518,7 @@ class TMBDInfoBar:
 		global eventname, eventname_now, eventname_next
 		eventname = eventname_now
 		if config.plugins.tmbd.profile.value == "0":
-			self.session.open(TMBD, eventname, False)
+			self.session.open(TMBDScreen, eventname, False)
 		else:
 			self.session.open(KinoRu, eventname, False)
 
@@ -3510,7 +3526,7 @@ class TMBDInfoBar:
 		global eventname, eventname_now, eventname_next
 		eventname = eventname_next
 		if config.plugins.tmbd.profile.value == "0":
-			self.session.open(TMBD, eventname, False)
+			self.session.open(TMBDScreen, eventname, False)
 		else:
 			self.session.open(KinoRu, eventname, False)
 
@@ -3529,7 +3545,7 @@ def movielist(session, service, **kwargs):
 	eventname = eventName
 	if config.plugins.tmbd.movielist_profile.value == "0":
 		if config.plugins.tmbd.profile.value == "0":
-			session.open(TMBD, eventname, movielist=True)
+			session.open(TMBDScreen, eventname, movielist=True)
 		else:
 			session.open(KinoRu, eventname, movielist=True)
 	else:
@@ -3584,7 +3600,7 @@ def epgfurther(session, selectedevent, **kwargs):
 	if eventName != "":
 		eventName = cutName(eventName)
 		if config.plugins.tmbd.profile.value == "0":
-			session.open(TMBD, eventName)
+			session.open(TMBDScreen, eventName)
 		else:
 			session.open(KinoRu, eventName)
 
