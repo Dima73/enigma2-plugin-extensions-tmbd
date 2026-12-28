@@ -167,9 +167,6 @@ msgstr "Народився"
 msgid "Budget"
 msgstr "Бюджет"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: сторінка   MENU: налаштування"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: прокручування тексту"
 
@@ -307,6 +304,9 @@ msgstr "Змінити пошук"
 
 msgid "Edit text to search for"
 msgstr "Редагуйте текст для пошуку"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Кінець списку: наступна сторінка   FF/REW: сторінка"
 
 msgid "Ended"
 msgstr "Завершено"

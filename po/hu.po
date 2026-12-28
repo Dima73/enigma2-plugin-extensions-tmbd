@@ -166,9 +166,6 @@ msgstr "Született"
 msgid "Budget"
 msgstr "Költségvetés"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: oldal   MENU: beállítások"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: szöveg görgetése"
 
@@ -306,6 +303,9 @@ msgstr "Keresés szerkesztése"
 
 msgid "Edit text to search for"
 msgstr "Keresendő szöveg szerkesztése"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Lista vége: következő oldal   FF/REW: oldal"
 
 msgid "Ended"
 msgstr "Befejeződött"

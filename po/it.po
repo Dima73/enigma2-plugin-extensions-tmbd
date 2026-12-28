@@ -166,9 +166,6 @@ msgstr "Nato/a"
 msgid "Budget"
 msgstr "Budget"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: pagina   MENU: impostazioni"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: scorri testo"
 
@@ -306,6 +303,9 @@ msgstr "Modifica ricerca"
 
 msgid "Edit text to search for"
 msgstr "Modifica il testo da cercare"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Fine lista: pagina successiva   FF/REW: pagina"
 
 msgid "Ended"
 msgstr "Conclusa"

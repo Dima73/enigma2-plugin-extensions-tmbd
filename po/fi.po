@@ -166,9 +166,6 @@ msgstr "Syntynyt"
 msgid "Budget"
 msgstr "Budjetti"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: sivu   MENU: asetukset"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: vieritä tekstiä"
 
@@ -306,6 +303,9 @@ msgstr "Muokkaa hakua"
 
 msgid "Edit text to search for"
 msgstr "Muokkaa haettavaa tekstiä"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Listan loppu: seuraava sivu   FF/REW: sivu"
 
 msgid "Ended"
 msgstr "Päättynyt"

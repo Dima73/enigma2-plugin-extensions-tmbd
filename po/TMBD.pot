@@ -160,9 +160,6 @@ msgstr ""
 msgid "Budget"
 msgstr ""
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr ""
-
 msgid "CH+/-: scroll text"
 msgstr ""
 
@@ -299,6 +296,9 @@ msgid "Edit search"
 msgstr ""
 
 msgid "Edit text to search for"
+msgstr ""
+
+msgid "End of the list: next page   FF/REW: page"
 msgstr ""
 
 msgid "Ended"

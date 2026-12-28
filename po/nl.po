@@ -171,9 +171,6 @@ msgstr "Geboren"
 msgid "Budget"
 msgstr "Budget"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: pagina   MENU: instellingen"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: tekst scrollen"
 
@@ -311,6 +308,9 @@ msgstr "Pas zoeken aan"
 
 msgid "Edit text to search for"
 msgstr "Bewerk zoektekst"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Einde van de lijst: volgende pagina   FF/REW: pagina"
 
 msgid "Ended"
 msgstr "Beëindigd"

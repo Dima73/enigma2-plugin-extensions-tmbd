@@ -169,9 +169,6 @@ msgstr "Naissance"
 msgid "Budget"
 msgstr "Budget"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: page   MENU: réglages"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: faire défiler le texte"
 
@@ -309,6 +306,9 @@ msgstr "Modifier la recherche"
 
 msgid "Edit text to search for"
 msgstr "Editez le texte à rechercher"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Fin de la liste : page suivante   FF/REW : page"
 
 msgid "Ended"
 msgstr "Terminée"
