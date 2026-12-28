@@ -1,17 +1,17 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Enigma 2 TMBD Plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-09-24 16:16+0200\n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
 "PO-Revision-Date: 2016-12-11 18:17+0200\n"
 "Last-Translator: vovan43 <vovan43@ex.ua>\n"
 "Language-Team: Dima-73@inbox.lv\n"
+"Language: uk_UA\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
-"|| n%100>=20) ? 1 : 2;\n"
-"Language: uk_UA\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 1.8.11\n"
 
 msgid " (%s times)\n"
@@ -20,11 +20,11 @@ msgstr " (%s раз)\n"
 msgid " (%s votes)\n"
 msgstr " (%s раз)\n"
 
-msgid " User Rating"
-msgstr " Рейтинг"
-
 msgid " User Rating: "
 msgstr " Рейтинг: "
+
+msgid " as alternative language"
+msgstr " як альтернативна мова"
 
 msgid " min."
 msgstr " хв."
@@ -47,18 +47,23 @@ msgstr ""
 "Профіль: %s\n"
 "Виберіть подію для пошуку:"
 
-msgid ""
-"%s\n"
-"Select event for search:"
-msgstr ""
-"%s\n"
-"Виберіть подію для пошуку:"
+msgid "%s eit-file removed!"
+msgstr "Файл eit %s видалено!"
+
+msgid "%s meta-file removed!"
+msgstr "Файл meta %s видалено!"
+
+msgid "%s poster removed!"
+msgstr "Постер %s видалено!"
 
 msgid "/ Duration: "
 msgstr "/ Тривалість: "
 
 msgid "0 min."
 msgstr "0 хв."
+
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: зображення   CH+/-: 9 зображень"
 
 msgid "< empty >"
 msgstr "< порожньо >"
@@ -74,15 +79,6 @@ msgstr "Актори"
 
 msgid "Actors:"
 msgstr "Актори:"
-
-msgid "Add \"Lookup in TMBD\" Info Button to GraphMultiEpg"
-msgstr "\"Пошук в TMBD\" на кнопці інфо в графічному EPG"
-
-msgid "Add \"Lookup in TMBD\" Info Button to multi-EPG"
-msgstr "\"Пошук в TMBD\" на кнопці інфо в мульті-EPG"
-
-msgid "Add \"Lookup in TMBD\" Info Button to single-EPG"
-msgstr "\"Пошук в TMBD\" на кнопці інфо в одиночному EPG"
 
 msgid "Add \"Search event in TMBD\"  to event menu"
 msgstr "Добавити \"Пошук деталей події в TMBD\" в меню події"
@@ -102,11 +98,23 @@ msgstr "Вікові обмеженя"
 msgid "Age:"
 msgstr "Вік:"
 
+msgid "Aired"
+msgstr "В ефірі"
+
+msgid "All details (TMDB)"
+msgstr "Усі подробиці (TMDB)"
+
 msgid "All posters for movie"
 msgstr "Всі постери для записів"
 
 msgid "All posters removed!"
 msgstr "Всі постери видалені!"
+
+msgid "Alternative language"
+msgstr "Альтернативна мова"
+
+msgid "Alternative language for search"
+msgstr "Альтернативна мова для пошуку"
 
 msgid "Appeared"
 msgstr "Рік випуску"
@@ -114,14 +122,68 @@ msgstr "Рік випуску"
 msgid "Appeared: "
 msgstr "Рік випуску: "
 
+msgid "Author"
+msgstr "Автор"
+
+msgid "Author:"
+msgstr "Автор:"
+
+msgid "Back 9 images"
+msgstr "Назад на 9 зображень"
+
+msgid "Backdrop saved!"
+msgstr "Фон збережено!"
+
+msgid "Backdrops"
+msgstr "Фони"
+
+msgid "Backdrops / posters / logos"
+msgstr "Фони / постери / логотипи"
+
 msgid "Behavior after searching trailers"
 msgstr "Поведінка посля пошуку трейлерів"
+
+msgid "Behind the scenes"
+msgstr "За кадром"
+
+msgid "Best rated movies"
+msgstr "Фільми з найкращим рейтингом"
+
+msgid "Best rated series"
+msgstr "Серіали з найкращим рейтингом"
 
 msgid "Best resolution for first found"
 msgstr "Краще розширення для першого знайденого"
 
+msgid "Birthplace"
+msgstr "Місце народження"
+
+msgid "Bloopers"
+msgstr "Невдалі дублі"
+
+msgid "Born"
+msgstr "Народився"
+
+msgid "Budget"
+msgstr "Бюджет"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: сторінка   MENU: налаштування"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: прокручування тексту"
+
 msgid "Cancel"
 msgstr "Відміна"
+
+msgid "Canceled"
+msgstr "Скасовано"
+
+msgid "Cast"
+msgstr "У ролях"
+
+msgid "Cast and crew"
+msgstr "Актори та знімальна група"
 
 msgid "Certification"
 msgstr "Сертифікація"
@@ -135,6 +197,9 @@ msgstr "Змінити профіль"
 msgid "Channel Selection"
 msgstr "Список каналів"
 
+msgid "Check SSL certificate"
+msgstr "Перевіряти сертифікат SSL"
+
 msgid "Check status Internet"
 msgstr "Перевірка стану інтернету"
 
@@ -147,11 +212,14 @@ msgstr "Вибір профіля для пошуку"
 msgid "Choice profile in search:"
 msgstr "Виберіть профіль для пошуку:"
 
+msgid "Choose a movie list"
+msgstr "Виберіть список фільмів"
+
 msgid "Choose action:"
 msgstr "Вибрати дію:"
 
-msgid "Choose information:"
-msgstr "Вибір інформації:"
+msgid "Clip"
+msgstr "Кліп"
 
 msgid "Close Player with exit-key"
 msgstr "Закривати плеєр кнопкою EXIT"
@@ -162,11 +230,38 @@ msgstr "Вихід з плагіна кнопкою EXIT"
 msgid "Close plugin?"
 msgstr "Вийти з плагіна?"
 
+msgid "Collapse"
+msgstr "Згорнути"
+
+msgid "Collection"
+msgstr "Колекція"
+
+msgid "Countries:"
+msgstr "Країни:"
+
 msgid "Country"
 msgstr "Країна"
 
+msgid "Country (age rating / streaming)"
+msgstr "Країна (віковий рейтинг / стрімінг)"
+
 msgid "Country:"
 msgstr "Країна:"
+
+msgid "Cover and backdrop resolution"
+msgstr "Роздільність обкладинки та фону"
+
+msgid "Cover saved!"
+msgstr "Обкладинку збережено!"
+
+msgid "Created by:"
+msgstr "Автори:"
+
+msgid "Crew"
+msgstr "Знімальна група"
+
+msgid "Current movies in cinemas"
+msgstr "Зараз у кіно"
 
 msgid "Current poster and info"
 msgstr "Поточний постер і опис"
@@ -177,14 +272,29 @@ msgstr "Метод отримання данних з КіноПоіск.ru"
 msgid "Deactivate Poster Preview"
 msgstr "Деактивувати попередній перегляд постерів"
 
+msgid "Delete movie EIT file"
+msgstr "Видалити файл EIT фільму"
+
+msgid "Details"
+msgstr "Подробиці"
+
 msgid "Details for: %s"
 msgstr "Детально для: %s"
+
+msgid "Died"
+msgstr "Помер"
 
 msgid "Director"
 msgstr "Режисер"
 
+msgid "Director:"
+msgstr "Режисер:"
+
 msgid "Duration"
 msgstr "Тривалість"
+
+msgid "EIT file deleted!"
+msgstr "Файл EIT видалено!"
 
 msgid "EPGSelection (context menu)"
 msgstr "Вибір EPG (контекстне меню)"
@@ -192,8 +302,14 @@ msgstr "Вибір EPG (контекстне меню)"
 msgid "EPGSelection/EventView/EventInfo plugins"
 msgstr "Вибір EPG/Перегляд події/Плагіни поточної інфо"
 
+msgid "Edit search"
+msgstr "Змінити пошук"
+
 msgid "Edit text to search for"
 msgstr "Редагуйте текст для пошуку"
+
+msgid "Ended"
+msgstr "Завершено"
 
 msgid "Enter or choose event for search ..."
 msgstr "Введіть або виберіть подію для пошуку ..."
@@ -204,17 +320,50 @@ msgstr "Введіть текст для пошуку трейлерів:"
 msgid "Enter text to search for"
 msgstr "Введіть текст для пошуку"
 
+msgid "Episodes"
+msgstr "Епізоди"
+
+msgid "Episodes number"
+msgstr "Номер епізодів"
+
 msgid "Event mode for search"
 msgstr "Режим події для пошуку"
 
 msgid "EventView (context menu)/EventInfo plugins"
 msgstr "Перегляд події (контекстне меню)/плагіни поточної інфо"
 
+msgid "Examples languages"
+msgstr "Приклади мов"
+
 msgid "Exit"
 msgstr "Вихід"
 
+msgid "Expand"
+msgstr "Розгорнути"
+
+msgid "Expand/collapse season"
+msgstr "Розгорнути/згорнути сезон"
+
 msgid "Extended search filter"
 msgstr "Розширенний фільтр пошуку"
+
+msgid "Featurette"
+msgstr "Фічуретка"
+
+msgid "Female"
+msgstr "Жінка"
+
+msgid "Filmography"
+msgstr "Фільмографія"
+
+msgid "Forward 9 images"
+msgstr "Вперед на 9 зображень"
+
+msgid "GREEN"
+msgstr "ЗЕЛЕНА"
+
+msgid "Gender"
+msgstr "Стать"
 
 msgid "Genre"
 msgstr "Жанр"
@@ -222,33 +371,35 @@ msgstr "Жанр"
 msgid "Genre:"
 msgstr "Жанр:"
 
-msgid "Go to next service"
-msgstr "Перехід на слідуючий сервіс"
+msgid "Guest stars"
+msgstr "Запрошені зірки"
 
-msgid "Go to previous service"
-msgstr "Перехд на попередній сервіс"
+msgid "HELP"
+msgstr "ДОПОМОГА"
 
 msgid "How many search results will be returned in list mode."
 msgstr "Яка кількість результатів пошуку буде повернута  в режим списка."
 
-msgid "Install YTTrailer..."
-msgstr "Встановлення YTTrailer..."
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: рецензії   3: зображення   5: ще"
 
-msgid "Install packages library lmxl"
-msgstr "Встановлення пакетів бібліотеки lmxl"
+msgid "Images"
+msgstr "Зображення"
 
-msgid ""
-"Kinopoisk.ru\n"
-"Developer: Dima73 (c)2012\n"
-"\n"
-"Donate:\n"
-"WMZ  Z305015597712"
-msgstr ""
-"Kinopoisk.ru\n"
-"Розробник: Dima73 (c)2012\n"
-"\n"
-"Подяка:\n"
-"WMZ  Z305015597712"
+msgid "In production"
+msgstr "У виробництві"
+
+msgid "Include adult content"
+msgstr "Показувати вміст для дорослих"
+
+msgid "Info:"
+msgstr "Інфо:"
+
+msgid "Interview"
+msgstr "Інтерв'ю"
+
+msgid "Keywords"
+msgstr "Ключові слова"
 
 msgid ""
 "Kinopoisk.ru\n"
@@ -257,17 +408,36 @@ msgstr ""
 "Kinopoisk.ru\n"
 "Розробник:  Dima73(Дмитро) 2012/2014"
 
+msgid "Known acting credits"
+msgstr "Відомі ролі"
+
+msgid "Known as: "
+msgstr "Також відомий як: "
+
+msgid "Known for"
+msgstr "Відомий за"
+
+msgid "Known for:"
+msgstr "Відомий за:"
+
+msgid "Language:"
+msgstr "Мова:"
+
 msgid "Large poster"
 msgstr "Великий постер"
 
+msgid "Last episode"
+msgstr "Останній епізод"
+
 msgid ""
 "Library lmxl is not installed!\n"
-"Try to install the library again or change the method of processing data in "
-"the settings menu."
+"Try to install the library again or change the method of processing data in the settings menu."
 msgstr ""
 "Бібліотека lmxl не встановлена!\n"
-"Попробуйте встановити бібліотеку знову або змінити метод отримання даних в "
-"меню налаштувань."
+"Попробуйте встановити бібліотеку знову або змінити метод отримання даних в меню налаштувань."
+
+msgid "List shows as search results"
+msgstr "Список як результати пошуку"
 
 msgid "List: kinopoisk.ru / themoviedb.org"
 msgstr "Список: kinopoisk.ru / themoviedb.org"
@@ -275,8 +445,29 @@ msgstr "Список: kinopoisk.ru / themoviedb.org"
 msgid "List: themoviedb.org / kinopoisk.ru"
 msgstr "Список: themoviedb.org / kinopoisk.ru"
 
+msgid "Lists"
+msgstr "Списки"
+
+msgid "Loading trailer..."
+msgstr "Завантаження трейлера..."
+
+msgid "Loading..."
+msgstr "Завантаження..."
+
+msgid "Logos"
+msgstr "Логотипи"
+
 msgid "Lookup in TMBD"
 msgstr "Пошук в TMBD"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Main language"
+msgstr "Основна мова"
+
+msgid "Male"
+msgstr "Чоловік"
 
 msgid "Manual input"
 msgstr "Ручний ввід"
@@ -284,11 +475,32 @@ msgstr "Ручний ввід"
 msgid "Manual search"
 msgstr "Ручний пошук"
 
-msgid "Max. results in list-mode"
-msgstr "Максимальний результат пошуку в режимі списка"
+msgid "More"
+msgstr "Ще"
+
+msgid "Movie"
+msgstr "Фільм"
+
+msgid "Movie description saved!"
+msgstr "Опис фільму збережено!"
 
 msgid "NONE"
 msgstr "нема кнопки"
+
+msgid "Network:"
+msgstr "Канал:"
+
+msgid "Next episode"
+msgstr "Наступний епізод"
+
+msgid "Next image"
+msgstr "Наступне зображення"
+
+msgid "Next list page / overview down"
+msgstr "Наступна сторінка / опис униз"
+
+msgid "Next result page"
+msgstr "Наступна сторінка результатів"
 
 msgid "Next: %s"
 msgstr "Наступне: %s"
@@ -296,8 +508,8 @@ msgstr "Наступне: %s"
 msgid "No"
 msgstr "Ні"
 
-msgid "No HD streaming"
-msgstr "Без HD стрімінга"
+msgid "No acting credits found"
+msgstr "Ролі не знайдено"
 
 msgid "No connect to kinopoisk.ru..."
 msgstr "Немає з'єднання с kinopoisk.ru..."
@@ -305,11 +517,38 @@ msgstr "Немає з'єднання с kinopoisk.ru..."
 msgid "No connect to www.themoviedb.org"
 msgstr "Немає з'єднання з www.themoviedb.org"
 
-msgid "Not available"
-msgstr "Немає даних"
+msgid "No description available."
+msgstr "Опис відсутній."
 
-msgid "Not available...\n"
-msgstr "Немає опису...\n"
+msgid "No images."
+msgstr "Немає зображень."
+
+msgid "No rating"
+msgstr "Немає рейтингу"
+
+msgid "No results for %s"
+msgstr "Немає результатів для %s"
+
+msgid "No results found"
+msgstr "Нічого не знайдено"
+
+msgid "No results found, or does not respond!"
+msgstr "Нічого не знайдено або немає відповіді!"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"Для %s поки немає рецензій.\n"
+"\n"
+"Рецензії TMDB пишуть його користувачі, здебільшого англійською."
+
+msgid "No trailer available."
+msgstr "Трейлер відсутній."
+
+msgid "Non-binary"
+msgstr "Небінарний"
 
 msgid "Not found network connection..."
 msgstr "Не знайдено мережеве підключення..."
@@ -325,6 +564,9 @@ msgstr "Зараз: %s"
 
 msgid "OK"
 msgstr "ОК"
+
+msgid "Official"
+msgstr "Офіційний"
 
 msgid "Only current info"
 msgstr "Тільки поточна інформація"
@@ -344,14 +586,47 @@ msgstr "Відкрити плагін, навіть якщо нема події
 msgid "Open yt-trailer setup"
 msgstr "Відкрити налаштування YouTube-трейлера"
 
+msgid "Opening credits"
+msgstr "Початкові титри"
+
 msgid "Option for all images"
 msgstr "Варіант для всіх іміджів"
 
 msgid "Option only python 2.7 images"
 msgstr "Варіант тільки для іміджів на python 2.7"
 
+msgid "Original title:"
+msgstr "Оригінальна назва:"
+
+msgid "Page down"
+msgstr "Сторінка вниз"
+
+msgid "Page up"
+msgstr "Сторінка вгору"
+
+msgid "Person"
+msgstr "Особа"
+
+msgid "Pilot"
+msgstr "Пілотний епізод"
+
+msgid "Planned"
+msgstr "Заплановано"
+
+msgid "Play"
+msgstr "Відтворити"
+
 msgid "Please select the matching entry:"
 msgstr "Виберіть зі списку:"
+
+msgid "Popular movies"
+msgstr "Популярні фільми"
+
+msgid "Popular series"
+msgstr "Популярні серіали"
+
+msgid "Post production"
+msgstr "Постпродакшн"
 
 msgid "Poster %s saved!"
 msgstr "Постер %s збережено!"
@@ -362,11 +637,23 @@ msgstr "Попередній перегляд постерів"
 msgid "Poster Preview (TMBD)"
 msgstr "Попередній перегляд постерів (TMBD)"
 
+msgid "Posters"
+msgstr "Постери"
+
 msgid "Press OK"
 msgstr "Натисніть ОК"
 
 msgid "Press OK for manual search YT-Trailer."
 msgstr "Натисніть ОК для ручного пошуку YT-Trailer."
+
+msgid "Previous image"
+msgstr "Попереднє зображення"
+
+msgid "Previous list page / overview up"
+msgstr "Попередня сторінка / опис угору"
+
+msgid "Previous result page"
+msgstr "Попередня сторінка результатів"
 
 msgid "Problems with YT-Feeds!"
 msgstr "Проблеми звязані з фідом YT!"
@@ -383,20 +670,72 @@ msgstr "Профіль: kinopoisk.ru"
 msgid "Profile: themoviedb.org"
 msgstr "Профіль: themoviedb.org"
 
+msgid "Promo"
+msgstr "Промо"
+
+msgid "Published"
+msgstr "Опубліковано"
+
 msgid "Query details from the Internet Movie Database"
 msgstr "Пошук опису фільмів в базах даних інтернета"
 
-msgid "Remove all posters for movie"
-msgstr "Видалення всіх збережених постерів"
+msgid "RADIO"
+msgstr "РАДІО"
+
+msgid "RED"
+msgstr "ЧЕРВОНА"
+
+msgid "Rating"
+msgstr "Рейтинг"
+
+msgid "Rating:"
+msgstr "Рейтинг:"
+
+msgid "Recommendations"
+msgstr "Рекомендації"
+
+msgid "Release:"
+msgstr "Прем'єра:"
 
 msgid "Remove all posters?"
 msgstr "Видалити всі постери?"
 
+msgid ""
+"Remove current poster and info for:\n"
+"%s ?"
+msgstr ""
+"Видалити поточний постер та інформацію для:\n"
+"%s ?"
+
 msgid "Remove poster / info"
 msgstr "Видалення постера / опису"
 
+msgid "Rent/Buy"
+msgstr "Оренда/купівля"
+
+msgid "Resolution of the saved backdrop"
+msgstr "Роздільність збереженого фону"
+
+msgid "Resolution of the saved cover"
+msgstr "Роздільність збереженої обкладинки"
+
+msgid "Restart the GUI now?"
+msgstr "Перезапустити GUI зараз?"
+
+msgid "Results for %s"
+msgstr "Результати для %s"
+
 msgid "Results in list mode"
 msgstr "Результати в режимі списку"
+
+msgid "Returning series"
+msgstr "Серіал триває"
+
+msgid "Revenue"
+msgstr "Збори"
+
+msgid "Reviews"
+msgstr "Рецензії"
 
 msgid "Roles duplicated"
 msgstr "Ролі дублювали"
@@ -404,11 +743,29 @@ msgstr "Ролі дублювали"
 msgid "Roles duplicated:"
 msgstr "Ролі дублювали:"
 
+msgid "Rumored"
+msgstr "Чутки"
+
+msgid "Runtime:"
+msgstr "Тривалість:"
+
 msgid "Save"
 msgstr "Зберегти"
 
+msgid "Save description + cover + backdrop"
+msgstr "Зберегти опис + обкладинку + фон"
+
 msgid "Save info / poster"
 msgstr "Зберегти інфо/постер"
+
+msgid "Save movie backdrop"
+msgstr "Зберегти фон фільму"
+
+msgid "Save movie cover"
+msgstr "Зберегти обкладинку фільму"
+
+msgid "Save movie description"
+msgstr "Зберегти опис фільму"
 
 msgid ""
 "Save poster and info for:\n"
@@ -417,41 +774,68 @@ msgstr ""
 "Зберегти постер і опис для:\n"
 " %s ?"
 
-msgid "Save poster/info for movie"
-msgstr "Зберегти постер/опис для записів"
+msgid "Search TV-series"
+msgstr "Пошук ТВ серій"
 
 msgid "Search Trailer"
 msgstr "Пошук трейлерів"
 
+msgid "Search YouTube trailer"
+msgstr "Шукати трейлер на YouTube"
+
 msgid "Search event in TMBD"
 msgstr "Пошук деталей подій в TMBD"
 
-msgid "Search movie in TMBD"
-msgstr "Пошук відео в TMBD"
+msgid "Search for %s ..."
+msgstr "Пошук %s ..."
+
+msgid "Search for Movie:"
+msgstr "Пошук фільму:"
 
 msgid "Search for movie in TMBD"
 msgstr "Пошук для відео в TMBD"
 
-msgid "Search in kinopoisk.ru"
-msgstr "Пошук в kinopoisk.ru"
-
 msgid "Search in kinopoisk.ru ,please wait ..."
 msgstr "йде пошук в kinopoisk.ru ,зачекайте ..."
-
-msgid "Search in themoviedb.org"
-msgstr "Пошук в themoviedb.org"
 
 msgid "Search in themoviedb.org ,please wait ..."
 msgstr "Пошук в themoviedb.org ,зачекайте ..."
 
+msgid "Search movie in TMBD"
+msgstr "Пошук відео в TMBD"
+
+msgid "Search on alternative language"
+msgstr "Пошук на альтернативній мові"
+
 msgid "Search results for: %s"
 msgstr "Результати пошуку для: %s"
+
+msgid "Search screen"
+msgstr "Екран пошуку"
 
 msgid "Search yt-trailer for event"
 msgstr "Пошук ютубе-трейлерів для події"
 
+msgid "Season"
+msgstr "Сезон"
+
+msgid "Seasons"
+msgstr "Сезони"
+
+msgid "Seasons and episodes"
+msgstr "Сезони та епізоди"
+
+msgid "Seasons number"
+msgstr "Номер сезонів"
+
+msgid "Seasons:"
+msgstr "Сезони:"
+
 msgid "Select Profile"
 msgstr "Вибір профіля"
+
+msgid "Select a movie or series first"
+msgstr "Спершу виберіть фільм або серіал"
 
 msgid "Select action:"
 msgstr "Виберіть дію:"
@@ -468,6 +852,21 @@ msgstr "Виберіть мову пошуку"
 msgid "Select your skins"
 msgstr "Виберіть формат скіна"
 
+msgid "Selection down"
+msgstr "Вибір униз"
+
+msgid "Selection up"
+msgstr "Вибір угору"
+
+msgid "Series"
+msgstr "Серіал"
+
+msgid "Series airing today"
+msgstr "Серіали в ефірі сьогодні"
+
+msgid "Series on the air"
+msgstr "Серіали в ефірі"
+
 msgid "Set extended search filter, e.g. ru."
 msgstr "Встановлення разширеного фільтра пошуку, напр. ua."
 
@@ -477,11 +876,29 @@ msgstr "Налаштування"
 msgid "Settings TMBD Details Plugin..."
 msgstr "Налаштування плагіна TMBD..."
 
+msgid "Setup"
+msgstr "Налаштування"
+
 msgid "Setup menu"
 msgstr "Меню налаштувань"
 
 msgid "Show \"TMBD Details: current event\" in extensions menu"
 msgstr "Показати \"TMBD пошук: поточна подія\" в меню доповнень"
+
+msgid "Show Trailer"
+msgstr "Показати трейлер"
+
+msgid "Show backdrop images"
+msgstr "Показувати фонові зображення"
+
+msgid "Show cast photos"
+msgstr "Показувати фото акторів"
+
+msgid "Show details"
+msgstr "Показати подробиці"
+
+msgid "Show details if single result"
+msgstr "Показувати подробиці при одному результаті"
 
 msgid "Show info for all types of movies"
 msgstr "Показати опис для всіх типів записів"
@@ -495,11 +912,38 @@ msgstr "Показати плагін в контекстному меню се�
 msgid "Show search results"
 msgstr "Результати пошуку"
 
+msgid "Similar"
+msgstr "Схожі"
+
+msgid "Similar movies"
+msgstr "Схожі фільми"
+
 msgid "Small poster"
 msgstr "невеликий постер"
 
+msgid "Spoken languages"
+msgstr "Мови"
+
+msgid "Stop the running movie first."
+msgstr "Спершу зупиніть фільм, що відтворюється."
+
+msgid "Streaming:"
+msgstr "Стрімінг:"
+
+msgid "Studio:"
+msgstr "Студія:"
+
 msgid "Studios"
 msgstr "Студія"
+
+msgid "SubsSupport downloader"
+msgstr "Завантаження SubsSupport"
+
+msgid "SubsSupportPro downloader"
+msgstr "Завантаження SubsSupportPro"
+
+msgid "TEXT"
+msgstr "ТЕКСТ"
 
 msgid "TMBD Details"
 msgstr "TMBD пошук"
@@ -516,11 +960,23 @@ msgstr ""
 msgid "TMBD Details:current event"
 msgstr "TMBD пошук: поточна подія"
 
-msgid "TMBD Plugin"
-msgstr "плагін TMBD"
-
 msgid "TMBD details for event"
 msgstr "Деталі події в TMBD"
+
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (актори, трейлери, зображення...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "Ключ API TMDB ('intern': вбудований ключ)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "Списки TMDB (у тренді, популярні, найкращі...)"
+
+msgid "TV"
+msgstr "ТБ"
+
+msgid "Teaser"
+msgstr "Тизер"
 
 msgid "Text editing"
 msgstr "Редагувати текст"
@@ -528,14 +984,45 @@ msgstr "Редагувати текст"
 msgid "The Internet Movie Database"
 msgstr "База даних фільмів в інтернеті"
 
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Для цієї функції потрібен python3-requests:\n"
+"opkg install python3-requests"
+
 msgid "Total results: %s"
 msgstr "Всіх результатів: %s"
+
+msgid "Trailer"
+msgstr "Трейлер"
+
+msgid "Trailer could not be played."
+msgstr "Не вдалося відтворити трейлер."
+
+msgid "Trailers"
+msgstr "Трейлери"
+
+msgid "Trending today"
+msgstr "У тренді сьогодні"
 
 msgid "Unknown error!"
 msgstr "Невідома помилка!"
 
+msgid "Upcoming movies"
+msgstr "Незабаром у кіно"
+
+msgid "Use DASH MP4 format"
+msgstr "Використовувати формат DASH MP4"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "Використовувати формат DASH MP4, коли потрібно."
+
 msgid "User Rating"
 msgstr "Рейтинг"
+
+msgid "Vignette"
+msgstr "Віньєтка"
 
 msgid "Votes"
 msgstr "Проголосували"
@@ -559,6 +1046,9 @@ msgstr "Створюєм опис в eit-файл:\n"
 msgid "Write to new meta-file for:\n"
 msgstr "Створеннийн новий meta-файл для:\n"
 
+msgid "YELLOW"
+msgstr "ЖОВТА"
+
 msgid "YT Trailer-List"
 msgstr "Список трейлерів"
 
@@ -568,21 +1058,14 @@ msgstr "YT-Trailer плеєр"
 msgid "YT-Trailer Setup"
 msgstr "Налаштування YT-Trailer"
 
-msgid ""
-"YTTrailer is not installed.\n"
-"Install YTTrailer now?"
-msgstr ""
-"YTTrailer не втановлено.\n"
-"Бажаєте встановити  YTTrailer зараз?"
-
-msgid "YTTrailer is not installed. Please install YTTrailer."
-msgstr "YTTrailer не встановлено. Встановіть плагін YTTrailer."
-
 msgid "Yes"
 msgstr "Так"
 
 msgid "Yes,but write new meta-file"
 msgstr "Так,але створити новий meta-файл"
+
+msgid "YouTube refused the stream."
+msgstr "YouTube відхилив потік."
 
 msgid "ask user"
 msgstr "запитати  користувача"
@@ -590,11 +1073,17 @@ msgstr "запитати  користувача"
 msgid "choice now/next event"
 msgstr "вибір зараз/далі"
 
+msgid "classic TMBD"
+msgstr "класичний TMBD"
+
 msgid "close"
 msgstr "закрити"
 
 msgid "disabled"
 msgstr "відключено"
+
+msgid "kinopoisk.ru"
+msgstr "kinopoisk.ru"
 
 msgid "kinopoisk.ru (only russian language)"
 msgstr "kinopoisk.ru (тільки російською)"
@@ -605,23 +1094,17 @@ msgstr "вийти з YT-Trailer плеєру..."
 msgid "no user rating yet"
 msgstr "немає рейтинга"
 
-msgid "no votes"
-msgstr "немає голосування"
-
 msgid "only current event"
 msgstr "тільки поточна подія"
 
 msgid "only current profile"
 msgstr "тільки поточний профіль"
 
-msgid "open plugin VCS"
-msgstr "відкрити плагін VCS"
+msgid "page "
+msgstr "сторінка "
 
 msgid "run first"
 msgstr "запустити перший в списку"
-
-msgid "search in TMBD"
-msgstr "пошук в TMBD"
 
 msgid "show VCS..."
 msgstr "відкрити VCS..."
@@ -629,32 +1112,11 @@ msgstr "відкрити VCS..."
 msgid "show list"
 msgstr "показати список"
 
-msgid "standard info"
-msgstr "стандартна інфо"
+msgid "themoviedb.org"
+msgstr "themoviedb.org"
 
-msgid "Alternative language for search"
-msgstr "Альтернативна мова для пошуку"
-
-msgid "Search on alternative language"
-msgstr "Пошук на альтернативній мові"
-
-msgid "Alternative language"
-msgstr "Альтернативна мова"
-
-msgid "Main language"
-msgstr "Основна мова"
-
-msgid "Search TV-series"
-msgstr "Пошук ТВ серій"
-
-msgid "Examples languages"
-msgstr "Приклади мов"
-
-msgid "Seasons"
-msgstr "Сезони"
-
-msgid "Episodes number"
-msgstr "Номер епізодів"
-
-msgid "Seasons number"
-msgstr "Номер сезонів"
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} епізод"
+msgstr[1] "{n} епізоди"
+msgstr[2] "{n} епізодів"

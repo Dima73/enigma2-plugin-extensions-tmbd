@@ -1,0 +1,1120 @@
+# TMBD plugin translations
+msgid ""
+msgstr ""
+"Project-Id-Version: TMBD 9.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
+"PO-Revision-Date: 2026-12-28 12:00+0100\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Finnish\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " (%s times)\n"
+msgstr " (%s kertaa)\n"
+
+msgid " (%s votes)\n"
+msgstr " (%s ääntä)\n"
+
+msgid " User Rating: "
+msgstr " Käyttäjien arvio: "
+
+msgid " as alternative language"
+msgstr " vaihtoehtoisena kielenä"
+
+msgid " min."
+msgstr " min."
+
+msgid " times"
+msgstr " kertaa"
+
+msgid "\"TMBD Details: current event\" quick button"
+msgstr "Pikanäppäin \"TMBD Tiedot: nykyinen ohjelma\""
+
+msgid "%d bytes"
+msgstr "%d tavua"
+
+msgid ""
+"%s\n"
+"Profile: %s\n"
+"Select event for search:"
+msgstr ""
+"%s\n"
+"Profiili: %s\n"
+"Valitse haettava ohjelma:"
+
+msgid "%s eit-file removed!"
+msgstr "eit-tiedosto %s poistettu!"
+
+msgid "%s meta-file removed!"
+msgstr "meta-tiedosto %s poistettu!"
+
+msgid "%s poster removed!"
+msgstr "Juliste %s poistettu!"
+
+msgid "/ Duration: "
+msgstr "/ Kesto: "
+
+msgid "0 min."
+msgstr "0 min."
+
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: kuva   CH+/-: 9 kuvaa"
+
+msgid "< empty >"
+msgstr "< tyhjä >"
+
+msgid "< text >"
+msgstr "< teksti >"
+
+msgid "Activate Poster Preview"
+msgstr "Ota julisteen esikatselu käyttöön"
+
+msgid "Actors"
+msgstr "Näyttelijät"
+
+msgid "Actors:"
+msgstr "Näyttelijät:"
+
+msgid "Add \"Search event in TMBD\"  to event menu"
+msgstr "Lisää \"Hae ohjelma TMBD:stä\" ohjelmavalikkoon"
+
+msgid "Add \"open plugin VCS\" Info/EPG Button to nStreamVOD"
+msgstr "Lisää Info/EPG-painike \"avaa VCS-laajennus\" nStreamVODiin"
+
+msgid "Add \"search in TMBD\" Info/EPG Button to nStreamVOD"
+msgstr "Lisää Info/EPG-painike \"hae TMBD:stä\" nStreamVODiin"
+
+msgid "Add yt-trailer to context menu EPG"
+msgstr "Lisää YouTube-traileri EPG:n valikkoon"
+
+msgid "Age"
+msgstr "Ikä"
+
+msgid "Age:"
+msgstr "Ikä:"
+
+msgid "Aired"
+msgstr "Esitetty"
+
+msgid "All details (TMDB)"
+msgstr "Kaikki tiedot (TMDB)"
+
+msgid "All posters for movie"
+msgstr "Elokuvan kaikki julisteet"
+
+msgid "All posters removed!"
+msgstr "Kaikki julisteet poistettu!"
+
+msgid "Alternative language"
+msgstr "Vaihtoehtoinen kieli"
+
+msgid "Alternative language for search"
+msgstr "Vaihtoehtoinen hakukieli"
+
+msgid "Appeared"
+msgstr "Ilmestynyt"
+
+msgid "Appeared: "
+msgstr "Ilmestynyt: "
+
+msgid "Author"
+msgstr "Kirjoittaja"
+
+msgid "Author:"
+msgstr "Tekijä:"
+
+msgid "Back 9 images"
+msgstr "9 kuvaa taaksepäin"
+
+msgid "Backdrop saved!"
+msgstr "Tausta tallennettu!"
+
+msgid "Backdrops"
+msgstr "Taustakuvat"
+
+msgid "Backdrops / posters / logos"
+msgstr "Taustakuvat / julisteet / logot"
+
+msgid "Behavior after searching trailers"
+msgstr "Toiminta trailerihaun jälkeen"
+
+msgid "Behind the scenes"
+msgstr "Kulissien takaa"
+
+msgid "Best rated movies"
+msgstr "Parhaiksi arvioidut elokuvat"
+
+msgid "Best rated series"
+msgstr "Parhaiksi arvioidut sarjat"
+
+msgid "Best resolution for first found"
+msgstr "Paras resoluutio ensimmäiselle löydetylle"
+
+msgid "Birthplace"
+msgstr "Syntymäpaikka"
+
+msgid "Bloopers"
+msgstr "Mokat"
+
+msgid "Born"
+msgstr "Syntynyt"
+
+msgid "Budget"
+msgstr "Budjetti"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: sivu   MENU: asetukset"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: vieritä tekstiä"
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+msgid "Canceled"
+msgstr "Peruttu"
+
+msgid "Cast"
+msgstr "Näyttelijät"
+
+msgid "Cast and crew"
+msgstr "Näyttelijät ja tekijät"
+
+msgid "Certification"
+msgstr "Ikäraja"
+
+msgid "Change Poster Preview position"
+msgstr "Muuta julisteen esikatselun paikkaa"
+
+msgid "Change profile"
+msgstr "Vaihda profiilia"
+
+msgid "Channel Selection"
+msgstr "Kanavavalinta"
+
+msgid "Check SSL certificate"
+msgstr "Tarkista SSL-sertifikaatti"
+
+msgid "Check status Internet"
+msgstr "Tarkista Internet-yhteys"
+
+msgid "Choice database to search"
+msgstr "Hakutietokanta"
+
+msgid "Choice profile in search"
+msgstr "Profiilin valinta haussa"
+
+msgid "Choice profile in search:"
+msgstr "Profiilin valinta haussa:"
+
+msgid "Choose a movie list"
+msgstr "Valitse elokuvaluettelo"
+
+msgid "Choose action:"
+msgstr "Valitse toiminto:"
+
+msgid "Clip"
+msgstr "Klippi"
+
+msgid "Close Player with exit-key"
+msgstr "Sulje soitin EXIT-näppäimellä"
+
+msgid "Close plugin EXIT Button"
+msgstr "EXIT-näppäin sulkee laajennuksen"
+
+msgid "Close plugin?"
+msgstr "Suljetaanko laajennus?"
+
+msgid "Collapse"
+msgstr "Kutista"
+
+msgid "Collection"
+msgstr "Kokoelma"
+
+msgid "Countries:"
+msgstr "Maat:"
+
+msgid "Country"
+msgstr "Maa"
+
+msgid "Country (age rating / streaming)"
+msgstr "Maa (ikäraja / suoratoisto)"
+
+msgid "Country:"
+msgstr "Maa:"
+
+msgid "Cover and backdrop resolution"
+msgstr "Kansikuvan ja taustakuvan resoluutio"
+
+msgid "Cover saved!"
+msgstr "Kansi tallennettu!"
+
+msgid "Created by:"
+msgstr "Luojat:"
+
+msgid "Crew"
+msgstr "Tekijät"
+
+msgid "Current movies in cinemas"
+msgstr "Tämänhetkiset elokuvat elokuvateattereissa"
+
+msgid "Current poster and info"
+msgstr "Nykyinen juliste ja tiedot"
+
+msgid "Data processing method for Kinopoisk.ru"
+msgstr "Kinopoisk.ru:n tietojen käsittelytapa"
+
+msgid "Deactivate Poster Preview"
+msgstr "Poista julisteen esikatselu käytöstä"
+
+msgid "Delete movie EIT file"
+msgstr "Poista elokuvan EIT-tiedosto"
+
+msgid "Details"
+msgstr "Yksityiskohdat"
+
+msgid "Details for: %s"
+msgstr "Tiedot: %s"
+
+msgid "Died"
+msgstr "Kuollut"
+
+msgid "Director"
+msgstr "Ohjaaja"
+
+msgid "Director:"
+msgstr "Ohjaaja:"
+
+msgid "Duration"
+msgstr "Kesto"
+
+msgid "EIT file deleted!"
+msgstr "EIT-tiedosto poistettu!"
+
+msgid "EPGSelection (context menu)"
+msgstr "EPG-valinta (valikko)"
+
+msgid "EPGSelection/EventView/EventInfo plugins"
+msgstr "EPG-valinta/Ohjelmanäkymä/Ohjelmatiedot-laajennukset"
+
+msgid "Edit search"
+msgstr "Muokkaa hakua"
+
+msgid "Edit text to search for"
+msgstr "Muokkaa haettavaa tekstiä"
+
+msgid "Ended"
+msgstr "Päättynyt"
+
+msgid "Enter or choose event for search ..."
+msgstr "Anna tai valitse haettava ohjelma..."
+
+msgid "Enter text for search YT-Trailer:"
+msgstr "Teksti YouTube-trailerin hakuun:"
+
+msgid "Enter text to search for"
+msgstr "Anna haettava teksti"
+
+msgid "Episodes"
+msgstr "Jaksot"
+
+msgid "Episodes number"
+msgstr "Jaksojen määrä"
+
+msgid "Event mode for search"
+msgstr "Haettava ohjelma"
+
+msgid "EventView (context menu)/EventInfo plugins"
+msgstr "Ohjelmanäkymä (valikko)/Ohjelmatiedot-laajennukset"
+
+msgid "Examples languages"
+msgstr "Esimerkkikieliä"
+
+msgid "Exit"
+msgstr "Poistu"
+
+msgid "Expand"
+msgstr "Laajenna"
+
+msgid "Expand/collapse season"
+msgstr "Laajenna/kutista kausi"
+
+msgid "Extended search filter"
+msgstr "Laajennettu hakusuodatin"
+
+msgid "Featurette"
+msgstr "Featurette"
+
+msgid "Female"
+msgstr "Nainen"
+
+msgid "Filmography"
+msgstr "Filmografia"
+
+msgid "Forward 9 images"
+msgstr "9 kuvaa eteenpäin"
+
+msgid "GREEN"
+msgstr "VIHREÄ"
+
+msgid "Gender"
+msgstr "Sukupuoli"
+
+msgid "Genre"
+msgstr "Lajityyppi"
+
+msgid "Genre:"
+msgstr "Laji:"
+
+msgid "Guest stars"
+msgstr "Vierailevat tähdet"
+
+msgid "HELP"
+msgstr "OHJE"
+
+msgid "How many search results will be returned in list mode."
+msgstr "Montako hakutulosta listassa näytetään."
+
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: arvostelut   3: kuvat   5: lisää"
+
+msgid "Images"
+msgstr "Kuvat"
+
+msgid "In production"
+msgstr "Tuotannossa"
+
+msgid "Include adult content"
+msgstr "Sisällytä aikuisille tarkoitettu sisältö"
+
+msgid "Info:"
+msgstr "Tiedot:"
+
+msgid "Interview"
+msgstr "Haastattelu"
+
+msgid "Keywords"
+msgstr "Avainsanat"
+
+msgid ""
+"Kinopoisk.ru\n"
+"Developer: Dima73(Dimitrij) 2012/2014"
+msgstr ""
+"Kinopoisk.ru\n"
+"Kehittäjä: Dima73(Dimitrij) 2012/2014"
+
+msgid "Known acting credits"
+msgstr "Tunnetut roolit"
+
+msgid "Known as: "
+msgstr "Tunnetaan myös nimellä: "
+
+msgid "Known for"
+msgstr "Tunnettu"
+
+msgid "Known for:"
+msgstr "Tunnettu:"
+
+msgid "Language:"
+msgstr "Kieli:"
+
+msgid "Large poster"
+msgstr "Suuri juliste"
+
+msgid "Last episode"
+msgstr "Viimeisin jakso"
+
+msgid ""
+"Library lmxl is not installed!\n"
+"Try to install the library again or change the method of processing data in the settings menu."
+msgstr ""
+"lxml-kirjastoa ei ole asennettu!\n"
+"Asenna se uudelleen tai vaihda tietojen käsittelytapaa asetuksissa."
+
+msgid "List shows as search results"
+msgstr "Lista näkyy hakutuloksina"
+
+msgid "List: kinopoisk.ru / themoviedb.org"
+msgstr "Lista: kinopoisk.ru / themoviedb.org"
+
+msgid "List: themoviedb.org / kinopoisk.ru"
+msgstr "Lista: themoviedb.org / kinopoisk.ru"
+
+msgid "Lists"
+msgstr "Listat"
+
+msgid "Loading trailer..."
+msgstr "Ladataan traileria..."
+
+msgid "Loading..."
+msgstr "Lataan..."
+
+msgid "Logos"
+msgstr "Logot"
+
+msgid "Lookup in TMBD"
+msgstr "Hae TMBD:stä"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Main language"
+msgstr "Pääkieli"
+
+msgid "Male"
+msgstr "Mies"
+
+msgid "Manual input"
+msgstr "Syötä käsin"
+
+msgid "Manual search"
+msgstr "Haku käsin"
+
+msgid "More"
+msgstr "Lisää"
+
+msgid "Movie"
+msgstr "Elokuva"
+
+msgid "Movie description saved!"
+msgstr "Elokuvan kuvaus tallennettu!"
+
+msgid "NONE"
+msgstr "EI MITÄÄN"
+
+msgid "Network:"
+msgstr "Kanava:"
+
+msgid "Next episode"
+msgstr "Seuraava jakso"
+
+msgid "Next image"
+msgstr "Seuraava kuva"
+
+msgid "Next list page / overview down"
+msgstr "Seuraava sivu / kuvaus alas"
+
+msgid "Next result page"
+msgstr "Seuraava tulossivu"
+
+msgid "Next: %s"
+msgstr "Seuraava: %s"
+
+msgid "No"
+msgstr "Ei"
+
+msgid "No acting credits found"
+msgstr "Rooleja ei löytynyt"
+
+msgid "No connect to kinopoisk.ru..."
+msgstr "Ei yhteyttä kinopoisk.ru:hun..."
+
+msgid "No connect to www.themoviedb.org"
+msgstr "Ei yhteyttä www.themoviedb.org:hen"
+
+msgid "No description available."
+msgstr "Kuvausta ei ole."
+
+msgid "No images."
+msgstr "Ei kuvia."
+
+msgid "No rating"
+msgstr "Ei arviota"
+
+msgid "No results for %s"
+msgstr "Ei tuloksia haulle: %s"
+
+msgid "No results found"
+msgstr "Tuloksia ei löytynyt"
+
+msgid "No results found, or does not respond!"
+msgstr "Ei tuloksia tai ei vastaa!"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"Kohteelle %s ei ole vielä arvosteluja.\n"
+"\n"
+"TMDB:n arvostelut ovat käyttäjien kirjoittamia, useimmiten englanniksi."
+
+msgid "No trailer available."
+msgstr "Traileria ei ole."
+
+msgid "Non-binary"
+msgstr "Muunsukupuolinen"
+
+msgid "Not found network connection..."
+msgstr "Verkkoyhteyttä ei löydy..."
+
+msgid "Nothing found for: %s"
+msgstr "Ei tuloksia haulle: %s"
+
+msgid "Nothing found for: %s or no answer in kinopoisk.ru"
+msgstr "Ei tuloksia haulle: %s tai kinopoisk.ru ei vastaa"
+
+msgid "Now: %s"
+msgstr "Nyt: %s"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Official"
+msgstr "Virallinen"
+
+msgid "Only current info"
+msgstr "Vain nykyiset tiedot"
+
+msgid "Only current poster"
+msgstr "Vain nykyinen juliste"
+
+msgid "Only poster"
+msgstr "Vain juliste"
+
+msgid "Open VirtualKeyBoard"
+msgstr "Avaa virtuaalinäppäimistö"
+
+msgid "Open plugin if there is no event"
+msgstr "Avaa laajennus myös ilman ohjelmaa"
+
+msgid "Open yt-trailer setup"
+msgstr "Avaa YouTube-trailerin asetukset"
+
+msgid "Opening credits"
+msgstr "Alkutekstit"
+
+msgid "Option for all images"
+msgstr "Vaihtoehto kaikille image-versioille"
+
+msgid "Option only python 2.7 images"
+msgstr "Vaihtoehto vain python 2.7 -imageille"
+
+msgid "Original title:"
+msgstr "Alkuperäinen nimi:"
+
+msgid "Page down"
+msgstr "Sivu alas"
+
+msgid "Page up"
+msgstr "Sivu ylös"
+
+msgid "Person"
+msgstr "Henkilö"
+
+msgid "Pilot"
+msgstr "Pilottijakso"
+
+msgid "Planned"
+msgstr "Suunniteltu"
+
+msgid "Play"
+msgstr "Toista"
+
+msgid "Please select the matching entry:"
+msgstr "Valitse oikea kohta:"
+
+msgid "Popular movies"
+msgstr "Suosittuja elokuvia"
+
+msgid "Popular series"
+msgstr "Suositut sarjat"
+
+msgid "Post production"
+msgstr "Jälkituotanto"
+
+msgid "Poster %s saved!"
+msgstr "Juliste %s tallennettu!"
+
+msgid "Poster Preview"
+msgstr "Julisteen esikatselu"
+
+msgid "Poster Preview (TMBD)"
+msgstr "Julisteen esikatselu (TMBD)"
+
+msgid "Posters"
+msgstr "Julisteet"
+
+msgid "Press OK"
+msgstr "Paina OK"
+
+msgid "Press OK for manual search YT-Trailer."
+msgstr "Paina OK hakeaksesi YouTube-traileria käsin."
+
+msgid "Previous image"
+msgstr "Edellinen kuva"
+
+msgid "Previous list page / overview up"
+msgstr "Edellinen sivu / kuvaus ylös"
+
+msgid "Previous result page"
+msgstr "Edellinen tulossivu"
+
+msgid "Problems with YT-Feeds!"
+msgstr "Ongelmia YouTube-syötteiden kanssa!"
+
+msgid "Producers"
+msgstr "Tuottajat"
+
+msgid "Profile movielist context menu"
+msgstr "Profiili tallennelistan valikossa"
+
+msgid "Profile: kinopoisk.ru"
+msgstr "Profiili: kinopoisk.ru"
+
+msgid "Profile: themoviedb.org"
+msgstr "Profiili: themoviedb.org"
+
+msgid "Promo"
+msgstr "Promo"
+
+msgid "Published"
+msgstr "Julkaistu"
+
+msgid "Query details from the Internet Movie Database"
+msgstr "Tiedot Internet Movie Databasesta"
+
+msgid "RADIO"
+msgstr "RADIO"
+
+msgid "RED"
+msgstr "PUNAINEN"
+
+msgid "Rating"
+msgstr "Arvio"
+
+msgid "Rating:"
+msgstr "Arvosana:"
+
+msgid "Recommendations"
+msgstr "Suositukset"
+
+msgid "Release:"
+msgstr "Julkaisu:"
+
+msgid "Remove all posters?"
+msgstr "Poistetaanko kaikki julisteet?"
+
+msgid ""
+"Remove current poster and info for:\n"
+"%s ?"
+msgstr ""
+"Poistetaanko nykyinen juliste ja tiedot kohteelle:\n"
+"%s ?"
+
+msgid "Remove poster / info"
+msgstr "Poista juliste / tiedot"
+
+msgid "Rent/Buy"
+msgstr "Vuokraa/osta"
+
+msgid "Resolution of the saved backdrop"
+msgstr "Tallennetun taustakuvan resoluutio"
+
+msgid "Resolution of the saved cover"
+msgstr "Tallennetun kansikuvan resoluutio"
+
+msgid "Restart the GUI now?"
+msgstr "Käynnistetäänkö GUI uudelleen nyt?"
+
+msgid "Results for %s"
+msgstr "Tulokset: %s"
+
+msgid "Results in list mode"
+msgstr "Tulokset listassa"
+
+msgid "Returning series"
+msgstr "Jatkuva sarja"
+
+msgid "Revenue"
+msgstr "Tuotot"
+
+msgid "Reviews"
+msgstr "Arvostelut"
+
+msgid "Roles duplicated"
+msgstr "Dubatut roolit"
+
+msgid "Roles duplicated:"
+msgstr "Dubatut roolit:"
+
+msgid "Rumored"
+msgstr "Huhuttu"
+
+msgid "Runtime:"
+msgstr "Kesto:"
+
+msgid "Save"
+msgstr "Tallenna"
+
+msgid "Save description + cover + backdrop"
+msgstr "Tallenna kuvaus + kansikuva + taustakuva"
+
+msgid "Save info / poster"
+msgstr "Tallenna tiedot / juliste"
+
+msgid "Save movie backdrop"
+msgstr "Tallenna elokuvan tausta"
+
+msgid "Save movie cover"
+msgstr "Tallenna elokuvan kansi"
+
+msgid "Save movie description"
+msgstr "Tallenna elokuvan kuvaus"
+
+msgid ""
+"Save poster and info for:\n"
+" %s ?"
+msgstr ""
+"Tallennetaanko juliste ja tiedot kohteelle:\n"
+" %s ?"
+
+msgid "Search TV-series"
+msgstr "Hae TV-sarja"
+
+msgid "Search Trailer"
+msgstr "Hae traileri"
+
+msgid "Search YouTube trailer"
+msgstr "Hae traileri YouTubesta"
+
+msgid "Search event in TMBD"
+msgstr "Hae ohjelma TMBD:stä"
+
+msgid "Search for %s ..."
+msgstr "Etsi %s ..."
+
+msgid "Search for Movie:"
+msgstr "Etsi elokuva:"
+
+msgid "Search for movie in TMBD"
+msgstr "Hae elokuva TMBD:stä"
+
+msgid "Search in kinopoisk.ru ,please wait ..."
+msgstr "Haetaan kinopoisk.ru:sta, odota..."
+
+msgid "Search in themoviedb.org ,please wait ..."
+msgstr "Haetaan themoviedb.org:sta, odota..."
+
+msgid "Search movie in TMBD"
+msgstr "Hae elokuva TMBD:stä"
+
+msgid "Search on alternative language"
+msgstr "Hae vaihtoehtoisella kielellä"
+
+msgid "Search results for: %s"
+msgstr "Hakutulokset: %s"
+
+msgid "Search screen"
+msgstr "Hakunäkymä"
+
+msgid "Search yt-trailer for event"
+msgstr "Hae YouTube-traileri ohjelmalle"
+
+msgid "Season"
+msgstr "Kausi"
+
+msgid "Seasons"
+msgstr "Kaudet"
+
+msgid "Seasons and episodes"
+msgstr "Kaudet ja jaksot"
+
+msgid "Seasons number"
+msgstr "Kausien määrä"
+
+msgid "Seasons:"
+msgstr "Kaudet:"
+
+msgid "Select Profile"
+msgstr "Valitse profiili"
+
+msgid "Select a movie or series first"
+msgstr "Valitse ensin elokuva tai sarja"
+
+msgid "Select action:"
+msgstr "Valitse toiminto:"
+
+msgid "Select folder for covers"
+msgstr "Kansikuvien kansio"
+
+msgid "Select from Favourites"
+msgstr "Valitse suosikeista"
+
+msgid "Select the search language"
+msgstr "Hakukieli"
+
+msgid "Select your skins"
+msgstr "Ulkoasu"
+
+msgid "Selection down"
+msgstr "Valinta alas"
+
+msgid "Selection up"
+msgstr "Valinta ylös"
+
+msgid "Series"
+msgstr "Sarja"
+
+msgid "Series airing today"
+msgstr "Tänään esitettävät sarjat"
+
+msgid "Series on the air"
+msgstr "Esityksessä olevat sarjat"
+
+msgid "Set extended search filter, e.g. ru."
+msgstr "Laajennettu hakusuodatin, esim. ru."
+
+msgid "Settings"
+msgstr "Asetukset"
+
+msgid "Settings TMBD Details Plugin..."
+msgstr "TMBD:n asetukset..."
+
+msgid "Setup"
+msgstr "Asetukset"
+
+msgid "Setup menu"
+msgstr "Asetusvalikko"
+
+msgid "Show \"TMBD Details: current event\" in extensions menu"
+msgstr "Näytä \"TMBD Tiedot: nykyinen ohjelma\" laajennusvalikossa"
+
+msgid "Show Trailer"
+msgstr "Näytä traileri"
+
+msgid "Show backdrop images"
+msgstr "Näytä taustakuvat"
+
+msgid "Show cast photos"
+msgstr "Näytä näyttelijöiden kuvat"
+
+msgid "Show details"
+msgstr "Näytä yksityiskohdat"
+
+msgid "Show details if single result"
+msgstr "Näytä tiedot, jos tulos on yksi"
+
+msgid "Show info for all types of movies"
+msgstr "Näytä tiedot kaikille elokuvatyypeille"
+
+msgid "Show movie details"
+msgstr "Näytä elokuvan tiedot"
+
+msgid "Show plugin in channel selection context menu"
+msgstr "Näytä laajennus kanavalistan valikossa"
+
+msgid "Show search results"
+msgstr "Näytä tulokset"
+
+msgid "Similar"
+msgstr "Samankaltaiset"
+
+msgid "Similar movies"
+msgstr "Samanlaisia elokuvia"
+
+msgid "Small poster"
+msgstr "Pieni juliste"
+
+msgid "Spoken languages"
+msgstr "Puhutut kielet"
+
+msgid "Stop the running movie first."
+msgstr "Pysäytä ensin toistettava elokuva."
+
+msgid "Streaming:"
+msgstr "Suoratoisto:"
+
+msgid "Studio:"
+msgstr "Studio:"
+
+msgid "Studios"
+msgstr "Studiot"
+
+msgid "SubsSupport downloader"
+msgstr "SubsSupport-lataus"
+
+msgid "SubsSupportPro downloader"
+msgstr "SubsSupportPro-lataus"
+
+msgid "TEXT"
+msgstr "TEKSTI"
+
+msgid "TMBD Details"
+msgstr "TMBD Tiedot"
+
+msgid ""
+"TMBD Details Plugin\n"
+"Developer: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+msgstr ""
+"TMBD Tiedot\n"
+"Kehittäjät: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+
+msgid "TMBD Details:current event"
+msgstr "TMBD Tiedot: nykyinen ohjelma"
+
+msgid "TMBD details for event"
+msgstr "TMBD tiedot ohjelmalle"
+
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (näyttelijät, trailerit, kuvat...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "TMDB API-avain ('intern': sisäinen avain)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "TMDB-listat (suositut, parhaiksi arvioidut...)"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "Teaser"
+msgstr "Teaser"
+
+msgid "Text editing"
+msgstr "Tekstin muokkaus"
+
+msgid "The Internet Movie Database"
+msgstr "The Internet Movie Database"
+
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Tämä toiminto vaatii python3-requests:\n"
+"opkg install python3-requests"
+
+msgid "Total results: %s"
+msgstr "Tuloksia yhteensä: %s"
+
+msgid "Trailer"
+msgstr "Traileri"
+
+msgid "Trailer could not be played."
+msgstr "Traileria ei voitu toistaa."
+
+msgid "Trailers"
+msgstr "Trailerit"
+
+msgid "Trending today"
+msgstr "Suositut tänään"
+
+msgid "Unknown error!"
+msgstr "Tuntematon virhe!"
+
+msgid "Upcoming movies"
+msgstr "Tulevia elokuvia"
+
+msgid "Use DASH MP4 format"
+msgstr "Käytä DASH MP4 -muotoa"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "Käytä DASH MP4 -muotoa tarvittaessa."
+
+msgid "User Rating"
+msgstr "Käyttäjien arvio"
+
+msgid "Vignette"
+msgstr "Vinjetti"
+
+msgid "Votes"
+msgstr "Äänet"
+
+msgid "What exactly do you want to delete?"
+msgstr "Mitä haluat poistaa?"
+
+msgid ""
+"What maximum resolution used, if available.\n"
+"If you have a slow Internet connection, you can use a lower resolution."
+msgstr ""
+"Suurin käytettävä resoluutio, jos saatavilla.\n"
+"Hitaalla yhteydellä voit käyttää pienempää resoluutiota."
+
+msgid "When not enabled, Player close with only stop key."
+msgstr "Kun pois käytöstä, soitin sulkeutuu vain STOP-näppäimellä."
+
+msgid "Write event to new eit-file:\n"
+msgstr "Kirjoita ohjelma uuteen eit-tiedostoon:\n"
+
+msgid "Write to new meta-file for:\n"
+msgstr "Kirjoita uusi meta-tiedosto kohteelle:\n"
+
+msgid "YELLOW"
+msgstr "KELTAINEN"
+
+msgid "YT Trailer-List"
+msgstr "YouTube-trailerilista"
+
+msgid "YT-Trailer Player"
+msgstr "YouTube-trailerisoitin"
+
+msgid "YT-Trailer Setup"
+msgstr "YouTube-trailerin asetukset"
+
+msgid "Yes"
+msgstr "Kyllä"
+
+msgid "Yes,but write new meta-file"
+msgstr "Kyllä, mutta kirjoita uusi meta-tiedosto"
+
+msgid "YouTube refused the stream."
+msgstr "YouTube hylkäsi suoratoiston."
+
+msgid "ask user"
+msgstr "kysy"
+
+msgid "choice now/next event"
+msgstr "valitse nykyinen/seuraava ohjelma"
+
+msgid "classic TMBD"
+msgstr "klassinen TMBD"
+
+msgid "close"
+msgstr "sulje"
+
+msgid "disabled"
+msgstr "pois käytöstä"
+
+msgid "kinopoisk.ru"
+msgstr "kinopoisk.ru"
+
+msgid "kinopoisk.ru (only russian language)"
+msgstr "kinopoisk.ru (vain venäjäksi)"
+
+msgid "leave YT-Trailer player..."
+msgstr "poistutaan YouTube-soittimesta..."
+
+msgid "no user rating yet"
+msgstr "ei vielä arvioita"
+
+msgid "only current event"
+msgstr "vain nykyinen ohjelma"
+
+msgid "only current profile"
+msgstr "vain nykyinen profiili"
+
+msgid "page "
+msgstr "sivu "
+
+msgid "run first"
+msgstr "käynnistä ensimmäinen"
+
+msgid "show VCS..."
+msgstr "näytä VCS..."
+
+msgid "show list"
+msgstr "näytä lista"
+
+msgid "themoviedb.org"
+msgstr "themoviedb.org"
+
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} jakso"
+msgstr[1] "{n} jaksoa"

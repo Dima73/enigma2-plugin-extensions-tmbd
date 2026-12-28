@@ -1,0 +1,1121 @@
+# TMBD plugin translations
+msgid ""
+msgstr ""
+"Project-Id-Version: TMBD 9.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
+"PO-Revision-Date: 2026-12-28 12:00+0100\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " (%s times)\n"
+msgstr " (%s φορές)\n"
+
+msgid " (%s votes)\n"
+msgstr " (%s ψήφοι)\n"
+
+msgid " User Rating: "
+msgstr " Βαθμολογία χρηστών: "
+
+msgid " as alternative language"
+msgstr " ως εναλλακτική γλώσσα"
+
+msgid " min."
+msgstr " λεπ."
+
+msgid " times"
+msgstr " φορές"
+
+msgid "\"TMBD Details: current event\" quick button"
+msgstr "Γρήγορο πλήκτρο \"TMBD Λεπτομέρειες: τρέχουσα εκπομπή\""
+
+msgid "%d bytes"
+msgstr "%d bytes"
+
+msgid ""
+"%s\n"
+"Profile: %s\n"
+"Select event for search:"
+msgstr ""
+"%s\n"
+"Προφίλ: %s\n"
+"Επιλέξτε εκπομπή για αναζήτηση:"
+
+msgid "%s eit-file removed!"
+msgstr "Το αρχείο eit %s διαγράφηκε!"
+
+msgid "%s meta-file removed!"
+msgstr "Το αρχείο meta %s διαγράφηκε!"
+
+msgid "%s poster removed!"
+msgstr "Η αφίσα %s διαγράφηκε!"
+
+msgid "/ Duration: "
+msgstr "/ Διάρκεια: "
+
+msgid "0 min."
+msgstr "0 λεπ."
+
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: εικόνα   CH+/-: 9 εικόνες"
+
+msgid "< empty >"
+msgstr "< κενό >"
+
+msgid "< text >"
+msgstr "< κείμενο >"
+
+msgid "Activate Poster Preview"
+msgstr "Ενεργοποίηση προεπισκόπησης αφίσας"
+
+msgid "Actors"
+msgstr "Ηθοποιοί"
+
+msgid "Actors:"
+msgstr "Ηθοποιοί:"
+
+msgid "Add \"Search event in TMBD\"  to event menu"
+msgstr "Προσθήκη \"Αναζήτηση εκπομπής στο TMBD\" στο μενού εκπομπής"
+
+msgid "Add \"open plugin VCS\" Info/EPG Button to nStreamVOD"
+msgstr "Προσθήκη πλήκτρου Info/EPG \"άνοιγμα VCS\" στο nStreamVOD"
+
+msgid "Add \"search in TMBD\" Info/EPG Button to nStreamVOD"
+msgstr "Προσθήκη πλήκτρου Info/EPG \"αναζήτηση στο TMBD\" στο nStreamVOD"
+
+msgid "Add yt-trailer to context menu EPG"
+msgstr "Προσθήκη τρέιλερ YouTube στο μενού του EPG"
+
+msgid "Age"
+msgstr "Ηλικία"
+
+msgid "Age:"
+msgstr "Ηλικία:"
+
+msgid "Aired"
+msgstr "Προβλήθηκε"
+
+msgid "All details (TMDB)"
+msgstr "Όλες οι λεπτομέρειες (TMDB)"
+
+msgid "All posters for movie"
+msgstr "Όλες οι αφίσες της ταινίας"
+
+msgid "All posters removed!"
+msgstr "Όλες οι αφίσες διαγράφηκαν!"
+
+msgid "Alternative language"
+msgstr "Εναλλακτική γλώσσα"
+
+msgid "Alternative language for search"
+msgstr "Εναλλακτική γλώσσα αναζήτησης"
+
+msgid "Appeared"
+msgstr "Κυκλοφορία"
+
+msgid "Appeared: "
+msgstr "Κυκλοφορία: "
+
+msgid "Author"
+msgstr "Συγγραφέας"
+
+msgid "Author:"
+msgstr "Συγγραφέας:"
+
+msgid "Back 9 images"
+msgstr "9 εικόνες πίσω"
+
+msgid "Backdrop saved!"
+msgstr "Το φόντο αποθηκεύτηκε!"
+
+msgid "Backdrops"
+msgstr "Φόντα"
+
+msgid "Backdrops / posters / logos"
+msgstr "Φόντα / αφίσες / λογότυπα"
+
+msgid "Behavior after searching trailers"
+msgstr "Συμπεριφορά μετά την αναζήτηση τρέιλερ"
+
+msgid "Behind the scenes"
+msgstr "Πίσω από τις κάμερες"
+
+msgid "Best rated movies"
+msgstr "Ταινίες με την υψηλότερη βαθμολογία"
+
+msgid "Best rated series"
+msgstr "Σειρές με την υψηλότερη βαθμολογία"
+
+msgid "Best resolution for first found"
+msgstr "Καλύτερη ανάλυση για το πρώτο αποτέλεσμα"
+
+msgid "Birthplace"
+msgstr "Τόπος γέννησης"
+
+msgid "Bloopers"
+msgstr "Bloopers"
+
+msgid "Born"
+msgstr "Γέννηση"
+
+msgid "Budget"
+msgstr "Προϋπολογισμός"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: σελίδα   MENU: ρυθμίσεις"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: κύλιση κειμένου"
+
+msgid "Cancel"
+msgstr "Άκυρο"
+
+msgid "Canceled"
+msgstr "Ακυρώθηκε"
+
+msgid "Cast"
+msgstr "Ηθοποιοί"
+
+msgid "Cast and crew"
+msgstr "Ηθοποιοί και συντελεστές"
+
+msgid "Certification"
+msgstr "Καταλληλότητα"
+
+msgid "Change Poster Preview position"
+msgstr "Αλλαγή θέσης προεπισκόπησης αφίσας"
+
+msgid "Change profile"
+msgstr "Αλλαγή προφίλ"
+
+msgid "Channel Selection"
+msgstr "Επιλογή καναλιών"
+
+msgid "Check SSL certificate"
+msgstr "Έλεγχος πιστοποιητικού SSL"
+
+msgid "Check status Internet"
+msgstr "Έλεγχος σύνδεσης Internet"
+
+msgid "Choice database to search"
+msgstr "Βάση δεδομένων αναζήτησης"
+
+msgid "Choice profile in search"
+msgstr "Επιλογή προφίλ στην αναζήτηση"
+
+msgid "Choice profile in search:"
+msgstr "Επιλογή προφίλ στην αναζήτηση:"
+
+msgid "Choose a movie list"
+msgstr "Επιλέξτε λίστα ταινιών"
+
+msgid "Choose action:"
+msgstr "Επιλέξτε ενέργεια:"
+
+msgid "Clip"
+msgstr "Κλιπ"
+
+msgid "Close Player with exit-key"
+msgstr "Κλείσιμο προγράμματος αναπαραγωγής με το πλήκτρο EXIT"
+
+msgid "Close plugin EXIT Button"
+msgstr "Το πλήκτρο EXIT κλείνει το πρόσθετο"
+
+msgid "Close plugin?"
+msgstr "Κλείσιμο του πρόσθετου;"
+
+msgid "Collapse"
+msgstr "Σύμπτυξη"
+
+msgid "Collection"
+msgstr "Συλλογή"
+
+msgid "Countries:"
+msgstr "Χώρες:"
+
+msgid "Country"
+msgstr "Χώρα"
+
+msgid "Country (age rating / streaming)"
+msgstr "Χώρα (καταλληλότητα / streaming)"
+
+msgid "Country:"
+msgstr "Χώρα:"
+
+msgid "Cover and backdrop resolution"
+msgstr "Ανάλυση εξωφύλλου και φόντου"
+
+msgid "Cover saved!"
+msgstr "Το εξώφυλλο αποθηκεύτηκε!"
+
+msgid "Created by:"
+msgstr "Δημιουργοί:"
+
+msgid "Crew"
+msgstr "Συντελεστές"
+
+msgid "Current movies in cinemas"
+msgstr "Ταινίες στους κινηματογράφους"
+
+msgid "Current poster and info"
+msgstr "Τρέχουσα αφίσα και πληροφορίες"
+
+msgid "Data processing method for Kinopoisk.ru"
+msgstr "Μέθοδος επεξεργασίας δεδομένων για το Kinopoisk.ru"
+
+msgid "Deactivate Poster Preview"
+msgstr "Απενεργοποίηση προεπισκόπησης αφίσας"
+
+msgid "Delete movie EIT file"
+msgstr "Διαγραφή του αρχείου EIT της ταινίας"
+
+msgid "Details"
+msgstr "Λεπτομέρειες"
+
+msgid "Details for: %s"
+msgstr "Λεπτομέρειες για: %s"
+
+msgid "Died"
+msgstr "Θάνατος"
+
+msgid "Director"
+msgstr "Σκηνοθέτης"
+
+msgid "Director:"
+msgstr "Σκηνοθέτης:"
+
+msgid "Duration"
+msgstr "Διάρκεια"
+
+msgid "EIT file deleted!"
+msgstr "Το αρχείο EIT διαγράφηκε!"
+
+msgid "EPGSelection (context menu)"
+msgstr "Επιλογή EPG (μενού)"
+
+msgid "EPGSelection/EventView/EventInfo plugins"
+msgstr "Επιλογή EPG/Προβολή εκπομπής/πρόσθετα πληροφοριών"
+
+msgid "Edit search"
+msgstr "Επεξεργασία αναζήτησης"
+
+msgid "Edit text to search for"
+msgstr "Επεξεργασία κειμένου αναζήτησης"
+
+msgid "Ended"
+msgstr "Ολοκληρώθηκε"
+
+msgid "Enter or choose event for search ..."
+msgstr "Εισαγάγετε ή επιλέξτε εκπομπή για αναζήτηση..."
+
+msgid "Enter text for search YT-Trailer:"
+msgstr "Κείμενο για αναζήτηση τρέιλερ YouTube:"
+
+msgid "Enter text to search for"
+msgstr "Εισαγάγετε κείμενο αναζήτησης"
+
+msgid "Episodes"
+msgstr "Επεισόδια"
+
+msgid "Episodes number"
+msgstr "Αριθμός επεισοδίων"
+
+msgid "Event mode for search"
+msgstr "Εκπομπή για αναζήτηση"
+
+msgid "EventView (context menu)/EventInfo plugins"
+msgstr "Προβολή εκπομπής (μενού)/πρόσθετα πληροφοριών"
+
+msgid "Examples languages"
+msgstr "Παραδείγματα γλωσσών"
+
+msgid "Exit"
+msgstr "Έξοδος"
+
+msgid "Expand"
+msgstr "Ανάπτυξη"
+
+msgid "Expand/collapse season"
+msgstr "Ανάπτυξη/σύμπτυξη σεζόν"
+
+msgid "Extended search filter"
+msgstr "Εκτεταμένο φίλτρο αναζήτησης"
+
+msgid "Featurette"
+msgstr "Featurette"
+
+msgid "Female"
+msgstr "Γυναίκα"
+
+msgid "Filmography"
+msgstr "Φιλμογραφία"
+
+msgid "Forward 9 images"
+msgstr "9 εικόνες μπροστά"
+
+msgid "GREEN"
+msgstr "ΠΡΑΣΙΝΟ"
+
+msgid "Gender"
+msgstr "Φύλο"
+
+msgid "Genre"
+msgstr "Είδος"
+
+msgid "Genre:"
+msgstr "Είδος:"
+
+msgid "Guest stars"
+msgstr "Guest stars"
+
+msgid "HELP"
+msgstr "ΒΟΗΘΕΙΑ"
+
+msgid "How many search results will be returned in list mode."
+msgstr "Πόσα αποτελέσματα εμφανίζονται στη λίστα."
+
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: κριτικές   3: εικόνες   5: περισσότερα"
+
+msgid "Images"
+msgstr "Εικόνες"
+
+msgid "In production"
+msgstr "Σε παραγωγή"
+
+msgid "Include adult content"
+msgstr "Συμπερίληψη περιεχομένου ενηλίκων"
+
+msgid "Info:"
+msgstr "Πληροφορίες:"
+
+msgid "Interview"
+msgstr "Συνέντευξη"
+
+msgid "Keywords"
+msgstr "Λέξεις-κλειδιά"
+
+msgid ""
+"Kinopoisk.ru\n"
+"Developer: Dima73(Dimitrij) 2012/2014"
+msgstr ""
+"Kinopoisk.ru\n"
+"Προγραμματιστής: Dima73(Dimitrij) 2012/2014"
+
+msgid "Known acting credits"
+msgstr "Γνωστοί ρόλοι"
+
+msgid "Known as: "
+msgstr "Γνωστός επίσης ως: "
+
+msgid "Known for"
+msgstr "Γνωστός για"
+
+msgid "Known for:"
+msgstr "Γνωστός για:"
+
+msgid "Language:"
+msgstr "Γλώσσα:"
+
+msgid "Large poster"
+msgstr "Μεγάλη αφίσα"
+
+msgid "Last episode"
+msgstr "Τελευταίο επεισόδιο"
+
+msgid ""
+"Library lmxl is not installed!\n"
+"Try to install the library again or change the method of processing data in the settings menu."
+msgstr ""
+"Η βιβλιοθήκη lxml δεν είναι εγκατεστημένη!\n"
+"Εγκαταστήστε την ξανά ή αλλάξτε τη μέθοδο επεξεργασίας δεδομένων στις ρυθμίσεις."
+
+msgid "List shows as search results"
+msgstr "Λίστα ως αποτελέσματα αναζήτησης"
+
+msgid "List: kinopoisk.ru / themoviedb.org"
+msgstr "Λίστα: kinopoisk.ru / themoviedb.org"
+
+msgid "List: themoviedb.org / kinopoisk.ru"
+msgstr "Λίστα: themoviedb.org / kinopoisk.ru"
+
+msgid "Lists"
+msgstr "Λίστες"
+
+msgid "Loading trailer..."
+msgstr "Φόρτωση τρέιλερ..."
+
+msgid "Loading..."
+msgstr "Φόρτωση..."
+
+msgid "Logos"
+msgstr "Λογότυπα"
+
+msgid "Lookup in TMBD"
+msgstr "Αναζήτηση στο TMBD"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Main language"
+msgstr "Κύρια γλώσσα"
+
+msgid "Male"
+msgstr "Άνδρας"
+
+msgid "Manual input"
+msgstr "Χειροκίνητη εισαγωγή"
+
+msgid "Manual search"
+msgstr "Χειροκίνητη αναζήτηση"
+
+msgid "More"
+msgstr "Περισσότερα"
+
+msgid "Movie"
+msgstr "Ταινία"
+
+msgid "Movie description saved!"
+msgstr "Η περιγραφή της ταινίας αποθηκεύτηκε!"
+
+msgid "NONE"
+msgstr "ΚΑΝΕΝΑ"
+
+msgid "Network:"
+msgstr "Κανάλι:"
+
+msgid "Next episode"
+msgstr "Επόμενο επεισόδιο"
+
+msgid "Next image"
+msgstr "Επόμενη εικόνα"
+
+msgid "Next list page / overview down"
+msgstr "Επόμενη σελίδα / περιγραφή κάτω"
+
+msgid "Next result page"
+msgstr "Επόμενη σελίδα αποτελεσμάτων"
+
+msgid "Next: %s"
+msgstr "Επόμενη: %s"
+
+msgid "No"
+msgstr "Όχι"
+
+msgid "No acting credits found"
+msgstr "Δεν βρέθηκαν ρόλοι"
+
+msgid "No connect to kinopoisk.ru..."
+msgstr "Δεν υπάρχει σύνδεση με το kinopoisk.ru..."
+
+msgid "No connect to www.themoviedb.org"
+msgstr "Δεν υπάρχει σύνδεση με το www.themoviedb.org"
+
+msgid "No description available."
+msgstr "Δεν υπάρχει περιγραφή."
+
+msgid "No images."
+msgstr "Δεν υπάρχουν εικόνες."
+
+msgid "No rating"
+msgstr "Χωρίς βαθμολογία"
+
+msgid "No results for %s"
+msgstr "Δεν βρέθηκαν αποτελέσματα για %s"
+
+msgid "No results found"
+msgstr "Δεν βρέθηκαν αποτελέσματα"
+
+msgid "No results found, or does not respond!"
+msgstr "Δεν βρέθηκαν αποτελέσματα ή δεν υπάρχει απάντηση!"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"Δεν υπάρχουν ακόμη κριτικές για %s.\n"
+"\n"
+"Οι κριτικές του TMDB γράφονται από τους χρήστες του, κυρίως στα αγγλικά."
+
+msgid "No trailer available."
+msgstr "Δεν υπάρχει τρέιλερ."
+
+msgid "Non-binary"
+msgstr "Μη δυαδικό"
+
+msgid "Not found network connection..."
+msgstr "Δεν βρέθηκε σύνδεση δικτύου..."
+
+msgid "Nothing found for: %s"
+msgstr "Δεν βρέθηκε τίποτα για: %s"
+
+msgid "Nothing found for: %s or no answer in kinopoisk.ru"
+msgstr "Δεν βρέθηκε τίποτα για: %s ή το kinopoisk.ru δεν απαντά"
+
+msgid "Now: %s"
+msgstr "Τώρα: %s"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Official"
+msgstr "Επίσημο"
+
+msgid "Only current info"
+msgstr "Μόνο τρέχουσες πληροφορίες"
+
+msgid "Only current poster"
+msgstr "Μόνο τρέχουσα αφίσα"
+
+msgid "Only poster"
+msgstr "Μόνο αφίσα"
+
+msgid "Open VirtualKeyBoard"
+msgstr "Άνοιγμα εικονικού πληκτρολογίου"
+
+msgid "Open plugin if there is no event"
+msgstr "Άνοιγμα του πρόσθετου και χωρίς εκπομπή"
+
+msgid "Open yt-trailer setup"
+msgstr "Ρυθμίσεις τρέιλερ YouTube"
+
+msgid "Opening credits"
+msgstr "Τίτλοι αρχής"
+
+msgid "Option for all images"
+msgstr "Επιλογή για όλα τα images"
+
+msgid "Option only python 2.7 images"
+msgstr "Επιλογή μόνο για images python 2.7"
+
+msgid "Original title:"
+msgstr "Πρωτότυπος τίτλος:"
+
+msgid "Page down"
+msgstr "Σελίδα κάτω"
+
+msgid "Page up"
+msgstr "Σελίδα πάνω"
+
+msgid "Person"
+msgstr "Πρόσωπο"
+
+msgid "Pilot"
+msgstr "Πιλοτικό επεισόδιο"
+
+msgid "Planned"
+msgstr "Σχεδιάζεται"
+
+msgid "Play"
+msgstr "Αναπαραγωγή"
+
+msgid "Please select the matching entry:"
+msgstr "Επιλέξτε την αντίστοιχη καταχώριση:"
+
+msgid "Popular movies"
+msgstr "Δημοφιλείς ταινίες"
+
+msgid "Popular series"
+msgstr "Δημοφιλείς σειρές"
+
+msgid "Post production"
+msgstr "Μετα-παραγωγή"
+
+msgid "Poster %s saved!"
+msgstr "Η αφίσα %s αποθηκεύτηκε!"
+
+msgid "Poster Preview"
+msgstr "Προεπισκόπηση αφίσας"
+
+msgid "Poster Preview (TMBD)"
+msgstr "Προεπισκόπηση αφίσας (TMBD)"
+
+msgid "Posters"
+msgstr "Αφίσες"
+
+msgid "Press OK"
+msgstr "Πατήστε OK"
+
+msgid "Press OK for manual search YT-Trailer."
+msgstr "Πατήστε OK για χειροκίνητη αναζήτηση τρέιλερ YouTube."
+
+msgid "Previous image"
+msgstr "Προηγούμενη εικόνα"
+
+msgid "Previous list page / overview up"
+msgstr "Προηγούμενη σελίδα / περιγραφή πάνω"
+
+msgid "Previous result page"
+msgstr "Προηγούμενη σελίδα αποτελεσμάτων"
+
+msgid "Problems with YT-Feeds!"
+msgstr "Προβλήματα με τις ροές του YouTube!"
+
+msgid "Producers"
+msgstr "Παραγωγοί"
+
+msgid "Profile movielist context menu"
+msgstr "Προφίλ στο μενού της λίστας εγγραφών"
+
+msgid "Profile: kinopoisk.ru"
+msgstr "Προφίλ: kinopoisk.ru"
+
+msgid "Profile: themoviedb.org"
+msgstr "Προφίλ: themoviedb.org"
+
+msgid "Promo"
+msgstr "Promo"
+
+msgid "Published"
+msgstr "Δημοσιεύτηκε"
+
+msgid "Query details from the Internet Movie Database"
+msgstr "Λεπτομέρειες από το Internet Movie Database"
+
+msgid "RADIO"
+msgstr "RADIO"
+
+msgid "RED"
+msgstr "ΚΟΚΚΙΝΟ"
+
+msgid "Rating"
+msgstr "Βαθμολογία"
+
+msgid "Rating:"
+msgstr "Βαθμολογία:"
+
+msgid "Recommendations"
+msgstr "Προτάσεις"
+
+msgid "Release:"
+msgstr "Κυκλοφορία:"
+
+msgid "Remove all posters?"
+msgstr "Διαγραφή όλων των αφισών;"
+
+msgid ""
+"Remove current poster and info for:\n"
+"%s ?"
+msgstr ""
+"Διαγραφή της τρέχουσας αφίσας και των πληροφοριών για:\n"
+"%s ;"
+
+msgid "Remove poster / info"
+msgstr "Διαγραφή αφίσας / πληροφοριών"
+
+msgid "Rent/Buy"
+msgstr "Ενοικίαση/αγορά"
+
+msgid "Resolution of the saved backdrop"
+msgstr "Ανάλυση αποθηκευμένου φόντου"
+
+msgid "Resolution of the saved cover"
+msgstr "Ανάλυση αποθηκευμένου εξωφύλλου"
+
+msgid "Restart the GUI now?"
+msgstr "Επανεκκίνηση του GUI τώρα;"
+
+msgid "Results for %s"
+msgstr "Αποτελέσματα για %s"
+
+msgid "Results in list mode"
+msgstr "Αποτελέσματα στη λίστα"
+
+msgid "Returning series"
+msgstr "Σειρά σε εξέλιξη"
+
+msgid "Revenue"
+msgstr "Έσοδα"
+
+msgid "Reviews"
+msgstr "Κριτικές"
+
+msgid "Roles duplicated"
+msgstr "Ρόλοι μεταγλώττισης"
+
+msgid "Roles duplicated:"
+msgstr "Ρόλοι μεταγλώττισης:"
+
+msgid "Rumored"
+msgstr "Φήμες"
+
+msgid "Runtime:"
+msgstr "Διάρκεια:"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Save description + cover + backdrop"
+msgstr "Αποθήκευση περιγραφής + εξωφύλλου + φόντου"
+
+msgid "Save info / poster"
+msgstr "Αποθήκευση πληροφοριών / αφίσας"
+
+msgid "Save movie backdrop"
+msgstr "Αποθήκευση φόντου ταινίας"
+
+msgid "Save movie cover"
+msgstr "Αποθήκευση εξωφύλλου ταινίας"
+
+msgid "Save movie description"
+msgstr "Αποθήκευση περιγραφής ταινίας"
+
+msgid ""
+"Save poster and info for:\n"
+" %s ?"
+msgstr ""
+"Αποθήκευση αφίσας και πληροφοριών για:\n"
+" %s ;"
+
+msgid "Search TV-series"
+msgstr "Αναζήτηση τηλεοπτικής σειράς"
+
+msgid "Search Trailer"
+msgstr "Αναζήτηση τρέιλερ"
+
+msgid "Search YouTube trailer"
+msgstr "Αναζήτηση τρέιλερ στο YouTube"
+
+msgid "Search event in TMBD"
+msgstr "Αναζήτηση εκπομπής στο TMBD"
+
+msgid "Search for %s ..."
+msgstr "Αναζήτηση για %s ..."
+
+msgid "Search for Movie:"
+msgstr "Αναζήτηση ταινίας:"
+
+msgid "Search for movie in TMBD"
+msgstr "Αναζήτηση της ταινίας στο TMBD"
+
+msgid "Search in kinopoisk.ru ,please wait ..."
+msgstr "Αναζήτηση στο kinopoisk.ru, περιμένετε..."
+
+msgid "Search in themoviedb.org ,please wait ..."
+msgstr "Αναζήτηση στο themoviedb.org, περιμένετε..."
+
+msgid "Search movie in TMBD"
+msgstr "Αναζήτηση ταινίας στο TMBD"
+
+msgid "Search on alternative language"
+msgstr "Αναζήτηση στην εναλλακτική γλώσσα"
+
+msgid "Search results for: %s"
+msgstr "Αποτελέσματα αναζήτησης για: %s"
+
+msgid "Search screen"
+msgstr "Οθόνη αναζήτησης"
+
+msgid "Search yt-trailer for event"
+msgstr "Αναζήτηση τρέιλερ YouTube για την εκπομπή"
+
+msgid "Season"
+msgstr "Σεζόν"
+
+msgid "Seasons"
+msgstr "Σεζόν"
+
+msgid "Seasons and episodes"
+msgstr "Σεζόν και επεισόδια"
+
+msgid "Seasons number"
+msgstr "Αριθμός σεζόν"
+
+msgid "Seasons:"
+msgstr "Σεζόν:"
+
+msgid "Select Profile"
+msgstr "Επιλογή προφίλ"
+
+msgid "Select a movie or series first"
+msgstr "Επιλέξτε πρώτα ταινία ή σειρά"
+
+msgid "Select action:"
+msgstr "Επιλέξτε ενέργεια:"
+
+msgid "Select folder for covers"
+msgstr "Φάκελος για τα εξώφυλλα"
+
+msgid "Select from Favourites"
+msgstr "Επιλογή από τα αγαπημένα"
+
+msgid "Select the search language"
+msgstr "Γλώσσα αναζήτησης"
+
+msgid "Select your skins"
+msgstr "Skin"
+
+msgid "Selection down"
+msgstr "Επιλογή κάτω"
+
+msgid "Selection up"
+msgstr "Επιλογή πάνω"
+
+msgid "Series"
+msgstr "Σειρά"
+
+msgid "Series airing today"
+msgstr "Σειρές που προβάλλονται σήμερα"
+
+msgid "Series on the air"
+msgstr "Σειρές σε προβολή"
+
+msgid "Set extended search filter, e.g. ru."
+msgstr "Εκτεταμένο φίλτρο αναζήτησης, π.χ. ru."
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Settings TMBD Details Plugin..."
+msgstr "Ρυθμίσεις TMBD..."
+
+msgid "Setup"
+msgstr "Ρυθμίσεις"
+
+msgid "Setup menu"
+msgstr "Μενού ρυθμίσεων"
+
+msgid "Show \"TMBD Details: current event\" in extensions menu"
+msgstr "Εμφάνιση \"TMBD Λεπτομέρειες: τρέχουσα εκπομπή\" στο μενού επεκτάσεων"
+
+msgid "Show Trailer"
+msgstr "Εμφάνιση τρέιλερ"
+
+msgid "Show backdrop images"
+msgstr "Εμφάνιση εικόνων φόντου"
+
+msgid "Show cast photos"
+msgstr "Εμφάνιση φωτογραφιών ηθοποιών"
+
+msgid "Show details"
+msgstr "Εμφάνιση λεπτομερειών"
+
+msgid "Show details if single result"
+msgstr "Εμφάνιση λεπτομερειών αν υπάρχει ένα αποτέλεσμα"
+
+msgid "Show info for all types of movies"
+msgstr "Πληροφορίες για όλους τους τύπους ταινιών"
+
+msgid "Show movie details"
+msgstr "Εμφάνιση λεπτομερειών ταινίας"
+
+msgid "Show plugin in channel selection context menu"
+msgstr "Εμφάνιση του πρόσθετου στο μενού της λίστας καναλιών"
+
+msgid "Show search results"
+msgstr "Εμφάνιση αποτελεσμάτων"
+
+msgid "Similar"
+msgstr "Παρόμοιες"
+
+msgid "Similar movies"
+msgstr "Παρόμοιες ταινίες"
+
+msgid "Small poster"
+msgstr "Μικρή αφίσα"
+
+msgid "Spoken languages"
+msgstr "Ομιλούμενες γλώσσες"
+
+msgid "Stop the running movie first."
+msgstr "Σταματήστε πρώτα την ταινία που παίζει."
+
+msgid "Streaming:"
+msgstr "Streaming:"
+
+msgid "Studio:"
+msgstr "Στούντιο:"
+
+msgid "Studios"
+msgstr "Στούντιο"
+
+msgid "SubsSupport downloader"
+msgstr "Λήψη SubsSupport"
+
+msgid "SubsSupportPro downloader"
+msgstr "Λήψη SubsSupportPro"
+
+msgid "TEXT"
+msgstr "ΚΕΙΜΕΝΟ"
+
+msgid "TMBD Details"
+msgstr "TMBD Λεπτομέρειες"
+
+msgid ""
+"TMBD Details Plugin\n"
+"Developer: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+msgstr ""
+"TMBD Λεπτομέρειες\n"
+"Προγραμματιστές: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+
+msgid "TMBD Details:current event"
+msgstr "TMBD Λεπτομέρειες: τρέχουσα εκπομπή"
+
+msgid "TMBD details for event"
+msgstr "TMBD λεπτομέρειες για την εκπομπή"
+
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (ηθοποιοί, τρέιλερ, εικόνες...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "Κλειδί API του TMDB ('intern': ενσωματωμένο κλειδί)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "Λίστες TMDB (δημοφιλή, κορυφαία...)"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "Teaser"
+msgstr "Teaser"
+
+msgid "Text editing"
+msgstr "Επεξεργασία κειμένου"
+
+msgid "The Internet Movie Database"
+msgstr "The Internet Movie Database"
+
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Αυτή η λειτουργία χρειάζεται το python3-requests:\n"
+"opkg install python3-requests"
+
+msgid "Total results: %s"
+msgstr "Σύνολο αποτελεσμάτων: %s"
+
+msgid "Trailer"
+msgstr "Τρέιλερ"
+
+msgid "Trailer could not be played."
+msgstr "Δεν ήταν δυνατή η αναπαραγωγή του τρέιλερ."
+
+msgid "Trailers"
+msgstr "Τρέιλερ"
+
+msgid "Trending today"
+msgstr "Δημοφιλή σήμερα"
+
+msgid "Unknown error!"
+msgstr "Άγνωστο σφάλμα!"
+
+msgid "Upcoming movies"
+msgstr "Προσεχείς ταινίες"
+
+msgid "Use DASH MP4 format"
+msgstr "Χρήση μορφής DASH MP4"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "Χρήση μορφής DASH MP4 όταν χρειάζεται."
+
+msgid "User Rating"
+msgstr "Βαθμολογία χρηστών"
+
+msgid "Vignette"
+msgstr "Βινιέτα"
+
+msgid "Votes"
+msgstr "Ψήφοι"
+
+msgid "What exactly do you want to delete?"
+msgstr "Τι θέλετε να διαγράψετε;"
+
+msgid ""
+"What maximum resolution used, if available.\n"
+"If you have a slow Internet connection, you can use a lower resolution."
+msgstr ""
+"Μέγιστη ανάλυση, αν είναι διαθέσιμη.\n"
+"Με αργή σύνδεση μπορείτε να χρησιμοποιήσετε μικρότερη ανάλυση."
+
+msgid "When not enabled, Player close with only stop key."
+msgstr ""
+"Όταν είναι ανενεργό, το πρόγραμμα αναπαραγωγής κλείνει μόνο με το STOP."
+
+msgid "Write event to new eit-file:\n"
+msgstr "Εγγραφή της εκπομπής σε νέο αρχείο eit:\n"
+
+msgid "Write to new meta-file for:\n"
+msgstr "Εγγραφή νέου αρχείου meta για:\n"
+
+msgid "YELLOW"
+msgstr "ΚΙΤΡΙΝΟ"
+
+msgid "YT Trailer-List"
+msgstr "Λίστα τρέιλερ YouTube"
+
+msgid "YT-Trailer Player"
+msgstr "Πρόγραμμα αναπαραγωγής τρέιλερ YouTube"
+
+msgid "YT-Trailer Setup"
+msgstr "Ρυθμίσεις τρέιλερ YouTube"
+
+msgid "Yes"
+msgstr "Ναι"
+
+msgid "Yes,but write new meta-file"
+msgstr "Ναι, αλλά με νέο αρχείο meta"
+
+msgid "YouTube refused the stream."
+msgstr "Το YouTube απέρριψε τη ροή."
+
+msgid "ask user"
+msgstr "ερώτηση"
+
+msgid "choice now/next event"
+msgstr "επιλογή τρέχουσας/επόμενης εκπομπής"
+
+msgid "classic TMBD"
+msgstr "κλασικό TMBD"
+
+msgid "close"
+msgstr "κλείσιμο"
+
+msgid "disabled"
+msgstr "ανενεργό"
+
+msgid "kinopoisk.ru"
+msgstr "kinopoisk.ru"
+
+msgid "kinopoisk.ru (only russian language)"
+msgstr "kinopoisk.ru (μόνο στα ρωσικά)"
+
+msgid "leave YT-Trailer player..."
+msgstr "έξοδος από το πρόγραμμα αναπαραγωγής YouTube..."
+
+msgid "no user rating yet"
+msgstr "καμία βαθμολογία ακόμη"
+
+msgid "only current event"
+msgstr "μόνο τρέχουσα εκπομπή"
+
+msgid "only current profile"
+msgstr "μόνο τρέχον προφίλ"
+
+msgid "page "
+msgstr "σελίδα "
+
+msgid "run first"
+msgstr "εκκίνηση του πρώτου"
+
+msgid "show VCS..."
+msgstr "εμφάνιση VCS..."
+
+msgid "show list"
+msgstr "εμφάνιση λίστας"
+
+msgid "themoviedb.org"
+msgstr "themoviedb.org"
+
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} επεισόδιο"
+msgstr[1] "{n} επεισόδια"

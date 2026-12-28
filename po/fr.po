@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: TMBD\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2015-10-31 14:16+0200\n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
 "PO-Revision-Date: 2018-01-12 20:25+0100\n"
 "Last-Translator: Pr2\n"
 "Language-Team: OpenPLi\n"
@@ -10,44 +11,35 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.0.5\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 2.0.5\n"
 "X-Poedit-SearchPath-0: TMBD\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 
-#: plugin.py:1252
-#, python-format
 msgid " (%s times)\n"
 msgstr " (%s fois)\n"
 
-#: plugin.py:2442
-#, python-format
 msgid " (%s votes)\n"
 msgstr " (%s votes)\n"
 
-#: plugin.py:1252 plugin.py:2442
 msgid " User Rating: "
 msgstr " Evaluation utilisateur: "
 
-#: plugin.py:1179 plugin.py:1566 plugin.py:2194 plugin.py:2784
+msgid " as alternative language"
+msgstr " comme langue alternative"
+
 msgid " min."
 msgstr " min."
 
-#: plugin.py:918 plugin.py:2170
 msgid " times"
 msgstr " fois"
 
-#: plugin.py:1664
 msgid "\"TMBD Details: current event\" quick button"
 msgstr "\"TMBD Details: évènement courant\" bouton rapide"
 
-#: plugin.py:1280 plugin.py:2462
-#, python-format
 msgid "%d bytes"
 msgstr "%d bytes"
 
-#: plugin.py:3123 plugin.py:3360
-#, python-format
 msgid ""
 "%s\n"
 "Profile: %s\n"
@@ -57,259 +49,360 @@ msgstr ""
 "Profile: %s\n"
 "Choisir l'évènement à chercher:"
 
-#: plugin.py:1326 plugin.py:1350 plugin.py:2508 plugin.py:2532
-#, python-format
 msgid "%s eit-file removed!"
 msgstr "%s fichier eit supprimé!"
 
-#: plugin.py:1333 plugin.py:1377 plugin.py:2515 plugin.py:2559
-#, python-format
 msgid "%s meta-file removed!"
 msgstr "%s fichier meta supprimé!"
 
-#: plugin.py:1313 plugin.py:1370 plugin.py:2495 plugin.py:2552
-#, python-format
 msgid "%s poster removed!"
 msgstr "%s affiche enlevée!"
 
-#: plugin.py:1566 plugin.py:2784
 msgid "/ Duration: "
 msgstr "/ Durée: "
 
-#: plugin.py:1177
 msgid "0 min."
 msgstr "0 min."
 
-#: plugin.py:138
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: image   CH+/-: 9 images"
+
 msgid "< empty >"
 msgstr "< vide >"
 
-#: plugin.py:138
 msgid "< text >"
 msgstr "< texte >"
 
-#: plugin.py:3047
 msgid "Activate Poster Preview"
 msgstr "Activer prévisualtion de l'affiche"
 
-#: plugin.py:974 plugin.py:2216
 msgid "Actors"
 msgstr "Acteurs"
 
-#: plugin.py:1262 plugin.py:2444
 msgid "Actors:"
 msgstr "Acteurs:"
 
-#: plugin.py:1685
 msgid "Add \"Search event in TMBD\"  to event menu"
 msgstr "Ajouter \"Rechercher évènement sur TMBD\" au menu évènement"
 
-#: plugin.py:1671
 msgid "Add \"open plugin VCS\" Info/EPG Button to nStreamVOD"
 msgstr "Ajouter sur le bouton Info/EPG \"ouvrir le plugin VCS\" à nStreamVOD"
 
-#: plugin.py:1670
 msgid "Add \"search in TMBD\" Info/EPG Button to nStreamVOD"
 msgstr "Ajouter sur le bouton Info/EPG \"recherche dans TMSB\" à nStreamVOD"
 
-#: plugin.py:1669
 msgid "Add yt-trailer to context menu EPG"
 msgstr "Ajouter yt-trailer au menu contextuel EPG"
 
-#: plugin.py:2223
 msgid "Age"
 msgstr "Age"
 
-#: plugin.py:2440
 msgid "Age:"
 msgstr "Age:"
 
-#: plugin.py:1022 plugin.py:2274
+msgid "Aired"
+msgstr "Diffusé"
+
+msgid "All details (TMDB)"
+msgstr "Tous les détails (TMDB)"
+
 msgid "All posters for movie"
 msgstr "Toutes les affiches pour film"
 
-#: plugin.py:1396 plugin.py:2578
 msgid "All posters removed!"
 msgstr "Toutes les affiches ont été enlevées!"
 
-#: plugin.py:2187
+msgid "Alternative language"
+msgstr "Langue alternative"
+
+msgid "Alternative language for search"
+msgstr "Langue alternative pour la recherche"
+
 msgid "Appeared"
 msgstr "Date"
 
-#: plugin.py:867
 msgid "Appeared: "
 msgstr "Date: "
 
-#: plugin.py:1702
+msgid "Author"
+msgstr "Auteur"
+
+msgid "Author:"
+msgstr "Auteur :"
+
+msgid "Back 9 images"
+msgstr "9 images en arrière"
+
+msgid "Backdrop saved!"
+msgstr "Image de fond enregistrée !"
+
+msgid "Backdrops"
+msgstr "Images de fond"
+
+msgid "Backdrops / posters / logos"
+msgstr "Images de fond / affiches / logos"
+
 msgid "Behavior after searching trailers"
 msgstr "Comportement après rechercher des bandes-annonces"
 
-#: tmbdYTTrailer.py:293
+msgid "Behind the scenes"
+msgstr "Coulisses"
+
+msgid "Best rated movies"
+msgstr "Films les mieux notés"
+
+msgid "Best rated series"
+msgstr "Séries les mieux notées"
+
 msgid "Best resolution for first found"
 msgstr "Meilleur résolution pour le premier trouvé"
 
-#: plugin.py:1636 tmbdYTTrailer.py:278
+msgid "Birthplace"
+msgstr "Lieu de naissance"
+
+msgid "Bloopers"
+msgstr "Bêtisier"
+
+msgid "Born"
+msgstr "Naissance"
+
+msgid "Budget"
+msgstr "Budget"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: page   MENU: réglages"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: faire défiler le texte"
+
 msgid "Cancel"
 msgstr "Annuler"
 
-#: plugin.py:998
+msgid "Canceled"
+msgstr "Annulée"
+
+msgid "Cast"
+msgstr "Distribution"
+
+msgid "Cast and crew"
+msgstr "Distribution et équipe"
+
 msgid "Certification"
 msgstr "Certification"
 
-#: plugin.py:3048
 msgid "Change Poster Preview position"
 msgstr "Modicier la position de la prévisualisation de l'affiche"
 
-#: plugin.py:3121 plugin.py:3358
 msgid "Change profile"
 msgstr "Changer de profil"
 
-#: plugin.py:469
 msgid "Channel Selection"
 msgstr "Sélection chaîne"
 
-#: plugin.py:1696
+msgid "Check SSL certificate"
+msgstr "Vérifier le certificat SSL"
+
 msgid "Check status Internet"
 msgstr "Vérifier le statut d'internet"
 
-#: plugin.py:1675
 msgid "Choice database to search"
 msgstr "Choisir la base de données à interroger"
 
-#: plugin.py:1665
 msgid "Choice profile in search"
 msgstr "Choisir le profil de recherche"
 
-#: plugin.py:462
 msgid "Choice profile in search:"
 msgstr "Choisir le profil de recherche:"
 
-#: plugin.py:1603
+msgid "Choose a movie list"
+msgstr "Choisir une liste de films"
+
 msgid "Choose action:"
 msgstr "Choisir action:"
 
-#: tmbdYTTrailer.py:299
+msgid "Clip"
+msgstr "Extrait"
+
 msgid "Close Player with exit-key"
 msgstr "Fermer le lecteur avec la touche EXIT"
 
-#: plugin.py:1698
 msgid "Close plugin EXIT Button"
 msgstr "Fermer le plugin avec le bouton EXIT"
 
-#: plugin.py:739 plugin.py:1990
 msgid "Close plugin?"
 msgstr "Fermer TMBD Details?"
 
-#: plugin.py:1012 plugin.py:2180
+msgid "Collapse"
+msgstr "Réduire"
+
+msgid "Collection"
+msgstr "Collection"
+
+msgid "Countries:"
+msgstr "Pays :"
+
 msgid "Country"
 msgstr "Pays"
 
-#: plugin.py:1210 plugin.py:2432
+msgid "Country (age rating / streaming)"
+msgstr "Pays (classification / streaming)"
+
 msgid "Country:"
 msgstr "Pays:"
 
-#: plugin.py:1019 plugin.py:2271
+msgid "Cover and backdrop resolution"
+msgstr "Résolution de la jaquette et du fond"
+
+msgid "Cover saved!"
+msgstr "Jaquette enregistrée !"
+
+msgid "Created by:"
+msgstr "Créée par :"
+
+msgid "Crew"
+msgstr "Équipe"
+
+msgid "Current movies in cinemas"
+msgstr "Films à l'affiche"
+
 msgid "Current poster and info"
 msgstr "Affiche actuelle et info"
 
-#: plugin.py:1667
 msgid "Data processing method for Kinopoisk.ru"
 msgstr "Methode de recherche pour KinoPoisk.ru"
 
-#: plugin.py:3045
 msgid "Deactivate Poster Preview"
 msgstr "Désactiver la prévisualisation de l'affiche"
 
-#: plugin.py:933 plugin.py:2148
-#, python-format
+msgid "Delete movie EIT file"
+msgstr "Supprimer le fichier EIT du film"
+
+msgid "Details"
+msgstr "Détails"
+
 msgid "Details for: %s"
 msgstr "Détails pour: %s"
 
-#: plugin.py:954 plugin.py:2209
+msgid "Died"
+msgstr "Décès"
+
 msgid "Director"
 msgstr "Réalisateur"
 
-#: plugin.py:2195
+msgid "Director:"
+msgstr "Réalisateur :"
+
 msgid "Duration"
 msgstr "Durée"
 
-#: plugin.py:167
+msgid "EIT file deleted!"
+msgstr "Fichier EIT supprimé !"
+
 msgid "EPGSelection (context menu)"
 msgstr "EPGSelection (menu contextuel)"
 
-#: plugin.py:167
 msgid "EPGSelection/EventView/EventInfo plugins"
 msgstr "EPGSelection/EventView/EventInfo plugins"
 
-#: plugin.py:1455 plugin.py:1469 plugin.py:2638 plugin.py:2652
+msgid "Edit search"
+msgstr "Modifier la recherche"
+
 msgid "Edit text to search for"
 msgstr "Editez le texte à rechercher"
 
-#: plugin.py:1547 plugin.py:2756
+msgid "Ended"
+msgstr "Terminée"
+
 msgid "Enter or choose event for search ..."
 msgstr "Entrer ou choisir l'évènement à rechercher..."
 
-#: tmbdYTTrailer.py:313
 msgid "Enter text for search YT-Trailer:"
 msgstr "Entrer le texte à chercher sur YT-Trailer:"
 
-#: plugin.py:1462 plugin.py:2645
 msgid "Enter text to search for"
 msgstr "Entrez le texte à rechercher"
 
-#: plugin.py:1661
+msgid "Episodes"
+msgstr "Épisodes"
+
+msgid "Episodes number"
+msgstr "Numéro de l’épisode"
+
 msgid "Event mode for search"
 msgstr "Mode de recherche pour les évènements"
 
-#: plugin.py:167 plugin.py:169
 msgid "EventView (context menu)/EventInfo plugins"
 msgstr "EventView (menu contextuel)/EventInfo plugins"
 
-#: plugin.py:635 plugin.py:1887
+msgid "Examples languages"
+msgstr "Exemple de langues"
+
 msgid "Exit"
 msgstr "Quitter"
 
-#: tmbdYTTrailer.py:290
+msgid "Expand"
+msgstr "Développer"
+
+msgid "Expand/collapse season"
+msgstr "Développer/réduire la saison"
+
 msgid "Extended search filter"
 msgstr "Filtre de recherche étendu"
 
-#: plugin.py:119
+msgid "Featurette"
+msgstr "Featurette"
+
+msgid "Female"
+msgstr "Femme"
+
+msgid "Filmography"
+msgstr "Filmographie"
+
+msgid "Forward 9 images"
+msgstr "9 images en avant"
+
 msgid "GREEN"
 msgstr "VERT"
 
-#: plugin.py:944 plugin.py:2202
+msgid "Gender"
+msgstr "Sexe"
+
 msgid "Genre"
 msgstr "Genre"
 
-#: plugin.py:1220 plugin.py:2434
 msgid "Genre:"
 msgstr "Genre:"
 
-#: plugin.py:231
-msgid "Go to next service"
-msgstr "Aller au service suivant"
+msgid "Guest stars"
+msgstr "Invités"
 
-#: plugin.py:230
-msgid "Go to previous service"
-msgstr "Aller au service précédent"
-
-#: plugin.py:124
 msgid "HELP"
 msgstr "HELP"
 
-#: tmbdYTTrailer.py:298
 msgid "How many search results will be returned in list mode."
 msgstr "Combien de résultats de recherche seront retournés en mode liste."
 
-#: plugin.py:1431 plugin.py:2613
-msgid "Install YTTrailer..."
-msgstr "Installer YTTrailer..."
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: critiques   3: images   5: plus"
 
-#: plugin.py:1605 plugin.py:1616
-msgid "Install packages library lmxl"
-msgstr "Installer la librairie des packages lmxl"
+msgid "Images"
+msgstr "Images"
 
-#: plugin.py:1999
+msgid "In production"
+msgstr "En production"
+
+msgid "Include adult content"
+msgstr "Inclure le contenu pour adultes"
+
+msgid "Info:"
+msgstr "Info :"
+
+msgid "Interview"
+msgstr "Interview"
+
+msgid "Keywords"
+msgstr "Mots-clés"
+
 msgid ""
 "Kinopoisk.ru\n"
 "Developer: Dima73(Dimitrij) 2012/2014"
@@ -317,179 +410,299 @@ msgstr ""
 "KinoPoisk.ru\n"
 "Développeur: Dima73(Dimitrij) 2012/2014"
 
-#: plugin.py:135
+msgid "Known acting credits"
+msgstr "Rôles connus"
+
+msgid "Known as: "
+msgstr "Aussi connu sous le nom : "
+
+msgid "Known for"
+msgstr "Connu pour"
+
+msgid "Known for:"
+msgstr "Connu pour :"
+
+msgid "Language:"
+msgstr "Langue :"
+
 msgid "Large poster"
 msgstr "Grande affiche"
 
-#: plugin.py:2732 plugin.py:2734
+msgid "Last episode"
+msgstr "Dernier épisode"
+
 msgid ""
 "Library lmxl is not installed!\n"
-"Try to install the library again or change the method of processing data in "
-"the settings menu."
+"Try to install the library again or change the method of processing data in the settings menu."
 msgstr ""
 "La librairie lmxl n'est pas installée!\n"
-"Essayez d'installer la librairie à nouveau ou changez la méthode pour "
-"traitre les données dans le menu de configuration."
+"Essayez d'installer la librairie à nouveau ou changez la méthode pour traitre les données dans le menu de configuration."
 
-#: plugin.py:141 plugin.py:160
+msgid "List shows as search results"
+msgstr "Liste affichée comme résultats de recherche"
+
 msgid "List: kinopoisk.ru / themoviedb.org"
 msgstr "Liste: KinoPoisk.ru / TheMovieDb.org"
 
-#: plugin.py:141 plugin.py:160
 msgid "List: themoviedb.org / kinopoisk.ru"
 msgstr "Liste: TheMovieDb.org / KinoPoisk.ru"
 
-#: plugin.py:226 plugin.py:498
+msgid "Lists"
+msgstr "Listes"
+
+msgid "Loading trailer..."
+msgstr "Chargement de la bande-annonce..."
+
+msgid "Loading..."
+msgstr "Chargement..."
+
+msgid "Logos"
+msgstr "Logos"
+
 msgid "Lookup in TMBD"
 msgstr "Recherche avec TMBD"
 
-#: plugin.py:638 plugin.py:803 plugin.py:1890 plugin.py:2090
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Main language"
+msgstr "Langue principale"
+
+msgid "Male"
+msgstr "Homme"
+
 msgid "Manual input"
 msgstr "Recherche manuelle"
 
-#: tmbdYTTrailer.py:302
 msgid "Manual search"
 msgstr "Recherche manuelle"
 
-#: plugin.py:117
+msgid "More"
+msgstr "Plus"
+
+msgid "Movie"
+msgstr "Film"
+
+msgid "Movie description saved!"
+msgstr "Description du film enregistrée !"
+
 msgid "NONE"
 msgstr "AUCUN"
 
-#: plugin.py:3114 plugin.py:3351
-#, python-format
+msgid "Network:"
+msgstr "Chaîne :"
+
+msgid "Next episode"
+msgstr "Prochain épisode"
+
+msgid "Next image"
+msgstr "Image suivante"
+
+msgid "Next list page / overview down"
+msgstr "Page suivante / résumé vers le bas"
+
+msgid "Next result page"
+msgstr "Page de résultats suivante"
+
 msgid "Next: %s"
 msgstr "Suivant: %s"
 
-#: plugin.py:1061 plugin.py:2314
 msgid "No"
 msgstr "Non"
 
-#: plugin.py:1968
+msgid "No acting credits found"
+msgstr "Aucun rôle trouvé"
+
 msgid "No connect to kinopoisk.ru..."
 msgstr "Pas de connexion à kinopoisk.ru..."
 
-#: plugin.py:720
 msgid "No connect to www.themoviedb.org"
 msgstr "Pas de connexion à www.TheMovieDb.org"
 
-#: plugin.py:730 plugin.py:1981
+msgid "No description available."
+msgstr "Aucune description disponible."
+
+msgid "No images."
+msgstr "Aucune image."
+
+msgid "No rating"
+msgstr "Pas de note"
+
+msgid "No results for %s"
+msgstr "Aucun résultat pour %s"
+
+msgid "No results found"
+msgstr "Aucun résultat"
+
+msgid "No results found, or does not respond!"
+msgstr "Aucun résultat ou pas de réponse !"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"Pas encore de critiques pour %s.\n"
+"\n"
+"Les critiques de TMDB sont écrites par ses utilisateurs, surtout en anglais."
+
+msgid "No trailer available."
+msgstr "Aucune bande-annonce disponible."
+
+msgid "Non-binary"
+msgstr "Non binaire"
+
 msgid "Not found network connection..."
 msgstr "Aucun connexion réseau trouvée..."
 
-#: plugin.py:1527
-#, python-format
 msgid "Nothing found for: %s"
 msgstr "Rien trouvé pour: %s"
 
-#: plugin.py:2737
-#, python-format
 msgid "Nothing found for: %s or no answer in kinopoisk.ru"
 msgstr "Rien de trouvé pour: %s aucune réponse de KinoPoisk.ru"
 
-#: plugin.py:3113 plugin.py:3350
-#, python-format
 msgid "Now: %s"
 msgstr "Maintenant: %s"
 
-#: plugin.py:2904
 msgid "OK"
 msgstr "OK"
 
-#: plugin.py:1021 plugin.py:2273
+msgid "Official"
+msgstr "Officiel"
+
 msgid "Only current info"
 msgstr "Seulement l'info courante"
 
-#: plugin.py:1020 plugin.py:2272
 msgid "Only current poster"
 msgstr "Seulement l'affiche courante"
 
-#: plugin.py:2313
 msgid "Only poster"
 msgstr "Seulement l'affiche"
 
-#: plugin.py:1686
 msgid "Open VirtualKeyBoard"
 msgstr "Ouvrir VirtualKeyBoard avec pour valeur par défaut"
 
-#: plugin.py:1662
 msgid "Open plugin if there is no event"
 msgstr "Ouvrir le plugin s'il n'y a pas d'évènement"
 
-#: plugin.py:1668
 msgid "Open yt-trailer setup"
 msgstr "Ouvrir la configuration de YT-Trailer"
 
-#: plugin.py:1606 plugin.py:1619
+msgid "Opening credits"
+msgstr "Générique de début"
+
 msgid "Option for all images"
 msgstr "Option pour toutes les images"
 
-#: plugin.py:1607 plugin.py:1622
 msgid "Option only python 2.7 images"
 msgstr "Option pour les images en python 2.7"
 
-#: plugin.py:801 plugin.py:2088
+msgid "Original title:"
+msgstr "Titre original :"
+
+msgid "Page down"
+msgstr "Page suivante"
+
+msgid "Page up"
+msgstr "Page précédente"
+
+msgid "Person"
+msgstr "Personne"
+
+msgid "Pilot"
+msgstr "Épisode pilote"
+
+msgid "Planned"
+msgstr "Prévue"
+
+msgid "Play"
+msgstr "Lire"
+
 msgid "Please select the matching entry:"
 msgstr "Merci de choisir l'entrée correspondante:"
 
-#: plugin.py:1089 plugin.py:2341 plugin.py:2361
-#, python-format
+msgid "Popular movies"
+msgstr "Films populaires"
+
+msgid "Popular series"
+msgstr "Séries populaires"
+
+msgid "Post production"
+msgstr "Post-production"
+
 msgid "Poster %s saved!"
 msgstr "Affiche %s sauvegardée!"
 
-#: plugin.py:2899 plugin.py:3032
 msgid "Poster Preview"
 msgstr "Prévisualisation affiche"
 
-#: plugin.py:3541 plugin.py:3542 plugin.py:3581 plugin.py:3582
 msgid "Poster Preview (TMBD)"
 msgstr "Prévisualisation affiche (TMB)"
 
-#: plugin.py:161 plugin.py:162 tmbdYTTrailer.py:34
+msgid "Posters"
+msgstr "Affiches"
+
 msgid "Press OK"
 msgstr "Appui sur OK"
 
-#: tmbdYTTrailer.py:304
 msgid "Press OK for manual search YT-Trailer."
 msgstr "Appuyer sur OK pour une recherche manuelle sur YT-Trailer."
 
-#: tmbdYTTrailer.py:99 tmbdYTTrailer.py:226
+msgid "Previous image"
+msgstr "Image précédente"
+
+msgid "Previous list page / overview up"
+msgstr "Page précédente / résumé vers le haut"
+
+msgid "Previous result page"
+msgstr "Page de résultats précédente"
+
 msgid "Problems with YT-Feeds!"
 msgstr "Problèmes avec YT-Feeds!"
 
-#: plugin.py:964
 msgid "Producers"
 msgstr "Producteurs"
 
-#: plugin.py:1666
 msgid "Profile movielist context menu"
 msgstr "Profil menu contextuel liste des films"
 
-#: plugin.py:1912
 msgid "Profile: kinopoisk.ru"
 msgstr "Profil: KinoPoisk.ru"
 
-#: plugin.py:660
 msgid "Profile: themoviedb.org"
 msgstr "Profil: TheMovieDb.org"
 
-#: plugin.py:3520 plugin.py:3547 plugin.py:3560
-msgid "Query details from the Internet Movie Database"
-msgstr "Rechercher les détails depuis internet sur The Internet Movie Database"
+msgid "Promo"
+msgstr "Promo"
 
-#: plugin.py:121
+msgid "Published"
+msgstr "Publié"
+
+msgid "Query details from the Internet Movie Database"
+msgstr ""
+"Rechercher les détails depuis internet sur The Internet Movie Database"
+
 msgid "RADIO"
 msgstr "RADIO"
 
-#: plugin.py:118
 msgid "RED"
 msgstr "ROUGE"
 
-#: plugin.py:1384 plugin.py:2566
+msgid "Rating"
+msgstr "Note"
+
+msgid "Rating:"
+msgstr "Note :"
+
+msgid "Recommendations"
+msgstr "Recommandations"
+
+msgid "Release:"
+msgstr "Sortie :"
+
 msgid "Remove all posters?"
 msgstr "Supprimer toutes les affiches?"
 
-#: plugin.py:1290 plugin.py:2472
-#, python-format
 msgid ""
 "Remove current poster and info for:\n"
 "%s ?"
@@ -497,32 +710,66 @@ msgstr ""
 "Enlever l'affiche courante et les informations pour:\n"
 "%s ?"
 
-#: plugin.py:1037 plugin.py:2289
 msgid "Remove poster / info"
 msgstr "Supprimer affiche / info"
 
-#: tmbdYTTrailer.py:296
+msgid "Rent/Buy"
+msgstr "Location/achat"
+
+msgid "Resolution of the saved backdrop"
+msgstr "Résolution du fond enregistré"
+
+msgid "Resolution of the saved cover"
+msgstr "Résolution de la jaquette enregistrée"
+
+msgid "Restart the GUI now?"
+msgstr "Redémarrer l’IGU maintenant?"
+
+msgid "Results for %s"
+msgstr "Résultats pour %s"
+
 msgid "Results in list mode"
 msgstr "Résultats en mode liste"
 
-#: plugin.py:2231
+msgid "Returning series"
+msgstr "Série en cours"
+
+msgid "Revenue"
+msgstr "Recettes"
+
+msgid "Reviews"
+msgstr "Critiques"
+
 msgid "Roles duplicated"
 msgstr "Rôles dupliqués"
 
-#: plugin.py:2446
 msgid "Roles duplicated:"
 msgstr "Rôles dupliqués:"
 
-#: plugin.py:1637 tmbdYTTrailer.py:279
+msgid "Rumored"
+msgstr "Rumeur"
+
+msgid "Runtime:"
+msgstr "Durée :"
+
 msgid "Save"
 msgstr "Sauvegarder"
 
-#: plugin.py:805 plugin.py:2244
+msgid "Save description + cover + backdrop"
+msgstr "Enregistrer description + jaquette + fond"
+
 msgid "Save info / poster"
 msgstr "Sauvegarder info/affiche"
 
-#: plugin.py:1066 plugin.py:2319
-#, python-format
+msgid "Save movie backdrop"
+msgstr "Enregistrer l'image de fond du film"
+
+msgid "Save movie cover"
+msgstr "Enregistrer la jaquette du film"
+
+msgid "Save movie description"
+msgstr "Enregistrer la description du film"
+
 msgid ""
 "Save poster and info for:\n"
 " %s ?"
@@ -530,117 +777,180 @@ msgstr ""
 "Sauvegarder affichet et info pour:\n"
 " %s ?"
 
-#: plugin.py:807 plugin.py:1036 plugin.py:2093 plugin.py:2095 plugin.py:2288
+msgid "Search TV-series"
+msgstr "Rechercher les séries TV"
+
 msgid "Search Trailer"
 msgstr "Bande-annonce"
 
-#: plugin.py:3588
+msgid "Search YouTube trailer"
+msgstr "Rechercher la bande-annonce sur YouTube"
+
 msgid "Search event in TMBD"
 msgstr "Rechercher évènement sur TMBD"
 
-#: plugin.py:3565
+msgid "Search for %s ..."
+msgstr "Recherche de %s ..."
+
+msgid "Search for Movie:"
+msgstr "Rechercher un film :"
+
 msgid "Search for movie in TMBD"
 msgstr "Rechercher un film pour TMBD"
 
-#: plugin.py:1874 plugin.py:2012 plugin.py:2702
 msgid "Search in kinopoisk.ru ,please wait ..."
 msgstr "Rechercher sur KinoPoisk.ru, merci de patienter..."
 
-#: plugin.py:761
 msgid "Search in themoviedb.org ,please wait ..."
 msgstr "Rechercher sur TheMovieDb.org, merci de patienter..."
 
-#: plugin.py:3524 plugin.py:3525 plugin.py:3564
 msgid "Search movie in TMBD"
 msgstr "Rechercher film sur TMBD"
 
-#: plugin.py:799 plugin.py:2086
-#, python-format
+msgid "Search on alternative language"
+msgstr "Rechercher d’une langue alternative"
+
 msgid "Search results for: %s"
 msgstr "Résultats de recherche pour: %s"
 
-#: plugin.py:3592 plugin.py:3594 plugin.py:3597 plugin.py:3598
+msgid "Search screen"
+msgstr "Écran de recherche"
+
 msgid "Search yt-trailer for event"
 msgstr "Rechercher l'évènement sur yt-trailer"
 
-#: plugin.py:3165
+msgid "Season"
+msgstr "Saison"
+
+msgid "Seasons"
+msgstr "Saisons"
+
+msgid "Seasons and episodes"
+msgstr "Saisons et épisodes"
+
+msgid "Seasons number"
+msgstr "Numéro de saison"
+
+msgid "Seasons:"
+msgstr "Saisons :"
+
 msgid "Select Profile"
 msgstr "Choisir un profil"
 
-#: plugin.py:265 plugin.py:1050 plugin.py:2302
+msgid "Select a movie or series first"
+msgstr "Sélectionnez d'abord un film ou une série"
+
 msgid "Select action:"
 msgstr "Choisir une action:"
 
-#: plugin.py:1703
 msgid "Select folder for covers"
 msgstr "Choisir le folder pour les posters"
 
-#: plugin.py:1035 plugin.py:1043 plugin.py:2287 plugin.py:2295
 msgid "Select from Favourites"
 msgstr "Choisir vos favoris"
 
-#: plugin.py:1663
 msgid "Select the search language"
 msgstr "Définir  la langue de recherche et des descriptions"
 
-#: plugin.py:1680
 msgid "Select your skins"
 msgstr "Choisir votre thème"
 
-#: tmbdYTTrailer.py:292
+msgid "Selection down"
+msgstr "Sélection vers le bas"
+
+msgid "Selection up"
+msgstr "Sélection vers le haut"
+
+msgid "Series"
+msgstr "Série"
+
+msgid "Series airing today"
+msgstr "Séries diffusées aujourd'hui"
+
+msgid "Series on the air"
+msgstr "Séries en cours de diffusion"
+
 msgid "Set extended search filter, e.g. ru."
 msgstr "Définir les filtres de recherche étendu, p.e. ru."
 
-#: plugin.py:1038 plugin.py:1044 plugin.py:2290 plugin.py:2296
 msgid "Settings"
 msgstr "Paramètres"
 
-#: plugin.py:1635
 msgid "Settings TMBD Details Plugin..."
 msgstr "Paramètrer le plugin TMBD Details..."
 
-#: plugin.py:3514 plugin.py:3554
+msgid "Setup"
+msgstr "Réglages"
+
 msgid "Setup menu"
 msgstr "Recherche description et affiche depuis TheMovieDb.org"
 
-#: plugin.py:1660
 msgid "Show \"TMBD Details: current event\" in extensions menu"
 msgstr "Afficher \"TMBD Details: évènement courant\" dans les extensions"
 
-#: plugin.py:1697
+msgid "Show Trailer"
+msgstr "Afficher la bande-annonce"
+
+msgid "Show backdrop images"
+msgstr "Afficher les images de fond"
+
+msgid "Show cast photos"
+msgstr "Afficher les photos des acteurs"
+
+msgid "Show details"
+msgstr "Afficher les détails"
+
+msgid "Show details if single result"
+msgstr "Afficher les détails s'il n'y a qu'un résultat"
+
 msgid "Show info for all types of movies"
 msgstr "Afficher les infos pour tous les types de films"
 
-#: plugin.py:808 plugin.py:2096
 msgid "Show movie details"
 msgstr "Détails du film"
 
-#: plugin.py:1687
 msgid "Show plugin in channel selection context menu"
 msgstr "Afficher le plugin dans le menu contextuel de la liste des chaînes"
 
-#: plugin.py:930 plugin.py:2147
 msgid "Show search results"
 msgstr "Résultats de recherche"
 
-#: plugin.py:135
+msgid "Similar"
+msgstr "Similaires"
+
+msgid "Similar movies"
+msgstr "Films similaires"
+
 msgid "Small poster"
 msgstr "Petite affiche"
 
-#: plugin.py:985
+msgid "Spoken languages"
+msgstr "Langues parlées"
+
+msgid "Stop the running movie first."
+msgstr "Arrêtez d'abord le film en cours."
+
+msgid "Streaming:"
+msgstr "Streaming :"
+
+msgid "Studio:"
+msgstr "Studio :"
+
 msgid "Studios"
 msgstr "Studios"
 
-#: plugin.py:122
+msgid "SubsSupport downloader"
+msgstr "Téléchargement SubsSupport"
+
+msgid "SubsSupportPro downloader"
+msgstr "Téléchargement SubsSupportPro"
+
 msgid "TEXT"
 msgstr "TEXT"
 
-#: plugin.py:420 plugin.py:423 plugin.py:3124 plugin.py:3361 plugin.py:3513
-#: plugin.py:3553
 msgid "TMBD Details"
 msgstr "TMBD Details"
 
-#: plugin.py:748
 msgid ""
 "TMBD Details Plugin\n"
 "Developer: Nikolasi,vlamo,Dima73\n"
@@ -650,190 +960,165 @@ msgstr ""
 "Developer: Nikolasi,vlamo,Dima73\n"
 "(c)2012"
 
-#: plugin.py:3546
 msgid "TMBD Details:current event"
 msgstr "TMBD Details: évènement courant"
 
-#: plugin.py:3519 plugin.py:3559
 msgid "TMBD details for event"
 msgstr "TMBD Details pour l'évènement"
 
-#: plugin.py:123
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (distribution, bandes-annonces, images...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "Clé API TMDB ('intern' : clé intégrée)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "Listes TMDB (tendances, populaires, mieux notés...)"
+
 msgid "TV"
 msgstr "TV"
 
-#: plugin.py:1034 plugin.py:1042 plugin.py:2286 plugin.py:2294
+msgid "Teaser"
+msgstr "Teaser"
+
 msgid "Text editing"
 msgstr "Editer texte"
 
-#: plugin.py:624
 msgid "The Internet Movie Database"
 msgstr "The Internet Movie Database"
 
-#: plugin.py:1539 plugin.py:2748
-#, python-format
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Cette fonction nécessite python3-requests :\n"
+"opkg install python3-requests"
+
 msgid "Total results: %s"
 msgstr "Résultats total: %s"
 
-#: plugin.py:664
+msgid "Trailer"
+msgstr "Bande-annonce"
+
+msgid "Trailer could not be played."
+msgstr "La bande-annonce n'a pas pu être lue."
+
+msgid "Trailers"
+msgstr "Bandes-annonces"
+
+msgid "Trending today"
+msgstr "Tendances du jour"
+
 msgid "Unknown error!"
 msgstr "Erreur inconnue!"
 
-#: plugin.py:901 plugin.py:2157
+msgid "Upcoming movies"
+msgstr "Films à venir"
+
+msgid "Use DASH MP4 format"
+msgstr "Utiliser le format DASH MP4"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "Utiliser le format DASH MP4 si nécessaire."
+
 msgid "User Rating"
 msgstr "Avis utilisateur"
 
-#: plugin.py:918 plugin.py:2170
+msgid "Vignette"
+msgstr "Vignette"
+
 msgid "Votes"
 msgstr "Votes"
 
-#: plugin.py:1028 plugin.py:2280
 msgid "What exactly do you want to delete?"
 msgstr "Que voulez-vous vraiment effacer?"
 
-#: tmbdYTTrailer.py:295
 msgid ""
 "What maximum resolution used, if available.\n"
 "If you have a slow Internet connection, you can use a lower resolution."
 msgstr ""
 "Quelle résolution maximale utilisé, si disponible.\n"
-"Si vous avez une connexion internet lente, vous pouvez utiliser une "
-"résolution inférieure."
+"Si vous avez une connexion internet lente, vous pouvez utiliser une résolution inférieure."
 
-#: tmbdYTTrailer.py:301
 msgid "When not enabled, Player close with only stop key."
 msgstr "Si non activé, le lecteur se ferme uniquement avec la touche stop."
 
-#: plugin.py:1280 plugin.py:2462
 msgid "Write event to new eit-file:\n"
 msgstr "Ecriture des informations dans un nouveau fichier eit:\n"
 
-#: plugin.py:1169 plugin.py:2414
 msgid "Write to new meta-file for:\n"
 msgstr "Ecriture d'un nouveau fichier meta pour:\n"
 
-#: plugin.py:120
 msgid "YELLOW"
 msgstr "JAUNE"
 
-#: tmbdYTTrailer.py:140
 msgid "YT Trailer-List"
 msgstr "YT Trailer-Liste"
 
-#: tmbdYTTrailer.py:247
 msgid "YT-Trailer Player"
 msgstr "Lecteur YT-Trailer"
 
-#: tmbdYTTrailer.py:277 tmbdYTTrailer.py:310
 msgid "YT-Trailer Setup"
 msgstr "YT-Trailer Configuration"
 
-#: plugin.py:1059 plugin.py:2311
 msgid "Yes"
 msgstr "Oui"
 
-#: plugin.py:1060 plugin.py:2312
 msgid "Yes,but write new meta-file"
 msgstr "Oui, mais écriture d'un nouveau fichier meta"
 
-#: plugin.py:151
+msgid "YouTube refused the stream."
+msgstr "YouTube a refusé le flux."
+
 msgid "ask user"
 msgstr "demander à l'utilisateur"
 
-#: plugin.py:147
 msgid "choice now/next event"
 msgstr "choisir évènement Maintenant/Suivant"
 
-#: plugin.py:151
+msgid "classic TMBD"
+msgstr "TMBD classique"
+
 msgid "close"
 msgstr "fermer"
 
-#: plugin.py:167 plugin.py:169
 msgid "disabled"
 msgstr "désactivé"
 
-#: plugin.py:455 plugin.py:459 plugin.py:3178 plugin.py:3182 plugin.py:3187
 msgid "kinopoisk.ru"
 msgstr "kinopoisk.ru"
 
-#: plugin.py:153
 msgid "kinopoisk.ru (only russian language)"
 msgstr "kinopoisk.ru (seulement en langue russe)"
 
-#: tmbdYTTrailer.py:236 tmbdYTTrailer.py:245
 msgid "leave YT-Trailer player..."
 msgstr "quitter le lecteur YT-Trailer…"
 
-#: plugin.py:894
 msgid "no user rating yet"
 msgstr "aucun avis d'utilisateur"
 
-#: plugin.py:147
 msgid "only current event"
 msgstr "seulement l'évènement en cours"
 
-#: plugin.py:141 plugin.py:160
 msgid "only current profile"
 msgstr "seulement le profil en cours"
 
-#: plugin.py:258
-msgid "open plugin VCS"
-msgstr "ouvrir le plugin VCS"
+msgid "page "
+msgstr "page "
 
-#: plugin.py:171
 msgid "run first"
 msgstr "éxècuter en premier"
 
-#: plugin.py:256 plugin.py:262
-msgid "search in TMBD"
-msgstr "chercher sur TMBD"
-
-#: tmbdYTTrailer.py:240
 msgid "show VCS..."
 msgstr "afficher VCS..."
 
-#: plugin.py:171
 msgid "show list"
 msgstr "afficher liste"
 
-#: plugin.py:257 plugin.py:263
-msgid "standard info"
-msgstr "info standard"
-
-#: plugin.py:153 plugin.py:454 plugin.py:460 plugin.py:3179 plugin.py:3181
-#: plugin.py:3189
 msgid "themoviedb.org"
 msgstr "themoviedb.org"
 
-msgid "Alternative language for search"
-msgstr "Langue alternative pour la recherche"
-
-msgid "Search on alternative language"
-msgstr "Rechercher d’une langue alternative"
-
-msgid "Alternative language"
-msgstr "Langue alternative"
-
-msgid "Main language"
-msgstr "Langue principale"
-
-msgid "Search TV-series"
-msgstr "Rechercher les séries TV"
-
-msgid "Examples languages"
-msgstr "Exemple de langues"
-
-msgid "Seasons"
-msgstr "Saisons"
-
-msgid "Episodes number"
-msgstr "Numéro de l’épisode"
-
-msgid "Seasons number"
-msgstr "Numéro de saison"
-
-msgid "Restart the GUI now?"
-msgstr "Redémarrer l’IGU maintenant?"
-
-msgid " as alternative language"
-msgstr " comme langue alternative"
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} épisode"
+msgstr[1] "{n} épisodes"
