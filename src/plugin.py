@@ -1657,7 +1657,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 			("fr", "fr"),
 			("bg", "bg"),
 			("it", "it"),
-			("po", "po"),
+			("pl", "pl"),
 			("lv", "lv"),
 			("de", "de"),
 			("da", "da"),
@@ -1675,13 +1675,13 @@ class TMBDSettings(Screen, ConfigListScreen):
 			("sv", "sv"),
 			("tr", "tr"),
 			("uk", "uk"),
-			("cz", "cz"),
+			("cs", "cs"),
 			("en" + _(" as alternative language"), "en"),
 			("ru" + _(" as alternative language"), "ru"),
 			("fr" + _(" as alternative language"), "fr"),
 			("bg" + _(" as alternative language"), "bg"),
 			("it" + _(" as alternative language"), "it"),
-			("po" + _(" as alternative language"), "po"),
+			("pl" + _(" as alternative language"), "pl"),
 			("lv" + _(" as alternative language"), "lv"),
 			("de" + _(" as alternative language"), "de"),
 			("da" + _(" as alternative language"), "da"),
@@ -1699,7 +1699,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 			("sv" + _(" as alternative language"), "sv"),
 			("tr" + _(" as alternative language"), "tr"),
 			("uk" + _(" as alternative language"), "uk"),
-			("cz" + _(" as alternative language"), "cz")
+			("cs" + _(" as alternative language"), "cs")
 		]
 		self.session.openWithCallback(self.menuCallback, ChoiceBox, list=list, title=_("Select action:"))
 
