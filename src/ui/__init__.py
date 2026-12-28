@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# themoviedb.org: TMDB API client (tmdbapi.py)
+# TMDB screens of TMBD: details, cast, person, seasons, reviews, trailers, gallery
 import gettext
 
 from .. import _  # noqa: F401 - TMBD translation domain

@@ -3,12 +3,12 @@ import setup_translate
 
 
 setup(name='enigma2-plugin-extensions-tmbd',
-		version='6.9',
+		version='9.0',
 		author='Dimitrij',
 		author_email='dima-73@inbox.lv',
 		package_dir={'Extensions.TMBD': 'src'},
 		packages=['Extensions.TMBD', 'Extensions.TMBD.ui'],
-		package_data={'Extensions.TMBD': ['*.png', 'ig/*.png', 'profile/*.py', 'locale/*/LC_MESSAGES/*.mo']},
+		package_data={'Extensions.TMBD': ['*.png', '*.xml', 'ig/*.png', 'pic/*.png', 'profile/*.py', 'locale/*/LC_MESSAGES/*.mo']},
 		description='Search the internet bases themoviedb.org/kinopoisk.ru',
 		cmdclass=setup_translate.cmdclass,
 	)

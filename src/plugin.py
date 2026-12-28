@@ -74,7 +74,7 @@ try:
 except ImportError:
 	SubsSupportPro = False
 
-plugin_version = "8.8"
+plugin_version = "9.0"
 
 epg_furtherOptions = False
 if hasattr(EPGSelection, "furtherOptions"):
@@ -171,6 +171,20 @@ else:
 	config.plugins.tmbd.yt_event_menu = ConfigSelection(default="2", choices=[("0", _("disabled")), ("2", _("EventView (context menu)/EventInfo plugins"))])
 config.plugins.tmbd.yt_start = ConfigSelection(default="0", choices=[("0", _("show list")), ("1", _("run first"))])
 config.plugins.tmbd.cover_dir = ConfigText(default="/media/hdd/", fixed_size=False)
+# TMDB details screens (cast, trailers, images, reviews, seasons)
+TMDB_REGIONS = ["AL", "AT", "BE", "BG", "CH", "CN", "CZ", "DE", "DK", "ES", "FI", "FR", "GB", "GR", "HR", "HU",
+	"IT", "LV", "NL", "NO", "PL", "PT", "RO", "RS", "RU", "SE", "SK", "TR", "UA", "US"]
+_box_region = language.getLanguage()[3:5].upper()
+config.plugins.tmbd.region = ConfigSelection(default=_box_region if _box_region in TMDB_REGIONS else "US", choices=TMDB_REGIONS)
+config.plugins.tmbd.firsthit = ConfigYesNo(default=True)
+config.plugins.tmbd.backdrop = ConfigYesNo(default=True)
+config.plugins.tmbd.castpics = ConfigYesNo(default=True)
+config.plugins.tmbd.themoviedb_coversize = ConfigSelection(default="w500", choices=["w185", "w342", "w500", "w780", "original"])
+config.plugins.tmbd.coverQuality = ConfigSelection(default="500x750", choices=["185x280", "342x513", "500x750", "780x1170", "original"])
+config.plugins.tmbd.backdropQuality = ConfigSelection(default="1280x720", choices=["300x169", "780x439", "1280x720", "1920x1080", "original"])
+config.plugins.tmbd.adult = ConfigYesNo(default=False)
+config.plugins.tmbd.cert = ConfigYesNo(default=False)
+config.plugins.tmbd.apiKey = ConfigText(default="intern", fixed_size=False)
 
 try:
 	screenWidth = getDesktop(0).size().width()
@@ -514,7 +528,7 @@ class TMBD(Screen):
 			"yellow": self.showExtras,
 			"blue": self.openVirtualKeyBoard,
 			"contextMenu": self.contextMenuPressed,
-			"showEventInfo": self.aboutAutor
+			"showEventInfo": self.infoPressed
 		}, -1)
 
 		self.setTitle(_("Profile: themoviedb.org"))
@@ -617,6 +631,13 @@ class TMBD(Screen):
 
 	def aboutAutor(self):
 		self.session.open(MessageBox, _("TMBD Details Plugin\nDeveloper: Nikolasi,vlamo,Dima73\n(c)2012") + "-2023", MessageBox.TYPE_INFO)
+
+	def infoPressed(self):
+		"""INFO: all details of the selected result (cast, trailers, images...), else about."""
+		if self.currentItem():
+			self.openTmdbScreen("details")
+		else:
+			self.aboutAutor()
 
 	def removCovers(self):
 		if os.path.exists("/tmp/preview.jpg"):
@@ -950,6 +971,17 @@ class TMBD(Screen):
 			]
 		if config.plugins.tmbd.alrernative_locale.value and config.plugins.tmbd.alrernative_locale.value != config.plugins.tmbd.locale.value:
 			list.append((_("Search on alternative language"), self.alternativeSearch))
+		if self.currentItem():
+			list.append((_("All details (TMDB)"), boundFunction(self.openTmdbScreen, "details")))
+			list.append((_("Cast and crew"), boundFunction(self.openTmdbScreen, "cast")))
+			list.append((_("Trailers"), boundFunction(self.openTmdbScreen, "trailers")))
+			list.append((_("Images"), boundFunction(self.openTmdbScreen, "images")))
+			list.append((_("Reviews"), boundFunction(self.openTmdbScreen, "reviews")))
+			if self.currentItem().media == "tv":
+				list.append((_("Seasons and episodes"), boundFunction(self.openTmdbScreen, "seasons")))
+			if not self.movielist:
+				list.append((_("Search YouTube trailer"), self.searchYttrailer3))
+		list.append((_("TMDB lists (trending, popular, top rated...)"), boundFunction(self.openTmdbScreen, "lists")))
 		list.append((_("Search TV-series"), self.TVseriesSearch))
 		if SubsSupport and self.curResult:
 			list.append((_("SubsSupport downloader"), self.searchSubs))
@@ -1358,8 +1390,48 @@ class TMBD(Screen):
 	def searchYttrailer2(self):
 		if self.movielist and self.curResult:
 			self.saveresult()
+		elif self.currentItem():
+			self.openTmdbScreen("trailers")
 		else:
 			self.searchYttrailer()
+
+	def currentItem(self):
+		"""The selected themoviedb.org result, or None."""
+		if not self.curResult:
+			return None
+		current = self["menu"].l.getCurrentSelection()
+		item = current and current[1]
+		return item if isinstance(item, tmdb.Item) else None
+
+	def openTmdbScreen(self, kind):
+		"""Open one of the TMDB screens (ui/screens.py) for the selected result."""
+		try:
+			from .ui import screens
+		except Exception as err:
+			print("[TMBD] TMDB screens not available: %s" % err)
+			self.session.open(MessageBox, _("This function needs python3-requests:\nopkg install python3-requests"), MessageBox.TYPE_ERROR)
+			return
+		if kind == "lists":
+			self.session.open(screens.TmdbScreen, browse=True)
+			return
+		item = self.currentItem()
+		if not item:
+			return
+		name, media, fid = item.title, item.media, item.id
+		if kind == "details":
+			cover = "/tmp/preview.jpg" if os.path.exists("/tmp/preview.jpg") else ""
+			backdrop = item.backdrop.path if item.backdrop else None
+			self.session.open(screens.TmdbScreenMovie, name, media, cover, fid, "", backdrop)
+		elif kind == "cast":
+			self.session.open(screens.TmdbScreenCast, name, fid, media)
+		elif kind == "trailers":
+			self.session.open(screens.TmdbScreenTrailers, name, fid, media)
+		elif kind == "images":
+			self.session.open(screens.TmdbScreenGallery, name, fid, media)
+		elif kind == "reviews":
+			self.session.open(screens.TmdbScreenReviews, name, fid, media)
+		elif kind == "seasons":
+			self.session.open(screens.TmdbScreenSeason, name, fid, media)
 
 	def searchYttrailer(self):
 		if self.curResult:
@@ -1631,6 +1703,17 @@ class TMBDSettings(Screen, ConfigListScreen):
 		if config.plugins.tmbd.yt_event_menu.value != "0":
 			list.append((_('Behavior after searching trailers'), config.plugins.tmbd.yt_start))
 		list.append((_('Select folder for covers'), config.plugins.tmbd.cover_dir))
+		if config.plugins.tmbd.profile.value == "0":
+			list.append((_("Country (age rating / streaming)"), config.plugins.tmbd.region))
+			list.append((_("Show details if single result"), config.plugins.tmbd.firsthit))
+			list.append((_("Show backdrop images"), config.plugins.tmbd.backdrop))
+			list.append((_("Show cast photos"), config.plugins.tmbd.castpics))
+			list.append((_("Cover and backdrop resolution"), config.plugins.tmbd.themoviedb_coversize))
+			list.append((_("Resolution of the saved cover"), config.plugins.tmbd.coverQuality))
+			list.append((_("Resolution of the saved backdrop"), config.plugins.tmbd.backdropQuality))
+			list.append((_("Include adult content"), config.plugins.tmbd.adult))
+			list.append((_("Check SSL certificate"), config.plugins.tmbd.cert))
+			list.append((_("TMDB API key ('intern': built-in key)"), config.plugins.tmbd.apiKey))
 		self["config"].list = list
 		self["config"].l.setList(list)
 
@@ -1646,7 +1729,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 		elif sel == config.plugins.tmbd.available_languages:
 			self.availableLanguagesPressed()
 			#self.session.open(MessageBox, "en/eng', ru/rus, fr/fra, bg/bul, it/ita, po/pol, lv/lav, de/ger, da/dan, nl/dut, fi/fin, el/gre, he/heb, hu/hun, no/nor, pt/por, ro/ron, sk/slo, sl/slv, es/est, sv/swe, tr/tur, uk/ukr, cz/cze", MessageBox.TYPE_INFO)
-		elif sel == config.plugins.tmbd.cover_dir or sel == config.plugins.tmbd.locale or sel == config.plugins.tmbd.alrernative_locale:
+		elif sel in (config.plugins.tmbd.cover_dir, config.plugins.tmbd.locale, config.plugins.tmbd.alrernative_locale, config.plugins.tmbd.apiKey):
 			text = str(self["config"].getCurrent()[1].getText())
 			self.session.openWithCallback(self.textCallback, VirtualKeyBoard, text=text)
 
