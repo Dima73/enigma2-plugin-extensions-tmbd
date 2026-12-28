@@ -839,7 +839,9 @@ class TmdbScreen(TmdbBase):
 		if self.text or self.results or self.mode != DEFAULT:
 			self.search()
 		else:
-			self.search_string()
+			# no title (e.g. a channel without EPG event): the keyboard opens once this screen
+			# is shown; opening it from here, while the screen is created, is not allowed
+			self.later(self.search_string, 50)
 
 	# ---------------------------------------------------------------- data
 	def menu(self):
