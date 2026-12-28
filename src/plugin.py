@@ -192,6 +192,15 @@ try:
 except:
 	screenWidth = 720
 
+
+def hybrid(xml):
+	"""The Full HD skins scaled for WQHD and UHD OSDs (coordinates and fonts)."""
+	if screenWidth > 1920:
+		from .ui.skins import scale_skin
+		factor = screenWidth / 1920.0
+		return scale_skin(xml, factor, factor)
+	return xml
+
 _session = None
 eventname = ""
 
@@ -563,7 +572,7 @@ class TMBD(Screen):
 
 	def setSkin(self):
 		if screenWidth >= 1920:
-			return TMBD.skin_fullhd
+			return hybrid(TMBD.skin_fullhd)
 		elif screenWidth >= 1280:
 			if config.plugins.tmbd.skins.value == "0":
 				return TMBD.skin_hd
@@ -2046,7 +2055,7 @@ class KinoRu(Screen):
 
 	def chooseSkin(self):
 		if screenWidth >= 1920:
-			return KinoRu.skin_fullhd
+			return hybrid(KinoRu.skin_fullhd)
 		elif screenWidth >= 1280:
 			if config.plugins.tmbd.skins.value == "0":
 				return KinoRu.skin_hd
@@ -3404,8 +3413,13 @@ def main3(session, eventName="", **kwargs):
 		EventChoiseList(session)
 
 
-from keyids import KEYIDS
-from enigma import eActionMap
+# WQHD / UHD: the fixed Full HD skins of the smaller screens, scaled
+for _screen in (KinopoiskConfiguration, TMBDSettings, MovielistPreviewPositionerCoordinateEdit, MovielistPreviewMenu, MovielistProfileList):
+	if screenWidth > 1920:
+		_screen.skin = hybrid(_screen.skin)
+
+from keyids import KEYIDS  # noqa: E402
+from enigma import eActionMap  # noqa: E402
 
 
 class TMBDInfoBar:
