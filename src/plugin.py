@@ -35,10 +35,6 @@ from Screens.VirtualKeyBoard import VirtualKeyBoard
 from ServiceReference import ServiceReference
 from Screens.EventView import EventViewSimple
 import os
-import sys
-import re
-import gettext
-import random
 from . import tmdb
 import urllib.request
 import urllib.parse
@@ -49,7 +45,6 @@ import fcntl
 import shutil
 from socket import socket, AF_INET, SOCK_STREAM, SOCK_DGRAM, SHUT_RDWR
 from .event import Event, ShortEventDescriptor, ExtendedEventDescriptor
-from time import strftime, localtime, mktime
 from Screens.Standby import TryQuitMainloop
 from .meta import MetaParser, getctime, fileSize
 from . import kinopoisk
@@ -201,6 +196,7 @@ def hybrid(xml):
 		return scale_skin(xml, factor, factor)
 	return xml
 
+
 _session = None
 eventname = ""
 
@@ -290,7 +286,7 @@ def showServiceInformations2(self, profile=False):
 		event = info and info.getEvent(service)
 		epg_name = ""
 		try:
-			if event != None:
+			if event is not None:
 				epg_name = event.getEventName() or ""
 			elif service:
 				if '%3a//' in service.toString():
@@ -361,7 +357,7 @@ class TMBDEPGSelection(EPGSelection):
 		eventname = ""
 		cur = self["list"].getCurrent()
 		evt = cur and cur[0]
-		if evt != None:
+		if evt is not None:
 			event = evt.getEventName()
 			name = event.split("(")[0].strip()
 			eventname = cutName(name)
@@ -631,7 +627,7 @@ class TMBD(Screen):
 			self["title"].setText("")
 
 	def exit(self):
-		#self.removCovers()
+		# self.removCovers()
 		try:
 			self.res.close()
 		except:
@@ -646,7 +642,7 @@ class TMBD(Screen):
 
 	def exitConfirmed(self, answer):
 		if answer:
-			#self.removCovers()
+			# self.removCovers()
 			try:
 				self.res.close()
 			except:
@@ -765,7 +761,7 @@ class TMBD(Screen):
 						cover_url = image.geturl()
 					if cover_url:
 						self.refreshTimer.stop()
-						#urllib.request.urlretrieve(cover_url, jpg_file)
+						# urllib.request.urlretrieve(cover_url, jpg_file)
 						user_agent = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_7_3) AppleWebKit/534.53.11 (KHTML, like Gecko) Version/5.1.3 Safari/534.53.10'
 						req = urllib.request.Request(cover_url, headers={'User-agent': user_agent, 'Accept': 'text/html'})
 						try:
@@ -774,7 +770,7 @@ class TMBD(Screen):
 						except:
 							print('The server couldn\'t fulfill the request.')
 							res = None
-						if res != None:
+						if res is not None:
 							page = res.read()
 							file = open(jpg_file, 'wb')
 							file.write(page)
@@ -927,7 +923,7 @@ class TMBD(Screen):
 						certification = ''
 				except:
 					certification = ''
-				if certification != '' and certification != None:
+				if certification != '' and certification is not None:
 					try:
 						Extratext2 += "%s: %s\n" % (_("Certification"), certification)
 					except:
@@ -1019,7 +1015,7 @@ class TMBD(Screen):
 			current = self["menu"].l.getCurrentSelection()
 			if current:
 				namedetals = self['menu'].l.getCurrentSelection()[0]
-				#namedetals = namedetals[:-7]
+				# namedetals = namedetals[:-7]
 				try:
 					settings = initSubsSettings().search
 					self.session.open(SubsSearch, E2SubsSeeker(self.session, settings), settings, searchTitles=[namedetals], standAlone=True)
@@ -1031,7 +1027,7 @@ class TMBD(Screen):
 			current = self["menu"].l.getCurrentSelection()
 			if current:
 				namedetals = self['menu'].l.getCurrentSelection()[0]
-				#namedetals = namedetals[:-7]
+				# namedetals = namedetals[:-7]
 				try:
 					settings = initSubsProSettings().search
 					self.session.open(SubsProSearch, E2SubsSeeker(self.session, settings), settings, searchTitles=[namedetals], standAlone=True)
@@ -1176,7 +1172,7 @@ class TMBD(Screen):
 
 	def textNo2(self, text):
 		try:
-			if text == None or text == "0":
+			if text is None or text == "0":
 				return (_('0 min.'))
 			else:
 				return text + _(" min.")
@@ -1193,7 +1189,7 @@ class TMBD(Screen):
 				n = len(movie2.split('.')[len(movie2.split('.')) - 1])
 			except:
 				n = 0
-			if n > 0:# and os.path.exists(movie2[:-n] + 'eit'):
+			if n > 0:  # and os.path.exists(movie2[:-n] + 'eit'):
 				EITFILE = movie2[:-n] + 'eit'
 			else:
 				return
@@ -1462,7 +1458,7 @@ class TMBD(Screen):
 			current = self["menu"].l.getCurrentSelection()
 			if current:
 				namedetals = self['menu'].l.getCurrentSelection()[0]
-				#namedetals = namedetals[:-7]
+				# namedetals = namedetals[:-7]
 				self.session.open(tmbdYTTrailer.TmbdYTTrailerList, namedetals)
 
 	def workingFinished(self, callback=None):
@@ -1579,7 +1575,7 @@ class TMBD(Screen):
 
 	def textNo(self, text):
 		try:
-			if text == None or text == "0":
+			if text is None or text == "0":
 				return ''
 			else:
 				return _("/ Duration: ") + text + _(" min.")
@@ -1588,7 +1584,7 @@ class TMBD(Screen):
 
 	def paintPosterPixmapCB(self, picInfo=None):
 		ptr = self.picload.getData()
-		if ptr != None and self.curResult:
+		if ptr is not None and self.curResult:
 			self["poster"].instance.setPixmap(ptr.__deref__())
 			self["poster"].show()
 		else:
@@ -1623,7 +1619,7 @@ class KinopoiskConfiguration(Screen):
 
 	def run(self):
 		returnValue = self["menu"].l.getCurrentSelection() and self["menu"].l.getCurrentSelection()[1]
-		if returnValue != None:
+		if returnValue is not None:
 			if returnValue == "all":
 				cmd = "cp /usr/lib/enigma2/python/Plugins/Extensions/TMBD/profile/kinopoiskall.py /usr/lib/enigma2/python/Plugins/Extensions/TMBD/kinopoisk.py && echo 'Done...\nTo apply the changes required restart GUI!' "
 				self.session.openWithCallback(self.restartGui, Console, _("Option for all images"), [cmd])
@@ -1713,7 +1709,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 		list.append((_('Show plugin in channel selection context menu'), config.plugins.tmbd.menu))
 		if config.plugins.tmbd.menu.value:
 			list.append(self.cfg_menu_profile)
-		#list.append(self.cfg_hotkey)
+		# list.append(self.cfg_hotkey)
 		list.append(self.cfg_addmenu)
 		if config.plugins.tmbd.add_ext_menu.value or config.plugins.tmbd.hotkey.value != "none":
 			list.append(self.cfg_Event)
@@ -1743,7 +1739,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 		self["config"].l.setList(list)
 
 	def keyOK(self):
-		#ConfigListScreen.keyOK(self)
+		# ConfigListScreen.keyOK(self)
 		sel = self["config"].getCurrent() and self["config"].getCurrent()[1]
 		if not sel:
 			return
@@ -1753,7 +1749,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 			self.session.open(tmbdYTTrailer.TmbdYTTrailerSetup)
 		elif sel == config.plugins.tmbd.available_languages:
 			self.availableLanguagesPressed()
-			#self.session.open(MessageBox, "en/eng', ru/rus, fr/fra, bg/bul, it/ita, po/pol, lv/lav, de/ger, da/dan, nl/dut, fi/fin, el/gre, he/heb, hu/hun, no/nor, pt/por, ro/ron, sk/slo, sl/slv, es/est, sv/swe, tr/tur, uk/ukr, cz/cze", MessageBox.TYPE_INFO)
+			# self.session.open(MessageBox, "en/eng', ru/rus, fr/fra, bg/bul, it/ita, po/pol, lv/lav, de/ger, da/dan, nl/dut, fi/fin, el/gre, he/heb, hu/hun, no/nor, pt/por, ro/ron, sk/slo, sl/slv, es/est, sv/swe, tr/tur, uk/ukr, cz/cze", MessageBox.TYPE_INFO)
 		elif sel in (config.plugins.tmbd.cover_dir, config.plugins.tmbd.locale, config.plugins.tmbd.alrernative_locale, config.plugins.tmbd.apiKey):
 			text = str(self["config"].getCurrent()[1].getText())
 			self.session.openWithCallback(self.textCallback, VirtualKeyBoard, text=text)
@@ -2360,7 +2356,7 @@ class KinoRu(Screen):
 						except:
 							duplicated = ''
 						if duplicated != '':
-							#duplicated = duplicated[:-1]
+							# duplicated = duplicated[:-1]
 							Extratext += "%s: %s\n" % (_("Roles duplicated"), duplicated)
 							self.duplicated = duplicated
 						self["extralabel"].setText("%s%s" % (Extratext2, Extratext))
@@ -2389,7 +2385,7 @@ class KinoRu(Screen):
 			except:
 				print('The server couldn\'t fulfill the request.')
 				res = None
-			if res != None:
+			if res is not None:
 				page = res.read()
 				file = open('/tmp/preview.jpg', 'wb')
 				file.write(page)
@@ -2561,7 +2557,7 @@ class KinoRu(Screen):
 				n = len(movie2.split('.')[len(movie2.split('.')) - 1])
 			except:
 				n = 0
-			if n > 0:# and os.path.exists(movie2[:-n] + 'eit'):
+			if n > 0:  # and os.path.exists(movie2[:-n] + 'eit'):
 				EITFILE = movie2[:-n] + 'eit'
 			else:
 				return
@@ -2810,7 +2806,7 @@ class KinoRu(Screen):
 		if not self.eventName:
 			s = self.session.nav.getCurrentService()
 			info = s and s.info()
-			event = info and info.getEvent(0) # 0 = now, 1 = next
+			event = info and info.getEvent(0)  # 0 = now, 1 = next
 			if event:
 				self.eventName = event.getEventName()
 		if self.eventName:
@@ -2887,14 +2883,14 @@ class KinoRu(Screen):
 		self.picload.startDecode(jpg_file)
 
 	def textNo(self, text):
-		if text == None or text == "0":
+		if text is None or text == "0":
 			return ''
 		else:
 			return _("/ Duration: ") + text + _(" min.")
 
 	def paintPosterPixmapCB(self, picInfo=None):
 		ptr = self.picload.getData()
-		if ptr != None and self.curResult and self.curPoster:
+		if ptr is not None and self.curResult and self.curPoster:
 			self["poster"].instance.setPixmap(ptr.__deref__())
 			self["poster"].show()
 		else:
@@ -2989,7 +2985,7 @@ class MovielistPreview():
 		self.dialog.hide()
 		if picInfo:
 			ptr = self.picload.getData()
-			if ptr != None and self.working:
+			if ptr is not None and self.working:
 				self.dialog["preview"].instance.setPixmap(ptr)
 				self.dialog.show()
 		self.working = False
@@ -3264,11 +3260,11 @@ class EventChoiseList:
 			cur_name = ServiceReference(eServiceReference(refstr)).getServiceName()
 		s = self.session.nav.getCurrentService()
 		info = s and s.info()
-		event_now = info and info.getEvent(0)	# 0 = now
+		event_now = info and info.getEvent(0)  # 0 = now
 		if event_now:
 			eventName = event_now.getEventName().split("(")[0].strip()
 			eventname_now = cutName(eventName)
-		event_next = info and info.getEvent(1)	# 1 = next
+		event_next = info and info.getEvent(1)  # 1 = next
 		if event_next:
 			eventName = event_next.getEventName().split("(")[0].strip()
 			eventname_next = cutName(eventName)
@@ -3595,11 +3591,11 @@ def sessionstart(reason, **kwargs):
 def autostart(reason, **kwargs):
 	if reason == 0:
 		pass
-		#global baseInfoBar__init__
-		#from Screens.InfoBar import InfoBar
-		#if baseInfoBar__init__ is None:
-		#	baseInfoBar__init__ = InfoBar.__init__
-		#InfoBar.__init__ = tmbdInfoBar__init__
+		# global baseInfoBar__init__
+		# from Screens.InfoBar import InfoBar
+		# if baseInfoBar__init__ is None:
+		# baseInfoBar__init__ = InfoBar.__init__
+		# InfoBar.__init__ = tmbdInfoBar__init__
 
 
 def main2(session, service):

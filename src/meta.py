@@ -95,13 +95,13 @@ class MetaParser:
 			elif linecnt == 1:
 				self.name = line		# event name
 			elif linecnt == 2:
-				self.description = line	# event short description
+				self.description = line  # event short description
 			elif linecnt == 3:
 				self.time_create = int(line or '0') or getctime(tsname)
 			elif linecnt == 4:
 				self.tags = line
 			elif linecnt == 5:
-				self.length = int(line or '0')	# movie length in pts
+				self.length = int(line or '0')  # movie length in pts
 			elif linecnt == 6:
 				self.filesize = int(line or '0')
 			elif linecnt == 7:
@@ -122,7 +122,7 @@ class MetaParser:
 		try:
 			f = open(recordings, "r")
 		except:
-			#print "no recordings.epl found: %s" % (recordings);
+			# print "no recordings.epl found: %s" % (recordings);
 			return -1
 
 		description = ''
@@ -143,7 +143,7 @@ class MetaParser:
 			elif line.find("#DESCRIPTION: ") == 0:
 				description = line[14:]
 			elif line[0] == '/' and ref and ref.getPath().split('/')[-1] == filename.split('/')[-1]:
-				#print "hit! ref %s descr %s" % (self.ref.toString(), self.name);
+				# print "hit! ref %s descr %s" % (self.ref.toString(), self.name);
 				self.ref = ref
 				self.name = description
 				self.description = ""

@@ -182,8 +182,8 @@ class Event:
 	def __readFromBuffer(self, buffer):
 		self.eventId = (buffer[0] << 8) | buffer[1]
 		self.startTimeMjd = (buffer[2] << 8) | buffer[3]			# modified julian date
-		self.startTimeBcd = (buffer[4] << 16) | (buffer[5] << 8) | buffer[6]	# binary-coded decimal time, e.g.: 0x010203 = 01:02:03
-		self.durationBcd = (buffer[7] << 16) | (buffer[8] << 8) | buffer[9]	# binary-coded decimal time, e.g.: 0x010203 = 1 hour 2 min and 3 sec
+		self.startTimeBcd = (buffer[4] << 16) | (buffer[5] << 8) | buffer[6]  # binary-coded decimal time, e.g.: 0x010203 = 01:02:03
+		self.durationBcd = (buffer[7] << 16) | (buffer[8] << 8) | buffer[9]  # binary-coded decimal time, e.g.: 0x010203 = 1 hour 2 min and 3 sec
 		self.runningStatus = (buffer[10] >> 5) & 0x07
 		self.freeCaMode = (buffer[10] >> 4) & 0x01
 		descriptorsLoopLength = ((buffer[10] & 0x0f) << 8) | buffer[11]
@@ -223,11 +223,11 @@ class Event:
 			name = table + name[0:248 - len(table)]		# may be '250-len(table)'???
 			namelen = len(name)
 			table, text = convertUTF8DVB(self.shortEventDescriptor.getText(), lang)
-			text = table + text[0:248 - namelen - len(table)]	# may be '250-namelen-len(table)'???
+			text = table + text[0:248 - namelen - len(table)]  # may be '250-namelen-len(table)'???
 			textlen = len(text)
 			length = 5 + namelen + textlen			# max. length == 253 (or 255???)
 
-			sbuf = array.array('B', b'\0' * (length + 2))	# +2 for tag and length bytes
+			sbuf = array.array('B', b'\0' * (length + 2))  # +2 for tag and length bytes
 			sbuf[0] = self.EIT_SHORT_EVENT_DESCRIPTOR
 			sbuf[1] = length
 			for i in range(2, 5):
@@ -256,7 +256,7 @@ class Event:
 			table, text = convertUTF8DVB(self.extendedEventDescriptor.getText(), lang)
 			textlen = min(self.MAX_DESCRIPTOR_LOOP_LENGTH, len(text))
 			tablelen = len(table)
-			MAX_LEN = 247 - tablelen	# may be '249-tablelen'???
+			MAX_LEN = 247 - tablelen  # may be '249-tablelen'???
 			lastDescriptorNumber = (textlen + MAX_LEN - 1) // MAX_LEN - 1
 			remainingTextLength = textlen - lastDescriptorNumber * MAX_LEN
 			while (lastDescriptorNumber + 1) * 256 + descriptorsLoopLength > self.MAX_DESCRIPTOR_LOOP_LENGTH:
@@ -267,9 +267,9 @@ class Event:
 			while descrIndex <= lastDescriptorNumber:
 				curtextlen = descrIndex < lastDescriptorNumber and MAX_LEN or remainingTextLength
 				curtext = table + text[descrIndex * MAX_LEN:descrIndex * MAX_LEN + curtextlen]
-				length = 6 + itemlen + curtextlen + tablelen	# max. length == 253 (or 255???)
+				length = 6 + itemlen + curtextlen + tablelen  # max. length == 253 (or 255???)
 
-				ebuf = array.array('B', b'\0' * (length + 2))	# +2 for tag and length bytes
+				ebuf = array.array('B', b'\0' * (length + 2))  # +2 for tag and length bytes
 				ebuf[0] = self.EIT_EXTENDED_EVENT_DESCRIPTOR
 				ebuf[1] = length
 				ebuf[2] = (descrIndex << 4) | lastDescriptorNumber
