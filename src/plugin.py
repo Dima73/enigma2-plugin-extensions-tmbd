@@ -35,10 +35,6 @@ from Screens.VirtualKeyBoard import VirtualKeyBoard
 from ServiceReference import ServiceReference
 from Screens.EventView import EventViewSimple
 import os
-import sys
-import re
-import gettext
-import random
 from . import tmdb
 import urllib.request
 import urllib.parse
@@ -47,10 +43,8 @@ import array
 import struct
 import fcntl
 import shutil
-from six import PY2
 from socket import socket, AF_INET, SOCK_STREAM, SOCK_DGRAM, SHUT_RDWR
 from .event import Event, ShortEventDescriptor, ExtendedEventDescriptor
-from time import strftime, localtime, mktime
 from Screens.Standby import TryQuitMainloop
 from .meta import MetaParser, getctime, fileSize
 from . import kinopoisk
@@ -75,7 +69,7 @@ try:
 except ImportError:
 	SubsSupportPro = False
 
-plugin_version = "8.8"
+plugin_version = "9.0"
 
 epg_furtherOptions = False
 if hasattr(EPGSelection, "furtherOptions"):
@@ -172,11 +166,36 @@ else:
 	config.plugins.tmbd.yt_event_menu = ConfigSelection(default="2", choices=[("0", _("disabled")), ("2", _("EventView (context menu)/EventInfo plugins"))])
 config.plugins.tmbd.yt_start = ConfigSelection(default="0", choices=[("0", _("show list")), ("1", _("run first"))])
 config.plugins.tmbd.cover_dir = ConfigText(default="/media/hdd/", fixed_size=False)
+# TMDB details screens (cast, trailers, images, reviews, seasons)
+TMDB_REGIONS = ["AL", "AT", "BE", "BG", "CH", "CN", "CZ", "DE", "DK", "ES", "FI", "FR", "GB", "GR", "HR", "HU",
+	"IT", "LV", "NL", "NO", "PL", "PT", "RO", "RS", "RU", "SE", "SK", "TR", "UA", "US"]
+_box_region = language.getLanguage()[3:5].upper()
+config.plugins.tmbd.region = ConfigSelection(default=_box_region if _box_region in TMDB_REGIONS else "US", choices=TMDB_REGIONS)
+config.plugins.tmbd.firsthit = ConfigYesNo(default=True)
+config.plugins.tmbd.backdrop = ConfigYesNo(default=True)
+config.plugins.tmbd.castpics = ConfigYesNo(default=True)
+config.plugins.tmbd.themoviedb_coversize = ConfigSelection(default="w500", choices=["w185", "w342", "w500", "w780", "original"])
+config.plugins.tmbd.coverQuality = ConfigSelection(default="500x750", choices=["185x280", "342x513", "500x750", "780x1170", "original"])
+config.plugins.tmbd.backdropQuality = ConfigSelection(default="1280x720", choices=["300x169", "780x439", "1280x720", "1920x1080", "original"])
+config.plugins.tmbd.adult = ConfigYesNo(default=False)
+config.plugins.tmbd.cert = ConfigYesNo(default=False)
+config.plugins.tmbd.apiKey = ConfigText(default="intern", fixed_size=False)
+config.plugins.tmbd.screen_style = ConfigSelection(default="new", choices=[("new", _("TMDB (cast, trailers, images...)")), ("classic", _("classic TMBD"))])
 
 try:
 	screenWidth = getDesktop(0).size().width()
 except:
 	screenWidth = 720
+
+
+def hybrid(xml):
+	"""The Full HD skins scaled for WQHD and UHD OSDs (coordinates and fonts)."""
+	if screenWidth > 1920:
+		from .ui.skins import scale_skin
+		factor = screenWidth / 1920.0
+		return scale_skin(xml, factor, factor)
+	return xml
+
 
 _session = None
 eventname = ""
@@ -267,7 +286,7 @@ def showServiceInformations2(self, profile=False):
 		event = info and info.getEvent(service)
 		epg_name = ""
 		try:
-			if event != None:
+			if event is not None:
 				epg_name = event.getEventName() or ""
 			elif service:
 				if '%3a//' in service.toString():
@@ -277,14 +296,14 @@ def showServiceInformations2(self, profile=False):
 				eventname = cutName(epg_name)
 				if config.plugins.tmbd.menu_profile.value == "0":
 					if config.plugins.tmbd.profile.value == "0":
-						self.session.open(TMBD, eventname)
+						self.session.open(TMBDScreen, eventname)
 					else:
 						self.session.open(KinoRu, eventname)
 				else:
 					if profile:
 						self.session.open(KinoRu, eventname)
 					else:
-						self.session.open(TMBD, eventname)
+						self.session.open(TMBDScreen, eventname)
 		except:
 			pass
 		self.close()
@@ -338,13 +357,13 @@ class TMBDEPGSelection(EPGSelection):
 		eventname = ""
 		cur = self["list"].getCurrent()
 		evt = cur and cur[0]
-		if evt != None:
+		if evt is not None:
 			event = evt.getEventName()
 			name = event.split("(")[0].strip()
 			eventname = cutName(name)
 		if self.openPlugin:
 			if config.plugins.tmbd.profile.value == "0":
-				self.session.open(TMBD, eventname)
+				self.session.open(TMBDScreen, eventname)
 			else:
 				self.session.open(KinoRu, eventname)
 		else:
@@ -353,6 +372,20 @@ class TMBDEPGSelection(EPGSelection):
 
 testOK = None
 movie2 = ""
+
+
+def TMBDScreen(session, eventName="", callbackNeeded=False, movielist=False):  # noqa: N802 - used like a screen class
+	"""themoviedb.org search: the TMDB screens (as in the TMDB plugin of OpenATV), or the
+	classic TMBD screen. The movie list keeps the classic one: it saves the poster and the
+	info for the poster preview."""
+	if movielist or callbackNeeded or config.plugins.tmbd.screen_style.value == "classic":
+		return TMBD(session, eventName, callbackNeeded, movielist)
+	try:
+		from .ui.screens import TmdbScreen
+	except Exception as err:  # python3-requests missing
+		print("[TMBD] TMDB screens not available, classic screen: %s" % err)
+		return TMBD(session, eventName, callbackNeeded, movielist)
+	return TmdbScreen(session, eventName)
 
 
 class TMBD(Screen):
@@ -515,7 +548,7 @@ class TMBD(Screen):
 			"yellow": self.showExtras,
 			"blue": self.openVirtualKeyBoard,
 			"contextMenu": self.contextMenuPressed,
-			"showEventInfo": self.aboutAutor
+			"showEventInfo": self.infoPressed
 		}, -1)
 
 		self.setTitle(_("Profile: themoviedb.org"))
@@ -535,7 +568,7 @@ class TMBD(Screen):
 
 	def setSkin(self):
 		if screenWidth >= 1920:
-			return TMBD.skin_fullhd
+			return hybrid(TMBD.skin_fullhd)
 		elif screenWidth >= 1280:
 			if config.plugins.tmbd.skins.value == "0":
 				return TMBD.skin_hd
@@ -549,20 +582,12 @@ class TMBD(Screen):
 		self.testThread.start()
 
 	def get_iface_list(self):
-		if PY2:
-			names = array.array('B', '\0' * BYTES)
-			sck = socket(AF_INET, SOCK_DGRAM)
-			bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
-			sck.close()
-			namestr = names.tostring()
-			return [namestr[i:i + 32].split('\0', 1)[0] for i in range(0, bytelen, 32)]
-		else:
-			names = array.array('B', b'\0' * BYTES)
-			sck = socket(AF_INET, SOCK_DGRAM)
-			bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
-			sck.close()
-			namestr = names.tobytes()
-			return [namestr[i:i + 32].split(b'\0', 1)[0] for i in range(0, bytelen, 32)]
+		names = array.array('B', b'\0' * BYTES)
+		sck = socket(AF_INET, SOCK_DGRAM)
+		bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
+		sck.close()
+		namestr = names.tobytes()
+		return [namestr[i:i + 32].split(b'\0', 1)[0] for i in range(0, bytelen, 32)]
 
 	def test(self):
 		global testOK
@@ -602,7 +627,7 @@ class TMBD(Screen):
 			self["title"].setText("")
 
 	def exit(self):
-		#self.removCovers()
+		# self.removCovers()
 		try:
 			self.res.close()
 		except:
@@ -617,7 +642,7 @@ class TMBD(Screen):
 
 	def exitConfirmed(self, answer):
 		if answer:
-			#self.removCovers()
+			# self.removCovers()
 			try:
 				self.res.close()
 			except:
@@ -627,8 +652,16 @@ class TMBD(Screen):
 	def aboutAutor(self):
 		self.session.open(MessageBox, _("TMBD Details Plugin\nDeveloper: Nikolasi,vlamo,Dima73\n(c)2012") + "-2023", MessageBox.TYPE_INFO)
 
+	def infoPressed(self):
+		"""INFO: all details of the selected result (cast, trailers, images...), else about."""
+		if self.currentItem():
+			self.openTmdbScreen("details")
+		else:
+			self.aboutAutor()
+
 	def removCovers(self):
-		os.system('[ -x /tmp/preview.jpg ] && /rm -rf /tmp/preview.jpg')
+		if os.path.exists("/tmp/preview.jpg"):
+			os.remove("/tmp/preview.jpg")
 
 	def resetLabels(self):
 		try:
@@ -728,7 +761,7 @@ class TMBD(Screen):
 						cover_url = image.geturl()
 					if cover_url:
 						self.refreshTimer.stop()
-						#urllib.request.urlretrieve(cover_url, jpg_file)
+						# urllib.request.urlretrieve(cover_url, jpg_file)
 						user_agent = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_7_3) AppleWebKit/534.53.11 (KHTML, like Gecko) Version/5.1.3 Safari/534.53.10'
 						req = urllib.request.Request(cover_url, headers={'User-agent': user_agent, 'Accept': 'text/html'})
 						try:
@@ -737,12 +770,9 @@ class TMBD(Screen):
 						except:
 							print('The server couldn\'t fulfill the request.')
 							res = None
-						if res != None:
+						if res is not None:
 							page = res.read()
-							if PY2:
-								file = open(jpg_file, 'w')
-							else:
-								file = open(jpg_file, 'wb')
+							file = open(jpg_file, 'wb')
 							file.write(page)
 							file.close()
 							self.refreshTimer.start(300, True)
@@ -893,7 +923,7 @@ class TMBD(Screen):
 						certification = ''
 				except:
 					certification = ''
-				if certification != '' and certification != None:
+				if certification != '' and certification is not None:
 					try:
 						Extratext2 += "%s: %s\n" % (_("Certification"), certification)
 					except:
@@ -961,6 +991,17 @@ class TMBD(Screen):
 			]
 		if config.plugins.tmbd.alrernative_locale.value and config.plugins.tmbd.alrernative_locale.value != config.plugins.tmbd.locale.value:
 			list.append((_("Search on alternative language"), self.alternativeSearch))
+		if self.currentItem():
+			list.append((_("All details (TMDB)"), boundFunction(self.openTmdbScreen, "details")))
+			list.append((_("Cast and crew"), boundFunction(self.openTmdbScreen, "cast")))
+			list.append((_("Trailers"), boundFunction(self.openTmdbScreen, "trailers")))
+			list.append((_("Images"), boundFunction(self.openTmdbScreen, "images")))
+			list.append((_("Reviews"), boundFunction(self.openTmdbScreen, "reviews")))
+			if self.currentItem().media == "tv":
+				list.append((_("Seasons and episodes"), boundFunction(self.openTmdbScreen, "seasons")))
+			if not self.movielist:
+				list.append((_("Search YouTube trailer"), self.searchYttrailer3))
+		list.append((_("TMDB lists (trending, popular, top rated...)"), boundFunction(self.openTmdbScreen, "lists")))
 		list.append((_("Search TV-series"), self.TVseriesSearch))
 		if SubsSupport and self.curResult:
 			list.append((_("SubsSupport downloader"), self.searchSubs))
@@ -974,7 +1015,7 @@ class TMBD(Screen):
 			current = self["menu"].l.getCurrentSelection()
 			if current:
 				namedetals = self['menu'].l.getCurrentSelection()[0]
-				#namedetals = namedetals[:-7]
+				# namedetals = namedetals[:-7]
 				try:
 					settings = initSubsSettings().search
 					self.session.open(SubsSearch, E2SubsSeeker(self.session, settings), settings, searchTitles=[namedetals], standAlone=True)
@@ -986,7 +1027,7 @@ class TMBD(Screen):
 			current = self["menu"].l.getCurrentSelection()
 			if current:
 				namedetals = self['menu'].l.getCurrentSelection()[0]
-				#namedetals = namedetals[:-7]
+				# namedetals = namedetals[:-7]
 				try:
 					settings = initSubsProSettings().search
 					self.session.open(SubsProSearch, E2SubsSeeker(self.session, settings), settings, searchTitles=[namedetals], standAlone=True)
@@ -1131,7 +1172,7 @@ class TMBD(Screen):
 
 	def textNo2(self, text):
 		try:
-			if text == None or text == "0":
+			if text is None or text == "0":
 				return (_('0 min.'))
 			else:
 				return text + _(" min.")
@@ -1148,7 +1189,7 @@ class TMBD(Screen):
 				n = len(movie2.split('.')[len(movie2.split('.')) - 1])
 			except:
 				n = 0
-			if n > 0:# and os.path.exists(movie2[:-n] + 'eit'):
+			if n > 0:  # and os.path.exists(movie2[:-n] + 'eit'):
 				EITFILE = movie2[:-n] + 'eit'
 			else:
 				return
@@ -1369,15 +1410,55 @@ class TMBD(Screen):
 	def searchYttrailer2(self):
 		if self.movielist and self.curResult:
 			self.saveresult()
+		elif self.currentItem():
+			self.openTmdbScreen("trailers")
 		else:
 			self.searchYttrailer()
+
+	def currentItem(self):
+		"""The selected themoviedb.org result, or None."""
+		if not self.curResult:
+			return None
+		current = self["menu"].l.getCurrentSelection()
+		item = current and current[1]
+		return item if isinstance(item, tmdb.Item) else None
+
+	def openTmdbScreen(self, kind):
+		"""Open one of the TMDB screens (ui/screens.py) for the selected result."""
+		try:
+			from .ui import screens
+		except Exception as err:
+			print("[TMBD] TMDB screens not available: %s" % err)
+			self.session.open(MessageBox, _("This function needs python3-requests:\nopkg install python3-requests"), MessageBox.TYPE_ERROR)
+			return
+		if kind == "lists":
+			self.session.open(screens.TmdbScreen, browse=True)
+			return
+		item = self.currentItem()
+		if not item:
+			return
+		name, media, fid = item.title, item.media, item.id
+		if kind == "details":
+			cover = "/tmp/preview.jpg" if os.path.exists("/tmp/preview.jpg") else ""
+			backdrop = item.backdrop.path if item.backdrop else None
+			self.session.open(screens.TmdbScreenMovie, name, media, cover, fid, "", backdrop)
+		elif kind == "cast":
+			self.session.open(screens.TmdbScreenCast, name, fid, media)
+		elif kind == "trailers":
+			self.session.open(screens.TmdbScreenTrailers, name, fid, media)
+		elif kind == "images":
+			self.session.open(screens.TmdbScreenGallery, name, fid, media)
+		elif kind == "reviews":
+			self.session.open(screens.TmdbScreenReviews, name, fid, media)
+		elif kind == "seasons":
+			self.session.open(screens.TmdbScreenSeason, name, fid, media)
 
 	def searchYttrailer(self):
 		if self.curResult:
 			current = self["menu"].l.getCurrentSelection()
 			if current:
 				namedetals = self['menu'].l.getCurrentSelection()[0]
-				#namedetals = namedetals[:-7]
+				# namedetals = namedetals[:-7]
 				self.session.open(tmbdYTTrailer.TmbdYTTrailerList, namedetals)
 
 	def workingFinished(self, callback=None):
@@ -1494,7 +1575,7 @@ class TMBD(Screen):
 
 	def textNo(self, text):
 		try:
-			if text == None or text == "0":
+			if text is None or text == "0":
 				return ''
 			else:
 				return _("/ Duration: ") + text + _(" min.")
@@ -1503,7 +1584,7 @@ class TMBD(Screen):
 
 	def paintPosterPixmapCB(self, picInfo=None):
 		ptr = self.picload.getData()
-		if ptr != None and self.curResult:
+		if ptr is not None and self.curResult:
 			self["poster"].instance.setPixmap(ptr.__deref__())
 			self["poster"].show()
 		else:
@@ -1538,7 +1619,7 @@ class KinopoiskConfiguration(Screen):
 
 	def run(self):
 		returnValue = self["menu"].l.getCurrentSelection() and self["menu"].l.getCurrentSelection()[1]
-		if returnValue != None:
+		if returnValue is not None:
 			if returnValue == "all":
 				cmd = "cp /usr/lib/enigma2/python/Plugins/Extensions/TMBD/profile/kinopoiskall.py /usr/lib/enigma2/python/Plugins/Extensions/TMBD/kinopoisk.py && echo 'Done...\nTo apply the changes required restart GUI!' "
 				self.session.openWithCallback(self.restartGui, Console, _("Option for all images"), [cmd])
@@ -1628,7 +1709,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 		list.append((_('Show plugin in channel selection context menu'), config.plugins.tmbd.menu))
 		if config.plugins.tmbd.menu.value:
 			list.append(self.cfg_menu_profile)
-		#list.append(self.cfg_hotkey)
+		# list.append(self.cfg_hotkey)
 		list.append(self.cfg_addmenu)
 		if config.plugins.tmbd.add_ext_menu.value or config.plugins.tmbd.hotkey.value != "none":
 			list.append(self.cfg_Event)
@@ -1642,11 +1723,23 @@ class TMBDSettings(Screen, ConfigListScreen):
 		if config.plugins.tmbd.yt_event_menu.value != "0":
 			list.append((_('Behavior after searching trailers'), config.plugins.tmbd.yt_start))
 		list.append((_('Select folder for covers'), config.plugins.tmbd.cover_dir))
+		if config.plugins.tmbd.profile.value == "0":
+			list.append((_("Search screen"), config.plugins.tmbd.screen_style))
+			list.append((_("Country (age rating / streaming)"), config.plugins.tmbd.region))
+			list.append((_("Show details if single result"), config.plugins.tmbd.firsthit))
+			list.append((_("Show backdrop images"), config.plugins.tmbd.backdrop))
+			list.append((_("Show cast photos"), config.plugins.tmbd.castpics))
+			list.append((_("Cover and backdrop resolution"), config.plugins.tmbd.themoviedb_coversize))
+			list.append((_("Resolution of the saved cover"), config.plugins.tmbd.coverQuality))
+			list.append((_("Resolution of the saved backdrop"), config.plugins.tmbd.backdropQuality))
+			list.append((_("Include adult content"), config.plugins.tmbd.adult))
+			list.append((_("Check SSL certificate"), config.plugins.tmbd.cert))
+			list.append((_("TMDB API key ('intern': built-in key)"), config.plugins.tmbd.apiKey))
 		self["config"].list = list
 		self["config"].l.setList(list)
 
 	def keyOK(self):
-		#ConfigListScreen.keyOK(self)
+		# ConfigListScreen.keyOK(self)
 		sel = self["config"].getCurrent() and self["config"].getCurrent()[1]
 		if not sel:
 			return
@@ -1656,8 +1749,8 @@ class TMBDSettings(Screen, ConfigListScreen):
 			self.session.open(tmbdYTTrailer.TmbdYTTrailerSetup)
 		elif sel == config.plugins.tmbd.available_languages:
 			self.availableLanguagesPressed()
-			#self.session.open(MessageBox, "en/eng', ru/rus, fr/fra, bg/bul, it/ita, po/pol, lv/lav, de/ger, da/dan, nl/dut, fi/fin, el/gre, he/heb, hu/hun, no/nor, pt/por, ro/ron, sk/slo, sl/slv, es/est, sv/swe, tr/tur, uk/ukr, cz/cze", MessageBox.TYPE_INFO)
-		elif sel == config.plugins.tmbd.cover_dir or sel == config.plugins.tmbd.locale or sel == config.plugins.tmbd.alrernative_locale:
+			# self.session.open(MessageBox, "en/eng', ru/rus, fr/fra, bg/bul, it/ita, po/pol, lv/lav, de/ger, da/dan, nl/dut, fi/fin, el/gre, he/heb, hu/hun, no/nor, pt/por, ro/ron, sk/slo, sl/slv, es/est, sv/swe, tr/tur, uk/ukr, cz/cze", MessageBox.TYPE_INFO)
+		elif sel in (config.plugins.tmbd.cover_dir, config.plugins.tmbd.locale, config.plugins.tmbd.alrernative_locale, config.plugins.tmbd.apiKey):
 			text = str(self["config"].getCurrent()[1].getText())
 			self.session.openWithCallback(self.textCallback, VirtualKeyBoard, text=text)
 
@@ -1668,7 +1761,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 			("fr", "fr"),
 			("bg", "bg"),
 			("it", "it"),
-			("po", "po"),
+			("pl", "pl"),
 			("lv", "lv"),
 			("de", "de"),
 			("da", "da"),
@@ -1686,13 +1779,13 @@ class TMBDSettings(Screen, ConfigListScreen):
 			("sv", "sv"),
 			("tr", "tr"),
 			("uk", "uk"),
-			("cz", "cz"),
+			("cs", "cs"),
 			("en" + _(" as alternative language"), "en"),
 			("ru" + _(" as alternative language"), "ru"),
 			("fr" + _(" as alternative language"), "fr"),
 			("bg" + _(" as alternative language"), "bg"),
 			("it" + _(" as alternative language"), "it"),
-			("po" + _(" as alternative language"), "po"),
+			("pl" + _(" as alternative language"), "pl"),
 			("lv" + _(" as alternative language"), "lv"),
 			("de" + _(" as alternative language"), "de"),
 			("da" + _(" as alternative language"), "da"),
@@ -1710,7 +1803,7 @@ class TMBDSettings(Screen, ConfigListScreen):
 			("sv" + _(" as alternative language"), "sv"),
 			("tr" + _(" as alternative language"), "tr"),
 			("uk" + _(" as alternative language"), "uk"),
-			("cz" + _(" as alternative language"), "cz")
+			("cs" + _(" as alternative language"), "cs")
 		]
 		self.session.openWithCallback(self.menuCallback, ChoiceBox, list=list, title=_("Select action:"))
 
@@ -1958,7 +2051,7 @@ class KinoRu(Screen):
 
 	def chooseSkin(self):
 		if screenWidth >= 1920:
-			return KinoRu.skin_fullhd
+			return hybrid(KinoRu.skin_fullhd)
 		elif screenWidth >= 1280:
 			if config.plugins.tmbd.skins.value == "0":
 				return KinoRu.skin_hd
@@ -1972,20 +2065,12 @@ class KinoRu(Screen):
 		self.testThread.start()
 
 	def get_iface_list(self):
-		if PY2:
-			names = array.array('B', '\0' * BYTES)
-			sck = socket(AF_INET, SOCK_DGRAM)
-			bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
-			sck.close()
-			namestr = names.tostring()
-			return [namestr[i:i + 32].split('\0', 1)[0] for i in range(0, bytelen, 32)]
-		else:
-			names = array.array('B', b'\0' * BYTES)
-			sck = socket(AF_INET, SOCK_DGRAM)
-			bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
-			sck.close()
-			namestr = names.tobytes()
-			return [namestr[i:i + 32].split(b'\0', 1)[0] for i in range(0, bytelen, 32)]
+		names = array.array('B', b'\0' * BYTES)
+		sck = socket(AF_INET, SOCK_DGRAM)
+		bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
+		sck.close()
+		namestr = names.tobytes()
+		return [namestr[i:i + 32].split(b'\0', 1)[0] for i in range(0, bytelen, 32)]
 
 	def test(self):
 		global testOK
@@ -2046,7 +2131,8 @@ class KinoRu(Screen):
 		self.session.open(MessageBox, _("Kinopoisk.ru\nDeveloper: Dima73(Dimitrij) 2012/2014") + "\nNikolasi" + "\nNo support at the moment!", MessageBox.TYPE_INFO)
 
 	def removCovers(self):
-		os.system('rm -rf /tmp/preview.jpg')
+		if os.path.exists("/tmp/preview.jpg"):
+			os.remove("/tmp/preview.jpg")
 
 	def resetLabels(self):
 		try:
@@ -2270,7 +2356,7 @@ class KinoRu(Screen):
 						except:
 							duplicated = ''
 						if duplicated != '':
-							#duplicated = duplicated[:-1]
+							# duplicated = duplicated[:-1]
 							Extratext += "%s: %s\n" % (_("Roles duplicated"), duplicated)
 							self.duplicated = duplicated
 						self["extralabel"].setText("%s%s" % (Extratext2, Extratext))
@@ -2299,12 +2385,9 @@ class KinoRu(Screen):
 			except:
 				print('The server couldn\'t fulfill the request.')
 				res = None
-			if res != None:
+			if res is not None:
 				page = res.read()
-				if PY2:
-					file = open('/tmp/preview.jpg', 'w')
-				else:
-					file = open('/tmp/preview.jpg', 'wb')
+				file = open('/tmp/preview.jpg', 'wb')
 				file.write(page)
 				file.close()
 				self["kino"].hide()
@@ -2474,7 +2557,7 @@ class KinoRu(Screen):
 				n = len(movie2.split('.')[len(movie2.split('.')) - 1])
 			except:
 				n = 0
-			if n > 0:# and os.path.exists(movie2[:-n] + 'eit'):
+			if n > 0:  # and os.path.exists(movie2[:-n] + 'eit'):
 				EITFILE = movie2[:-n] + 'eit'
 			else:
 				return
@@ -2723,7 +2806,7 @@ class KinoRu(Screen):
 		if not self.eventName:
 			s = self.session.nav.getCurrentService()
 			info = s and s.info()
-			event = info and info.getEvent(0) # 0 = now, 1 = next
+			event = info and info.getEvent(0)  # 0 = now, 1 = next
 			if event:
 				self.eventName = event.getEventName()
 		if self.eventName:
@@ -2800,14 +2883,14 @@ class KinoRu(Screen):
 		self.picload.startDecode(jpg_file)
 
 	def textNo(self, text):
-		if text == None or text == "0":
+		if text is None or text == "0":
 			return ''
 		else:
 			return _("/ Duration: ") + text + _(" min.")
 
 	def paintPosterPixmapCB(self, picInfo=None):
 		ptr = self.picload.getData()
-		if ptr != None and self.curResult and self.curPoster:
+		if ptr is not None and self.curResult and self.curPoster:
 			self["poster"].instance.setPixmap(ptr.__deref__())
 			self["poster"].show()
 		else:
@@ -2902,7 +2985,7 @@ class MovielistPreview():
 		self.dialog.hide()
 		if picInfo:
 			ptr = self.picload.getData()
-			if ptr != None and self.working:
+			if ptr is not None and self.working:
 				self.dialog["preview"].instance.setPixmap(ptr)
 				self.dialog.show()
 		self.working = False
@@ -3177,11 +3260,11 @@ class EventChoiseList:
 			cur_name = ServiceReference(eServiceReference(refstr)).getServiceName()
 		s = self.session.nav.getCurrentService()
 		info = s and s.info()
-		event_now = info and info.getEvent(0)	# 0 = now
+		event_now = info and info.getEvent(0)  # 0 = now
 		if event_now:
 			eventName = event_now.getEventName().split("(")[0].strip()
 			eventname_now = cutName(eventName)
-		event_next = info and info.getEvent(1)	# 1 = next
+		event_next = info and info.getEvent(1)  # 1 = next
 		if event_next:
 			eventName = event_next.getEventName().split("(")[0].strip()
 			eventname_next = cutName(eventName)
@@ -3205,7 +3288,7 @@ class EventChoiseList:
 		else:
 			if config.plugins.tmbd.no_event.value:
 				if config.plugins.tmbd.profile.value == "0":
-					self.session.open(TMBD, eventname, False)
+					self.session.open(TMBDScreen, eventname, False)
 				else:
 					self.session.open(KinoRu, eventname, False)
 
@@ -3220,7 +3303,7 @@ class EventChoiseList:
 		global eventname, eventname_now, eventname_next
 		eventname = eventname_now
 		if config.plugins.tmbd.profile.value == "0":
-			self.session.open(TMBD, eventname, False)
+			self.session.open(TMBDScreen, eventname, False)
 		else:
 			self.session.open(KinoRu, eventname, False)
 
@@ -3228,7 +3311,7 @@ class EventChoiseList:
 		global eventname, eventname_now, eventname_next
 		eventname = eventname_next
 		if config.plugins.tmbd.profile.value == "0":
-			self.session.open(TMBD, eventname, False)
+			self.session.open(TMBDScreen, eventname, False)
 		else:
 			self.session.open(KinoRu, eventname, False)
 
@@ -3271,14 +3354,14 @@ class MovielistProfileList(Screen):
 		if sel == _("kinopoisk.ru"):
 			self.session.open(KinoRu, self.eventname, movielist=True)
 		if sel == _("themoviedb.org"):
-			self.session.open(TMBD, self.eventname, movielist=True)
+			self.session.open(TMBDScreen, self.eventname, movielist=True)
 
 
 def eventinfo(session, eventName="", **kwargs):
 	if eventName != "":
 		eventName = cutName(eventName)
 		if config.plugins.tmbd.profile.value == "0":
-			session.open(TMBD, eventName)
+			session.open(TMBDScreen, eventName)
 		else:
 			session.open(KinoRu, eventName)
 	else:
@@ -3304,7 +3387,7 @@ def main3(session, eventName="", **kwargs):
 			if epg_name:
 				eventname = cutName(epg_name)
 				if config.plugins.tmbd.profile.value == "0":
-					session.open(TMBD, eventname)
+					session.open(TMBDScreen, eventname)
 				else:
 					session.open(KinoRu, eventname)
 				return
@@ -3313,21 +3396,26 @@ def main3(session, eventName="", **kwargs):
 			eventName = event.getEventName().split("(")[0].strip()
 			eventname = cutName(eventName)
 			if config.plugins.tmbd.profile.value == "0":
-				session.open(TMBD, eventname)
+				session.open(TMBDScreen, eventname)
 			else:
 				session.open(KinoRu, eventname)
 		else:
 			if config.plugins.tmbd.no_event.value:
 				if config.plugins.tmbd.profile.value == "0":
-					session.open(TMBD, eventname)
+					session.open(TMBDScreen, eventname)
 				else:
 					session.open(KinoRu, eventname)
 	else:
 		EventChoiseList(session)
 
 
-from keyids import KEYIDS
-from enigma import eActionMap
+# WQHD / UHD: the fixed Full HD skins of the smaller screens, scaled
+for _screen in (KinopoiskConfiguration, TMBDSettings, MovielistPreviewPositionerCoordinateEdit, MovielistPreviewMenu, MovielistProfileList):
+	if screenWidth > 1920:
+		_screen.skin = hybrid(_screen.skin)
+
+from keyids import KEYIDS  # noqa: E402
+from enigma import eActionMap  # noqa: E402
 
 
 class TMBDInfoBar:
@@ -3371,13 +3459,13 @@ class TMBDInfoBar:
 				eventName = event.getEventName().split("(")[0].strip()
 				eventname = cutName(eventName)
 				if config.plugins.tmbd.profile.value == "0":
-					self.session.open(TMBD, eventname)
+					self.session.open(TMBDScreen, eventname)
 				else:
 					self.session.open(KinoRu, eventname)
 			else:
 				if config.plugins.tmbd.no_event.value:
 					if config.plugins.tmbd.profile.value == "0":
-						self.session.open(TMBD, eventname)
+						self.session.open(TMBDScreen, eventname)
 					else:
 						self.session.open(KinoRu, eventname)
 		else:
@@ -3425,7 +3513,7 @@ class TMBDInfoBar:
 		else:
 			if config.plugins.tmbd.no_event.value:
 				if config.plugins.tmbd.profile.value == "0":
-					self.session.open(TMBD, eventname, False)
+					self.session.open(TMBDScreen, eventname, False)
 				else:
 					self.session.open(KinoRu, eventname, False)
 
@@ -3440,7 +3528,7 @@ class TMBDInfoBar:
 		global eventname, eventname_now, eventname_next
 		eventname = eventname_now
 		if config.plugins.tmbd.profile.value == "0":
-			self.session.open(TMBD, eventname, False)
+			self.session.open(TMBDScreen, eventname, False)
 		else:
 			self.session.open(KinoRu, eventname, False)
 
@@ -3448,7 +3536,7 @@ class TMBDInfoBar:
 		global eventname, eventname_now, eventname_next
 		eventname = eventname_next
 		if config.plugins.tmbd.profile.value == "0":
-			self.session.open(TMBD, eventname, False)
+			self.session.open(TMBDScreen, eventname, False)
 		else:
 			self.session.open(KinoRu, eventname, False)
 
@@ -3467,7 +3555,7 @@ def movielist(session, service, **kwargs):
 	eventname = eventName
 	if config.plugins.tmbd.movielist_profile.value == "0":
 		if config.plugins.tmbd.profile.value == "0":
-			session.open(TMBD, eventname, movielist=True)
+			session.open(TMBDScreen, eventname, movielist=True)
 		else:
 			session.open(KinoRu, eventname, movielist=True)
 	else:
@@ -3503,11 +3591,11 @@ def sessionstart(reason, **kwargs):
 def autostart(reason, **kwargs):
 	if reason == 0:
 		pass
-		#global baseInfoBar__init__
-		#from Screens.InfoBar import InfoBar
-		#if baseInfoBar__init__ is None:
-		#	baseInfoBar__init__ = InfoBar.__init__
-		#InfoBar.__init__ = tmbdInfoBar__init__
+		# global baseInfoBar__init__
+		# from Screens.InfoBar import InfoBar
+		# if baseInfoBar__init__ is None:
+		# baseInfoBar__init__ = InfoBar.__init__
+		# InfoBar.__init__ = tmbdInfoBar__init__
 
 
 def main2(session, service):
@@ -3522,7 +3610,7 @@ def epgfurther(session, selectedevent, **kwargs):
 	if eventName != "":
 		eventName = cutName(eventName)
 		if config.plugins.tmbd.profile.value == "0":
-			session.open(TMBD, eventName)
+			session.open(TMBDScreen, eventName)
 		else:
 			session.open(KinoRu, eventName)
 

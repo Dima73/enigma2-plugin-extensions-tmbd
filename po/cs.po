@@ -1,0 +1,1121 @@
+# TMBD plugin translations
+msgid ""
+msgstr ""
+"Project-Id-Version: TMBD 9.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
+"PO-Revision-Date: 2026-12-28 12:00+0100\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Czech\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid " (%s times)\n"
+msgstr " (%s krát)\n"
+
+msgid " (%s votes)\n"
+msgstr " (%s hlasů)\n"
+
+msgid " User Rating: "
+msgstr " Hodnocení uživatelů: "
+
+msgid " as alternative language"
+msgstr " jako alternativní jazyk"
+
+msgid " min."
+msgstr " min."
+
+msgid " times"
+msgstr " krát"
+
+msgid "\"TMBD Details: current event\" quick button"
+msgstr "Rychlé tlačítko \"TMBD Podrobnosti: aktuální pořad\""
+
+msgid "%d bytes"
+msgstr "%d bajtů"
+
+msgid ""
+"%s\n"
+"Profile: %s\n"
+"Select event for search:"
+msgstr ""
+"%s\n"
+"Profil: %s\n"
+"Vyberte pořad k vyhledání:"
+
+msgid "%s eit-file removed!"
+msgstr "Soubor eit %s odstraněn!"
+
+msgid "%s meta-file removed!"
+msgstr "Soubor meta %s odstraněn!"
+
+msgid "%s poster removed!"
+msgstr "Plakát %s odstraněn!"
+
+msgid "/ Duration: "
+msgstr "/ Délka: "
+
+msgid "0 min."
+msgstr "0 min."
+
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: obrázek   CH+/-: 9 obrázků"
+
+msgid "< empty >"
+msgstr "< prázdné >"
+
+msgid "< text >"
+msgstr "< text >"
+
+msgid "Activate Poster Preview"
+msgstr "Zapnout náhled plakátu"
+
+msgid "Actors"
+msgstr "Herci"
+
+msgid "Actors:"
+msgstr "Herci:"
+
+msgid "Add \"Search event in TMBD\"  to event menu"
+msgstr "Přidat \"Hledat pořad v TMBD\" do nabídky pořadu"
+
+msgid "Add \"open plugin VCS\" Info/EPG Button to nStreamVOD"
+msgstr "Přidat tlačítko Info/EPG \"otevřít plugin VCS\" do nStreamVOD"
+
+msgid "Add \"search in TMBD\" Info/EPG Button to nStreamVOD"
+msgstr "Přidat tlačítko Info/EPG \"hledat v TMBD\" do nStreamVOD"
+
+msgid "Add yt-trailer to context menu EPG"
+msgstr "Přidat trailer YouTube do nabídky EPG"
+
+msgid "Age"
+msgstr "Věk"
+
+msgid "Age:"
+msgstr "Věk:"
+
+msgid "Aired"
+msgstr "Vysíláno"
+
+msgid "All details (TMDB)"
+msgstr "Všechny podrobnosti (TMDB)"
+
+msgid "All posters for movie"
+msgstr "Všechny plakáty filmu"
+
+msgid "All posters removed!"
+msgstr "Všechny plakáty odstraněny!"
+
+msgid "Alternative language"
+msgstr "Alternativní jazyk"
+
+msgid "Alternative language for search"
+msgstr "Alternativní jazyk hledání"
+
+msgid "Appeared"
+msgstr "Premiéra"
+
+msgid "Appeared: "
+msgstr "Premiéra: "
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Author:"
+msgstr "Autor:"
+
+msgid "Back 9 images"
+msgstr "9 obrázků zpět"
+
+msgid "Backdrop saved!"
+msgstr "Pozadí uloženo!"
+
+msgid "Backdrops"
+msgstr "Pozadí"
+
+msgid "Backdrops / posters / logos"
+msgstr "Pozadí / plakáty / loga"
+
+msgid "Behavior after searching trailers"
+msgstr "Chování po vyhledání trailerů"
+
+msgid "Behind the scenes"
+msgstr "Ze zákulisí"
+
+msgid "Best rated movies"
+msgstr "Nejlépe hodnocené filmy"
+
+msgid "Best rated series"
+msgstr "Nejlépe hodnocené seriály"
+
+msgid "Best resolution for first found"
+msgstr "Nejlepší rozlišení pro první nalezený"
+
+msgid "Birthplace"
+msgstr "Místo narození"
+
+msgid "Bloopers"
+msgstr "Přebrepty"
+
+msgid "Born"
+msgstr "Narozen"
+
+msgid "Budget"
+msgstr "Rozpočet"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: stránka   MENU: nastavení"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: posun textu"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Canceled"
+msgstr "Zrušeno"
+
+msgid "Cast"
+msgstr "Herci"
+
+msgid "Cast and crew"
+msgstr "Herci a štáb"
+
+msgid "Certification"
+msgstr "Přístupnost"
+
+msgid "Change Poster Preview position"
+msgstr "Změnit polohu náhledu plakátu"
+
+msgid "Change profile"
+msgstr "Změnit profil"
+
+msgid "Channel Selection"
+msgstr "Výběr kanálů"
+
+msgid "Check SSL certificate"
+msgstr "Kontrolovat certifikát SSL"
+
+msgid "Check status Internet"
+msgstr "Kontrolovat připojení k internetu"
+
+msgid "Choice database to search"
+msgstr "Databáze pro hledání"
+
+msgid "Choice profile in search"
+msgstr "Výběr profilu při hledání"
+
+msgid "Choice profile in search:"
+msgstr "Výběr profilu při hledání:"
+
+msgid "Choose a movie list"
+msgstr "Vyberte seznam filmů"
+
+msgid "Choose action:"
+msgstr "Vyberte akci:"
+
+msgid "Clip"
+msgstr "Klip"
+
+msgid "Close Player with exit-key"
+msgstr "Zavřít přehrávač tlačítkem EXIT"
+
+msgid "Close plugin EXIT Button"
+msgstr "Tlačítko EXIT zavře plugin"
+
+msgid "Close plugin?"
+msgstr "Zavřít plugin?"
+
+msgid "Collapse"
+msgstr "Sbalit"
+
+msgid "Collection"
+msgstr "Kolekce"
+
+msgid "Countries:"
+msgstr "Země:"
+
+msgid "Country"
+msgstr "Země"
+
+msgid "Country (age rating / streaming)"
+msgstr "Země (přístupnost / streaming)"
+
+msgid "Country:"
+msgstr "Země:"
+
+msgid "Cover and backdrop resolution"
+msgstr "Rozlišení obalu a pozadí"
+
+msgid "Cover saved!"
+msgstr "Obal uložen!"
+
+msgid "Created by:"
+msgstr "Tvůrci:"
+
+msgid "Crew"
+msgstr "Štáb"
+
+msgid "Current movies in cinemas"
+msgstr "Filmy v kinech"
+
+msgid "Current poster and info"
+msgstr "Aktuální plakát a informace"
+
+msgid "Data processing method for Kinopoisk.ru"
+msgstr "Způsob zpracování dat pro Kinopoisk.ru"
+
+msgid "Deactivate Poster Preview"
+msgstr "Vypnout náhled plakátu"
+
+msgid "Delete movie EIT file"
+msgstr "Smazat soubor EIT filmu"
+
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "Details for: %s"
+msgstr "Podrobnosti: %s"
+
+msgid "Died"
+msgstr "Zemřel"
+
+msgid "Director"
+msgstr "Režie"
+
+msgid "Director:"
+msgstr "Režie:"
+
+msgid "Duration"
+msgstr "Délka"
+
+msgid "EIT file deleted!"
+msgstr "Soubor EIT smazán!"
+
+msgid "EPGSelection (context menu)"
+msgstr "Výběr EPG (nabídka)"
+
+msgid "EPGSelection/EventView/EventInfo plugins"
+msgstr "Výběr EPG/Zobrazení pořadu/pluginy Info o pořadu"
+
+msgid "Edit search"
+msgstr "Upravit hledání"
+
+msgid "Edit text to search for"
+msgstr "Upravit hledaný text"
+
+msgid "Ended"
+msgstr "Ukončeno"
+
+msgid "Enter or choose event for search ..."
+msgstr "Zadejte nebo vyberte pořad k vyhledání..."
+
+msgid "Enter text for search YT-Trailer:"
+msgstr "Text pro hledání traileru YouTube:"
+
+msgid "Enter text to search for"
+msgstr "Zadejte hledaný text"
+
+msgid "Episodes"
+msgstr "Epizody"
+
+msgid "Episodes number"
+msgstr "Počet epizod"
+
+msgid "Event mode for search"
+msgstr "Hledaný pořad"
+
+msgid "EventView (context menu)/EventInfo plugins"
+msgstr "Zobrazení pořadu (nabídka)/pluginy Info o pořadu"
+
+msgid "Examples languages"
+msgstr "Příklady jazyků"
+
+msgid "Exit"
+msgstr "Konec"
+
+msgid "Expand"
+msgstr "Rozbalit"
+
+msgid "Expand/collapse season"
+msgstr "Rozbalit/sbalit řadu"
+
+msgid "Extended search filter"
+msgstr "Rozšířený filtr hledání"
+
+msgid "Featurette"
+msgstr "Featurette"
+
+msgid "Female"
+msgstr "Žena"
+
+msgid "Filmography"
+msgstr "Filmografie"
+
+msgid "Forward 9 images"
+msgstr "9 obrázků vpřed"
+
+msgid "GREEN"
+msgstr "ZELENÉ"
+
+msgid "Gender"
+msgstr "Pohlaví"
+
+msgid "Genre"
+msgstr "Žánr"
+
+msgid "Genre:"
+msgstr "Žánr:"
+
+msgid "Guest stars"
+msgstr "Hosté"
+
+msgid "HELP"
+msgstr "NÁPOVĚDA"
+
+msgid "How many search results will be returned in list mode."
+msgstr "Kolik výsledků se zobrazí v seznamu."
+
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: recenze   3: obrázky   5: další"
+
+msgid "Images"
+msgstr "Obrázky"
+
+msgid "In production"
+msgstr "Ve výrobě"
+
+msgid "Include adult content"
+msgstr "Zahrnout obsah pro dospělé"
+
+msgid "Info:"
+msgstr "Info:"
+
+msgid "Interview"
+msgstr "Rozhovor"
+
+msgid "Keywords"
+msgstr "Klíčová slova"
+
+msgid ""
+"Kinopoisk.ru\n"
+"Developer: Dima73(Dimitrij) 2012/2014"
+msgstr ""
+"Kinopoisk.ru\n"
+"Vývojář: Dima73(Dimitrij) 2012/2014"
+
+msgid "Known acting credits"
+msgstr "Známé role"
+
+msgid "Known as: "
+msgstr "Také znám jako: "
+
+msgid "Known for"
+msgstr "Známý z"
+
+msgid "Known for:"
+msgstr "Známý z:"
+
+msgid "Language:"
+msgstr "Jazyk:"
+
+msgid "Large poster"
+msgstr "Velký plakát"
+
+msgid "Last episode"
+msgstr "Poslední epizoda"
+
+msgid ""
+"Library lmxl is not installed!\n"
+"Try to install the library again or change the method of processing data in the settings menu."
+msgstr ""
+"Knihovna lxml není nainstalována!\n"
+"Nainstalujte ji znovu nebo změňte způsob zpracování dat v nastavení."
+
+msgid "List shows as search results"
+msgstr "Seznam jako výsledky hledání"
+
+msgid "List: kinopoisk.ru / themoviedb.org"
+msgstr "Seznam: kinopoisk.ru / themoviedb.org"
+
+msgid "List: themoviedb.org / kinopoisk.ru"
+msgstr "Seznam: themoviedb.org / kinopoisk.ru"
+
+msgid "Lists"
+msgstr "Seznamy"
+
+msgid "Loading trailer..."
+msgstr "Načítání traileru..."
+
+msgid "Loading..."
+msgstr "Načítání..."
+
+msgid "Logos"
+msgstr "Loga"
+
+msgid "Lookup in TMBD"
+msgstr "Hledat v TMBD"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Main language"
+msgstr "Hlavní jazyk"
+
+msgid "Male"
+msgstr "Muž"
+
+msgid "Manual input"
+msgstr "Ruční zadání"
+
+msgid "Manual search"
+msgstr "Ruční hledání"
+
+msgid "More"
+msgstr "Další"
+
+msgid "Movie"
+msgstr "Film"
+
+msgid "Movie description saved!"
+msgstr "Popis filmu uložen!"
+
+msgid "NONE"
+msgstr "ŽÁDNÉ"
+
+msgid "Network:"
+msgstr "Stanice:"
+
+msgid "Next episode"
+msgstr "Další epizoda"
+
+msgid "Next image"
+msgstr "Další obrázek"
+
+msgid "Next list page / overview down"
+msgstr "Další stránka / popis dolů"
+
+msgid "Next result page"
+msgstr "Další stránka výsledků"
+
+msgid "Next: %s"
+msgstr "Další: %s"
+
+msgid "No"
+msgstr "Ne"
+
+msgid "No acting credits found"
+msgstr "Nenalezeny žádné role"
+
+msgid "No connect to kinopoisk.ru..."
+msgstr "Žádné spojení s kinopoisk.ru..."
+
+msgid "No connect to www.themoviedb.org"
+msgstr "Žádné spojení s www.themoviedb.org"
+
+msgid "No description available."
+msgstr "Popis není k dispozici."
+
+msgid "No images."
+msgstr "Žádné obrázky."
+
+msgid "No rating"
+msgstr "Bez hodnocení"
+
+msgid "No results for %s"
+msgstr "Žádné výsledky pro %s"
+
+msgid "No results found"
+msgstr "Nenalezeny žádné výsledky"
+
+msgid "No results found, or does not respond!"
+msgstr "Nenalezeny žádné výsledky nebo žádná odpověď!"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"Pro %s zatím nejsou žádné recenze.\n"
+"\n"
+"Recenze TMDB píší jeho uživatelé, většinou anglicky."
+
+msgid "No trailer available."
+msgstr "Trailer není k dispozici."
+
+msgid "Non-binary"
+msgstr "Nebinární"
+
+msgid "Not found network connection..."
+msgstr "Nenalezeno síťové připojení..."
+
+msgid "Nothing found for: %s"
+msgstr "Nic nenalezeno pro: %s"
+
+msgid "Nothing found for: %s or no answer in kinopoisk.ru"
+msgstr "Nic nenalezeno pro: %s nebo kinopoisk.ru neodpovídá"
+
+msgid "Now: %s"
+msgstr "Nyní: %s"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Official"
+msgstr "Oficiální"
+
+msgid "Only current info"
+msgstr "Jen aktuální informace"
+
+msgid "Only current poster"
+msgstr "Jen aktuální plakát"
+
+msgid "Only poster"
+msgstr "Jen plakát"
+
+msgid "Open VirtualKeyBoard"
+msgstr "Otevřít virtuální klávesnici"
+
+msgid "Open plugin if there is no event"
+msgstr "Otevřít plugin i bez pořadu"
+
+msgid "Open yt-trailer setup"
+msgstr "Otevřít nastavení traileru YouTube"
+
+msgid "Opening credits"
+msgstr "Úvodní titulky"
+
+msgid "Option for all images"
+msgstr "Volba pro všechny image"
+
+msgid "Option only python 2.7 images"
+msgstr "Volba jen pro image python 2.7"
+
+msgid "Original title:"
+msgstr "Původní název:"
+
+msgid "Page down"
+msgstr "O stránku dolů"
+
+msgid "Page up"
+msgstr "O stránku nahoru"
+
+msgid "Person"
+msgstr "Osoba"
+
+msgid "Pilot"
+msgstr "Pilotní díl"
+
+msgid "Planned"
+msgstr "Plánováno"
+
+msgid "Play"
+msgstr "Přehrát"
+
+msgid "Please select the matching entry:"
+msgstr "Vyberte odpovídající položku:"
+
+msgid "Popular movies"
+msgstr "Oblíbené filmy"
+
+msgid "Popular series"
+msgstr "Oblíbené seriály"
+
+msgid "Post production"
+msgstr "Postprodukce"
+
+msgid "Poster %s saved!"
+msgstr "Plakát %s uložen!"
+
+msgid "Poster Preview"
+msgstr "Náhled plakátu"
+
+msgid "Poster Preview (TMBD)"
+msgstr "Náhled plakátu (TMBD)"
+
+msgid "Posters"
+msgstr "Plakáty"
+
+msgid "Press OK"
+msgstr "Stiskněte OK"
+
+msgid "Press OK for manual search YT-Trailer."
+msgstr "Stiskněte OK pro ruční hledání traileru YouTube."
+
+msgid "Previous image"
+msgstr "Předchozí obrázek"
+
+msgid "Previous list page / overview up"
+msgstr "Předchozí stránka / popis nahoru"
+
+msgid "Previous result page"
+msgstr "Předchozí stránka výsledků"
+
+msgid "Problems with YT-Feeds!"
+msgstr "Problémy s kanály YouTube!"
+
+msgid "Producers"
+msgstr "Producenti"
+
+msgid "Profile movielist context menu"
+msgstr "Profil v nabídce seznamu nahrávek"
+
+msgid "Profile: kinopoisk.ru"
+msgstr "Profil: kinopoisk.ru"
+
+msgid "Profile: themoviedb.org"
+msgstr "Profil: themoviedb.org"
+
+msgid "Promo"
+msgstr "Promo"
+
+msgid "Published"
+msgstr "Zveřejněno"
+
+msgid "Query details from the Internet Movie Database"
+msgstr "Podrobnosti z Internet Movie Database"
+
+msgid "RADIO"
+msgstr "RÁDIO"
+
+msgid "RED"
+msgstr "ČERVENÉ"
+
+msgid "Rating"
+msgstr "Hodnocení"
+
+msgid "Rating:"
+msgstr "Hodnocení:"
+
+msgid "Recommendations"
+msgstr "Doporučení"
+
+msgid "Release:"
+msgstr "Premiéra:"
+
+msgid "Remove all posters?"
+msgstr "Odstranit všechny plakáty?"
+
+msgid ""
+"Remove current poster and info for:\n"
+"%s ?"
+msgstr ""
+"Odstranit aktuální plakát a informace pro:\n"
+"%s ?"
+
+msgid "Remove poster / info"
+msgstr "Odstranit plakát / informace"
+
+msgid "Rent/Buy"
+msgstr "Půjčit/koupit"
+
+msgid "Resolution of the saved backdrop"
+msgstr "Rozlišení uloženého pozadí"
+
+msgid "Resolution of the saved cover"
+msgstr "Rozlišení uloženého obalu"
+
+msgid "Restart the GUI now?"
+msgstr "Restartovat GUI nyní?"
+
+msgid "Results for %s"
+msgstr "Výsledky pro %s"
+
+msgid "Results in list mode"
+msgstr "Výsledky v seznamu"
+
+msgid "Returning series"
+msgstr "Pokračující seriál"
+
+msgid "Revenue"
+msgstr "Tržby"
+
+msgid "Reviews"
+msgstr "Recenze"
+
+msgid "Roles duplicated"
+msgstr "Dabované role"
+
+msgid "Roles duplicated:"
+msgstr "Dabované role:"
+
+msgid "Rumored"
+msgstr "Spekulace"
+
+msgid "Runtime:"
+msgstr "Délka:"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Save description + cover + backdrop"
+msgstr "Uložit popis + obal + pozadí"
+
+msgid "Save info / poster"
+msgstr "Uložit informace / plakát"
+
+msgid "Save movie backdrop"
+msgstr "Uložit pozadí filmu"
+
+msgid "Save movie cover"
+msgstr "Uložit obal filmu"
+
+msgid "Save movie description"
+msgstr "Uložit popis filmu"
+
+msgid ""
+"Save poster and info for:\n"
+" %s ?"
+msgstr ""
+"Uložit plakát a informace pro:\n"
+" %s ?"
+
+msgid "Search TV-series"
+msgstr "Hledat seriál"
+
+msgid "Search Trailer"
+msgstr "Hledat trailer"
+
+msgid "Search YouTube trailer"
+msgstr "Hledat trailer na YouTube"
+
+msgid "Search event in TMBD"
+msgstr "Hledat pořad v TMBD"
+
+msgid "Search for %s ..."
+msgstr "Hledání %s ..."
+
+msgid "Search for Movie:"
+msgstr "Hledat film:"
+
+msgid "Search for movie in TMBD"
+msgstr "Hledat film v TMBD"
+
+msgid "Search in kinopoisk.ru ,please wait ..."
+msgstr "Hledání v kinopoisk.ru, čekejte..."
+
+msgid "Search in themoviedb.org ,please wait ..."
+msgstr "Hledání v themoviedb.org, čekejte..."
+
+msgid "Search movie in TMBD"
+msgstr "Hledat film v TMBD"
+
+msgid "Search on alternative language"
+msgstr "Hledat v alternativním jazyce"
+
+msgid "Search results for: %s"
+msgstr "Výsledky hledání pro: %s"
+
+msgid "Search screen"
+msgstr "Obrazovka hledání"
+
+msgid "Search yt-trailer for event"
+msgstr "Hledat trailer YouTube pro pořad"
+
+msgid "Season"
+msgstr "Řada"
+
+msgid "Seasons"
+msgstr "Řady"
+
+msgid "Seasons and episodes"
+msgstr "Řady a epizody"
+
+msgid "Seasons number"
+msgstr "Počet řad"
+
+msgid "Seasons:"
+msgstr "Řady:"
+
+msgid "Select Profile"
+msgstr "Vybrat profil"
+
+msgid "Select a movie or series first"
+msgstr "Nejprve vyberte film nebo seriál"
+
+msgid "Select action:"
+msgstr "Vyberte akci:"
+
+msgid "Select folder for covers"
+msgstr "Složka pro obaly"
+
+msgid "Select from Favourites"
+msgstr "Vybrat z oblíbených"
+
+msgid "Select the search language"
+msgstr "Jazyk hledání"
+
+msgid "Select your skins"
+msgstr "Skin"
+
+msgid "Selection down"
+msgstr "Výběr dolů"
+
+msgid "Selection up"
+msgstr "Výběr nahoru"
+
+msgid "Series"
+msgstr "Seriál"
+
+msgid "Series airing today"
+msgstr "Seriály vysílané dnes"
+
+msgid "Series on the air"
+msgstr "Vysílané seriály"
+
+msgid "Set extended search filter, e.g. ru."
+msgstr "Rozšířený filtr hledání, např. ru."
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "Settings TMBD Details Plugin..."
+msgstr "Nastavení TMBD..."
+
+msgid "Setup"
+msgstr "Nastavení"
+
+msgid "Setup menu"
+msgstr "Nabídka nastavení"
+
+msgid "Show \"TMBD Details: current event\" in extensions menu"
+msgstr "Zobrazit \"TMBD Podrobnosti: aktuální pořad\" v nabídce rozšíření"
+
+msgid "Show Trailer"
+msgstr "Zobrazit trailer"
+
+msgid "Show backdrop images"
+msgstr "Zobrazit obrázky pozadí"
+
+msgid "Show cast photos"
+msgstr "Zobrazit fotky herců"
+
+msgid "Show details"
+msgstr "Zobrazit podrobnosti"
+
+msgid "Show details if single result"
+msgstr "Zobrazit podrobnosti při jediném výsledku"
+
+msgid "Show info for all types of movies"
+msgstr "Zobrazit informace pro všechny typy filmů"
+
+msgid "Show movie details"
+msgstr "Zobrazit podrobnosti filmu"
+
+msgid "Show plugin in channel selection context menu"
+msgstr "Zobrazit plugin v nabídce seznamu kanálů"
+
+msgid "Show search results"
+msgstr "Zobrazit výsledky"
+
+msgid "Similar"
+msgstr "Podobné"
+
+msgid "Similar movies"
+msgstr "Podobné filmy"
+
+msgid "Small poster"
+msgstr "Malý plakát"
+
+msgid "Spoken languages"
+msgstr "Mluvené jazyky"
+
+msgid "Stop the running movie first."
+msgstr "Nejprve zastavte přehrávaný film."
+
+msgid "Streaming:"
+msgstr "Streaming:"
+
+msgid "Studio:"
+msgstr "Studio:"
+
+msgid "Studios"
+msgstr "Studia"
+
+msgid "SubsSupport downloader"
+msgstr "Stahování SubsSupport"
+
+msgid "SubsSupportPro downloader"
+msgstr "Stahování SubsSupportPro"
+
+msgid "TEXT"
+msgstr "TEXT"
+
+msgid "TMBD Details"
+msgstr "TMBD Podrobnosti"
+
+msgid ""
+"TMBD Details Plugin\n"
+"Developer: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+msgstr ""
+"TMBD Podrobnosti\n"
+"Vývojáři: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+
+msgid "TMBD Details:current event"
+msgstr "TMBD Podrobnosti: aktuální pořad"
+
+msgid "TMBD details for event"
+msgstr "TMBD podrobnosti pořadu"
+
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (herci, trailery, obrázky...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "Klíč API TMDB ('intern': vestavěný klíč)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "Seznamy TMDB (oblíbené, nejlépe hodnocené...)"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "Teaser"
+msgstr "Teaser"
+
+msgid "Text editing"
+msgstr "Úprava textu"
+
+msgid "The Internet Movie Database"
+msgstr "The Internet Movie Database"
+
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Tato funkce vyžaduje python3-requests:\n"
+"opkg install python3-requests"
+
+msgid "Total results: %s"
+msgstr "Celkem výsledků: %s"
+
+msgid "Trailer"
+msgstr "Trailer"
+
+msgid "Trailer could not be played."
+msgstr "Trailer nelze přehrát."
+
+msgid "Trailers"
+msgstr "Trailery"
+
+msgid "Trending today"
+msgstr "Populární dnes"
+
+msgid "Unknown error!"
+msgstr "Neznámá chyba!"
+
+msgid "Upcoming movies"
+msgstr "Připravované filmy"
+
+msgid "Use DASH MP4 format"
+msgstr "Použít formát DASH MP4"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "Použít formát DASH MP4, když je potřeba."
+
+msgid "User Rating"
+msgstr "Hodnocení uživatelů"
+
+msgid "Vignette"
+msgstr "Vinětka"
+
+msgid "Votes"
+msgstr "Hlasy"
+
+msgid "What exactly do you want to delete?"
+msgstr "Co přesně chcete odstranit?"
+
+msgid ""
+"What maximum resolution used, if available.\n"
+"If you have a slow Internet connection, you can use a lower resolution."
+msgstr ""
+"Nejvyšší použité rozlišení, je-li k dispozici.\n"
+"Při pomalém připojení můžete použít nižší rozlišení."
+
+msgid "When not enabled, Player close with only stop key."
+msgstr "Když je vypnuto, přehrávač zavře jen tlačítko STOP."
+
+msgid "Write event to new eit-file:\n"
+msgstr "Zapsat pořad do nového souboru eit:\n"
+
+msgid "Write to new meta-file for:\n"
+msgstr "Zapsat nový soubor meta pro:\n"
+
+msgid "YELLOW"
+msgstr "ŽLUTÉ"
+
+msgid "YT Trailer-List"
+msgstr "Seznam trailerů YouTube"
+
+msgid "YT-Trailer Player"
+msgstr "Přehrávač trailerů YouTube"
+
+msgid "YT-Trailer Setup"
+msgstr "Nastavení traileru YouTube"
+
+msgid "Yes"
+msgstr "Ano"
+
+msgid "Yes,but write new meta-file"
+msgstr "Ano, ale zapsat nový soubor meta"
+
+msgid "YouTube refused the stream."
+msgstr "YouTube stream odmítl."
+
+msgid "ask user"
+msgstr "zeptat se"
+
+msgid "choice now/next event"
+msgstr "výběr aktuální/další pořad"
+
+msgid "classic TMBD"
+msgstr "klasický TMBD"
+
+msgid "close"
+msgstr "zavřít"
+
+msgid "disabled"
+msgstr "vypnuto"
+
+msgid "kinopoisk.ru"
+msgstr "kinopoisk.ru"
+
+msgid "kinopoisk.ru (only russian language)"
+msgstr "kinopoisk.ru (jen rusky)"
+
+msgid "leave YT-Trailer player..."
+msgstr "ukončení přehrávače YouTube..."
+
+msgid "no user rating yet"
+msgstr "zatím bez hodnocení"
+
+msgid "only current event"
+msgstr "jen aktuální pořad"
+
+msgid "only current profile"
+msgstr "jen aktuální profil"
+
+msgid "page "
+msgstr "stránka "
+
+msgid "run first"
+msgstr "spustit první"
+
+msgid "show VCS..."
+msgstr "zobrazit VCS..."
+
+msgid "show list"
+msgstr "zobrazit seznam"
+
+msgid "themoviedb.org"
+msgstr "themoviedb.org"
+
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} epizoda"
+msgstr[1] "{n} epizody"
+msgstr[2] "{n} epizod"

@@ -1,0 +1,1121 @@
+# TMBD plugin translations
+msgid ""
+msgstr ""
+"Project-Id-Version: TMBD 9.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
+"PO-Revision-Date: 2026-12-28 12:00+0100\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Polish\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid " (%s times)\n"
+msgstr " (%s razy)\n"
+
+msgid " (%s votes)\n"
+msgstr " (%s głosów)\n"
+
+msgid " User Rating: "
+msgstr " Ocena użytkowników: "
+
+msgid " as alternative language"
+msgstr " jako język alternatywny"
+
+msgid " min."
+msgstr " min."
+
+msgid " times"
+msgstr " razy"
+
+msgid "\"TMBD Details: current event\" quick button"
+msgstr "Szybki przycisk \"TMBD Szczegóły: bieżące wydarzenie\""
+
+msgid "%d bytes"
+msgstr "%d bajtów"
+
+msgid ""
+"%s\n"
+"Profile: %s\n"
+"Select event for search:"
+msgstr ""
+"%s\n"
+"Profil: %s\n"
+"Wybierz wydarzenie do wyszukania:"
+
+msgid "%s eit-file removed!"
+msgstr "Plik eit %s usunięty!"
+
+msgid "%s meta-file removed!"
+msgstr "Plik meta %s usunięty!"
+
+msgid "%s poster removed!"
+msgstr "Plakat %s usunięty!"
+
+msgid "/ Duration: "
+msgstr "/ Czas trwania: "
+
+msgid "0 min."
+msgstr "0 min."
+
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: obraz   CH+/-: 9 obrazów"
+
+msgid "< empty >"
+msgstr "< puste >"
+
+msgid "< text >"
+msgstr "< tekst >"
+
+msgid "Activate Poster Preview"
+msgstr "Włącz podgląd plakatu"
+
+msgid "Actors"
+msgstr "Aktorzy"
+
+msgid "Actors:"
+msgstr "Aktorzy:"
+
+msgid "Add \"Search event in TMBD\"  to event menu"
+msgstr "Dodaj \"Szukaj wydarzenia w TMBD\" do menu wydarzenia"
+
+msgid "Add \"open plugin VCS\" Info/EPG Button to nStreamVOD"
+msgstr "Dodaj przycisk Info/EPG \"otwórz wtyczkę VCS\" do nStreamVOD"
+
+msgid "Add \"search in TMBD\" Info/EPG Button to nStreamVOD"
+msgstr "Dodaj przycisk Info/EPG \"szukaj w TMBD\" do nStreamVOD"
+
+msgid "Add yt-trailer to context menu EPG"
+msgstr "Dodaj zwiastun YouTube do menu kontekstowego EPG"
+
+msgid "Age"
+msgstr "Wiek"
+
+msgid "Age:"
+msgstr "Wiek:"
+
+msgid "Aired"
+msgstr "Emisja"
+
+msgid "All details (TMDB)"
+msgstr "Wszystkie szczegóły (TMDB)"
+
+msgid "All posters for movie"
+msgstr "Wszystkie plakaty filmu"
+
+msgid "All posters removed!"
+msgstr "Wszystkie plakaty usunięte!"
+
+msgid "Alternative language"
+msgstr "Język alternatywny"
+
+msgid "Alternative language for search"
+msgstr "Język alternatywny wyszukiwania"
+
+msgid "Appeared"
+msgstr "Premiera"
+
+msgid "Appeared: "
+msgstr "Premiera: "
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Author:"
+msgstr "Autor:"
+
+msgid "Back 9 images"
+msgstr "9 obrazów wstecz"
+
+msgid "Backdrop saved!"
+msgstr "Tło zapisane!"
+
+msgid "Backdrops"
+msgstr "Tła"
+
+msgid "Backdrops / posters / logos"
+msgstr "Tła / plakaty / loga"
+
+msgid "Behavior after searching trailers"
+msgstr "Zachowanie po wyszukaniu zwiastunów"
+
+msgid "Behind the scenes"
+msgstr "Za kulisami"
+
+msgid "Best rated movies"
+msgstr "Najlepiej oceniane filmy"
+
+msgid "Best rated series"
+msgstr "Najwyżej oceniane seriale"
+
+msgid "Best resolution for first found"
+msgstr "Najlepsza rozdzielczość dla pierwszego znalezionego"
+
+msgid "Birthplace"
+msgstr "Miejsce urodzenia"
+
+msgid "Bloopers"
+msgstr "Wpadki"
+
+msgid "Born"
+msgstr "Urodzony"
+
+msgid "Budget"
+msgstr "Budżet"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: strona   MENU: ustawienia"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: przewiń tekst"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "Canceled"
+msgstr "Anulowany"
+
+msgid "Cast"
+msgstr "Obsada"
+
+msgid "Cast and crew"
+msgstr "Obsada i ekipa"
+
+msgid "Certification"
+msgstr "Kategoria wiekowa"
+
+msgid "Change Poster Preview position"
+msgstr "Zmień położenie podglądu plakatu"
+
+msgid "Change profile"
+msgstr "Zmień profil"
+
+msgid "Channel Selection"
+msgstr "Wybór kanałów"
+
+msgid "Check SSL certificate"
+msgstr "Sprawdź certyfikat SSL"
+
+msgid "Check status Internet"
+msgstr "Sprawdź połączenie z internetem"
+
+msgid "Choice database to search"
+msgstr "Baza danych wyszukiwania"
+
+msgid "Choice profile in search"
+msgstr "Wybór profilu w wyszukiwaniu"
+
+msgid "Choice profile in search:"
+msgstr "Wybór profilu w wyszukiwaniu:"
+
+msgid "Choose a movie list"
+msgstr "Wybierz listę filmów"
+
+msgid "Choose action:"
+msgstr "Wybierz akcję:"
+
+msgid "Clip"
+msgstr "Klip"
+
+msgid "Close Player with exit-key"
+msgstr "Zamknij odtwarzacz klawiszem EXIT"
+
+msgid "Close plugin EXIT Button"
+msgstr "Klawisz EXIT zamyka wtyczkę"
+
+msgid "Close plugin?"
+msgstr "Zamknąć wtyczkę?"
+
+msgid "Collapse"
+msgstr "Rozwiń"
+
+msgid "Collection"
+msgstr "Kolekcja"
+
+msgid "Countries:"
+msgstr "Kraj:"
+
+msgid "Country"
+msgstr "Kraj"
+
+msgid "Country (age rating / streaming)"
+msgstr "Kraj (kategoria wiekowa / streaming)"
+
+msgid "Country:"
+msgstr "Kraj:"
+
+msgid "Cover and backdrop resolution"
+msgstr "Rozdzielczość okładki i tła"
+
+msgid "Cover saved!"
+msgstr "Okładka zapisana!"
+
+msgid "Created by:"
+msgstr "Twórcy:"
+
+msgid "Crew"
+msgstr "Ekipa"
+
+msgid "Current movies in cinemas"
+msgstr "Aktualne filmy w kinach"
+
+msgid "Current poster and info"
+msgstr "Bieżący plakat i informacje"
+
+msgid "Data processing method for Kinopoisk.ru"
+msgstr "Metoda przetwarzania danych dla Kinopoisk.ru"
+
+msgid "Deactivate Poster Preview"
+msgstr "Wyłącz podgląd plakatu"
+
+msgid "Delete movie EIT file"
+msgstr "Usuń plik EIT filmu"
+
+msgid "Details"
+msgstr "Szczegóły"
+
+msgid "Details for: %s"
+msgstr "Szczegóły: %s"
+
+msgid "Died"
+msgstr "Zmarł"
+
+msgid "Director"
+msgstr "Reżyser"
+
+msgid "Director:"
+msgstr "Reżyser:"
+
+msgid "Duration"
+msgstr "Czas trwania"
+
+msgid "EIT file deleted!"
+msgstr "Plik EIT został usunięty!"
+
+msgid "EPGSelection (context menu)"
+msgstr "Wybór EPG (menu kontekstowe)"
+
+msgid "EPGSelection/EventView/EventInfo plugins"
+msgstr "Wybór EPG/Widok wydarzenia/wtyczki Info o wydarzeniu"
+
+msgid "Edit search"
+msgstr "Edytuj wyszukiwanie"
+
+msgid "Edit text to search for"
+msgstr "Edytuj tekst do wyszukania"
+
+msgid "Ended"
+msgstr "Zakończony"
+
+msgid "Enter or choose event for search ..."
+msgstr "Wpisz lub wybierz wydarzenie do wyszukania..."
+
+msgid "Enter text for search YT-Trailer:"
+msgstr "Tekst do wyszukania zwiastuna YouTube:"
+
+msgid "Enter text to search for"
+msgstr "Wpisz tekst do wyszukania"
+
+msgid "Episodes"
+msgstr "Odcinki"
+
+msgid "Episodes number"
+msgstr "Liczba odcinków"
+
+msgid "Event mode for search"
+msgstr "Wydarzenie do wyszukania"
+
+msgid "EventView (context menu)/EventInfo plugins"
+msgstr "Widok wydarzenia (menu kontekstowe)/wtyczki Info o wydarzeniu"
+
+msgid "Examples languages"
+msgstr "Przykładowe języki"
+
+msgid "Exit"
+msgstr "Wyjdź"
+
+msgid "Expand"
+msgstr "Rozwiń"
+
+msgid "Expand/collapse season"
+msgstr "Rozwiń/zwiń sezon"
+
+msgid "Extended search filter"
+msgstr "Rozszerzony filtr wyszukiwania"
+
+msgid "Featurette"
+msgstr "Featurette"
+
+msgid "Female"
+msgstr "Kobieta"
+
+msgid "Filmography"
+msgstr "Filmografia"
+
+msgid "Forward 9 images"
+msgstr "9 obrazów dalej"
+
+msgid "GREEN"
+msgstr "ZIELONY"
+
+msgid "Gender"
+msgstr "Płeć"
+
+msgid "Genre"
+msgstr "Gatunek"
+
+msgid "Genre:"
+msgstr "Gatunek:"
+
+msgid "Guest stars"
+msgstr "Gościnnie"
+
+msgid "HELP"
+msgstr "POMOC"
+
+msgid "How many search results will be returned in list mode."
+msgstr "Ile wyników pokazywać na liście."
+
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: recenzje   3: obrazy   5: więcej"
+
+msgid "Images"
+msgstr "Obrazy"
+
+msgid "In production"
+msgstr "W produkcji"
+
+msgid "Include adult content"
+msgstr "Uwzględnij treści dla dorosłych"
+
+msgid "Info:"
+msgstr "Info:"
+
+msgid "Interview"
+msgstr "Wywiad"
+
+msgid "Keywords"
+msgstr "Słowa kluczowe"
+
+msgid ""
+"Kinopoisk.ru\n"
+"Developer: Dima73(Dimitrij) 2012/2014"
+msgstr ""
+"Kinopoisk.ru\n"
+"Autor: Dima73(Dimitrij) 2012/2014"
+
+msgid "Known acting credits"
+msgstr "Znane role"
+
+msgid "Known as: "
+msgstr "Znany również jako: "
+
+msgid "Known for"
+msgstr "Znany z"
+
+msgid "Known for:"
+msgstr "Znany z:"
+
+msgid "Language:"
+msgstr "Język:"
+
+msgid "Large poster"
+msgstr "Duży plakat"
+
+msgid "Last episode"
+msgstr "Ostatni odcinek"
+
+msgid ""
+"Library lmxl is not installed!\n"
+"Try to install the library again or change the method of processing data in the settings menu."
+msgstr ""
+"Biblioteka lxml nie jest zainstalowana!\n"
+"Zainstaluj ją ponownie lub zmień metodę przetwarzania danych w ustawieniach."
+
+msgid "List shows as search results"
+msgstr "Lista wyświetlana jako wyniki wyszukiwania"
+
+msgid "List: kinopoisk.ru / themoviedb.org"
+msgstr "Lista: kinopoisk.ru / themoviedb.org"
+
+msgid "List: themoviedb.org / kinopoisk.ru"
+msgstr "Lista: themoviedb.org / kinopoisk.ru"
+
+msgid "Lists"
+msgstr "Listy"
+
+msgid "Loading trailer..."
+msgstr "Ładowanie zwiastuna..."
+
+msgid "Loading..."
+msgstr "Ładuję ..."
+
+msgid "Logos"
+msgstr "Loga"
+
+msgid "Lookup in TMBD"
+msgstr "Szukaj w TMBD"
+
+msgid "MENU"
+msgstr "Menu"
+
+msgid "Main language"
+msgstr "Język główny"
+
+msgid "Male"
+msgstr "Mężczyzna"
+
+msgid "Manual input"
+msgstr "Ręczne wprowadzanie"
+
+msgid "Manual search"
+msgstr "Wyszukiwanie ręczne"
+
+msgid "More"
+msgstr "Więcej"
+
+msgid "Movie"
+msgstr "Film"
+
+msgid "Movie description saved!"
+msgstr "Opis filmu został zapisany!"
+
+msgid "NONE"
+msgstr "BRAK"
+
+msgid "Network:"
+msgstr "Stacja:"
+
+msgid "Next episode"
+msgstr "Następny odcinek"
+
+msgid "Next image"
+msgstr "Następny obraz"
+
+msgid "Next list page / overview down"
+msgstr "Następna strona / opis w dół"
+
+msgid "Next result page"
+msgstr "Następna strona wyników"
+
+msgid "Next: %s"
+msgstr "Następnie: %s"
+
+msgid "No"
+msgstr "Nie"
+
+msgid "No acting credits found"
+msgstr "Nie znaleziono ról"
+
+msgid "No connect to kinopoisk.ru..."
+msgstr "Brak połączenia z kinopoisk.ru..."
+
+msgid "No connect to www.themoviedb.org"
+msgstr "Brak połączenia z www.themoviedb.org"
+
+msgid "No description available."
+msgstr "Brak opisu."
+
+msgid "No images."
+msgstr "Brak obrazów."
+
+msgid "No rating"
+msgstr "Brak oceny"
+
+msgid "No results for %s"
+msgstr "Brak wyników dla: %s"
+
+msgid "No results found"
+msgstr "Brak wyników"
+
+msgid "No results found, or does not respond!"
+msgstr "Nie znaleziono wyników lub nie odpowiada!"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"Brak recenzji dla %s.\n"
+"\n"
+"Recenzje TMDB piszą jego użytkownicy, głównie po angielsku."
+
+msgid "No trailer available."
+msgstr "Brak zwiastuna."
+
+msgid "Non-binary"
+msgstr "Niebinarna"
+
+msgid "Not found network connection..."
+msgstr "Brak połączenia sieciowego..."
+
+msgid "Nothing found for: %s"
+msgstr "Nic nie znaleziono dla: %s"
+
+msgid "Nothing found for: %s or no answer in kinopoisk.ru"
+msgstr "Nic nie znaleziono dla: %s lub kinopoisk.ru nie odpowiada"
+
+msgid "Now: %s"
+msgstr "Teraz: %s"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Official"
+msgstr "Oficjalny"
+
+msgid "Only current info"
+msgstr "Tylko bieżące informacje"
+
+msgid "Only current poster"
+msgstr "Tylko bieżący plakat"
+
+msgid "Only poster"
+msgstr "Tylko plakat"
+
+msgid "Open VirtualKeyBoard"
+msgstr "Otwórz klawiaturę wirtualną"
+
+msgid "Open plugin if there is no event"
+msgstr "Otwórz wtyczkę także bez wydarzenia"
+
+msgid "Open yt-trailer setup"
+msgstr "Otwórz ustawienia zwiastunów YouTube"
+
+msgid "Opening credits"
+msgstr "Napisy początkowe"
+
+msgid "Option for all images"
+msgstr "Opcja dla wszystkich obrazów"
+
+msgid "Option only python 2.7 images"
+msgstr "Opcja tylko dla obrazów python 2.7"
+
+msgid "Original title:"
+msgstr "Tytuł oryginalny:"
+
+msgid "Page down"
+msgstr "Strona w dół"
+
+msgid "Page up"
+msgstr "Strona w górę"
+
+msgid "Person"
+msgstr "Osoba"
+
+msgid "Pilot"
+msgstr "Odcinek pilotowy"
+
+msgid "Planned"
+msgstr "Planowany"
+
+msgid "Play"
+msgstr "Odtwórz"
+
+msgid "Please select the matching entry:"
+msgstr "Wybierz pasującą pozycję:"
+
+msgid "Popular movies"
+msgstr "Popularne Filmy"
+
+msgid "Popular series"
+msgstr "Popularne seriale"
+
+msgid "Post production"
+msgstr "Postprodukcja"
+
+msgid "Poster %s saved!"
+msgstr "Plakat %s zapisany!"
+
+msgid "Poster Preview"
+msgstr "Podgląd plakatu"
+
+msgid "Poster Preview (TMBD)"
+msgstr "Podgląd plakatu (TMBD)"
+
+msgid "Posters"
+msgstr "Plakaty"
+
+msgid "Press OK"
+msgstr "Naciśnij OK"
+
+msgid "Press OK for manual search YT-Trailer."
+msgstr "Naciśnij OK, aby ręcznie wyszukać zwiastun YouTube."
+
+msgid "Previous image"
+msgstr "Poprzedni obraz"
+
+msgid "Previous list page / overview up"
+msgstr "Poprzednia strona / opis w górę"
+
+msgid "Previous result page"
+msgstr "Poprzednia strona wyników"
+
+msgid "Problems with YT-Feeds!"
+msgstr "Problemy z kanałami YouTube!"
+
+msgid "Producers"
+msgstr "Producenci"
+
+msgid "Profile movielist context menu"
+msgstr "Profil w menu kontekstowym listy nagrań"
+
+msgid "Profile: kinopoisk.ru"
+msgstr "Profil: kinopoisk.ru"
+
+msgid "Profile: themoviedb.org"
+msgstr "Profil: themoviedb.org"
+
+msgid "Promo"
+msgstr "Promo"
+
+msgid "Published"
+msgstr "Opublikowano"
+
+msgid "Query details from the Internet Movie Database"
+msgstr "Szczegóły z Internet Movie Database"
+
+msgid "RADIO"
+msgstr "RADIO"
+
+msgid "RED"
+msgstr "CZERWONY"
+
+msgid "Rating"
+msgstr "Ocena"
+
+msgid "Rating:"
+msgstr "Ocena:"
+
+msgid "Recommendations"
+msgstr "Zalecenia"
+
+msgid "Release:"
+msgstr "Premiera:"
+
+msgid "Remove all posters?"
+msgstr "Usunąć wszystkie plakaty?"
+
+msgid ""
+"Remove current poster and info for:\n"
+"%s ?"
+msgstr ""
+"Usunąć bieżący plakat i informacje dla:\n"
+"%s ?"
+
+msgid "Remove poster / info"
+msgstr "Usuń plakat / informacje"
+
+msgid "Rent/Buy"
+msgstr "Wypożycz/kup"
+
+msgid "Resolution of the saved backdrop"
+msgstr "Rozdzielczość zapisanego tła"
+
+msgid "Resolution of the saved cover"
+msgstr "Rozdzielczość zapisanej okładki"
+
+msgid "Restart the GUI now?"
+msgstr "Uruchomić ponownie GUI?"
+
+msgid "Results for %s"
+msgstr "Wyniki dla %s"
+
+msgid "Results in list mode"
+msgstr "Wyniki na liście"
+
+msgid "Returning series"
+msgstr "Serial kontynuowany"
+
+msgid "Revenue"
+msgstr "Przychody"
+
+msgid "Reviews"
+msgstr "Recenzje"
+
+msgid "Roles duplicated"
+msgstr "Role w dubbingu"
+
+msgid "Roles duplicated:"
+msgstr "Role w dubbingu:"
+
+msgid "Rumored"
+msgstr "Plotki"
+
+msgid "Runtime:"
+msgstr "Czas:"
+
+msgid "Save"
+msgstr "Zapisz"
+
+msgid "Save description + cover + backdrop"
+msgstr "Zapisz opis + okładkę + tło"
+
+msgid "Save info / poster"
+msgstr "Zapisz informacje / plakat"
+
+msgid "Save movie backdrop"
+msgstr "Zapisz tło filmu"
+
+msgid "Save movie cover"
+msgstr "Zapisz okładkę filmu"
+
+msgid "Save movie description"
+msgstr "Zapisz opis filmu"
+
+msgid ""
+"Save poster and info for:\n"
+" %s ?"
+msgstr ""
+"Zapisać plakat i informacje dla:\n"
+" %s ?"
+
+msgid "Search TV-series"
+msgstr "Szukaj serialu"
+
+msgid "Search Trailer"
+msgstr "Szukaj zwiastuna"
+
+msgid "Search YouTube trailer"
+msgstr "Szukaj zwiastuna na YouTube"
+
+msgid "Search event in TMBD"
+msgstr "Szukaj wydarzenia w TMBD"
+
+msgid "Search for %s ..."
+msgstr "Wyszukaj %s ..."
+
+msgid "Search for Movie:"
+msgstr "Szukaj Filmu:"
+
+msgid "Search for movie in TMBD"
+msgstr "Szukaj filmu w TMBD"
+
+msgid "Search in kinopoisk.ru ,please wait ..."
+msgstr "Wyszukiwanie w kinopoisk.ru, proszę czekać..."
+
+msgid "Search in themoviedb.org ,please wait ..."
+msgstr "Wyszukiwanie w themoviedb.org, proszę czekać..."
+
+msgid "Search movie in TMBD"
+msgstr "Szukaj filmu w TMBD"
+
+msgid "Search on alternative language"
+msgstr "Szukaj w języku alternatywnym"
+
+msgid "Search results for: %s"
+msgstr "Wyniki wyszukiwania dla: %s"
+
+msgid "Search screen"
+msgstr "Ekran wyszukiwania"
+
+msgid "Search yt-trailer for event"
+msgstr "Szukaj zwiastuna YouTube dla wydarzenia"
+
+msgid "Season"
+msgstr "Sezon"
+
+msgid "Seasons"
+msgstr "Sezony"
+
+msgid "Seasons and episodes"
+msgstr "Sezony i odcinki"
+
+msgid "Seasons number"
+msgstr "Liczba sezonów"
+
+msgid "Seasons:"
+msgstr "Sezony:"
+
+msgid "Select Profile"
+msgstr "Wybierz profil"
+
+msgid "Select a movie or series first"
+msgstr "Najpierw wybierz film lub serial"
+
+msgid "Select action:"
+msgstr "Wybierz akcję:"
+
+msgid "Select folder for covers"
+msgstr "Folder na okładki"
+
+msgid "Select from Favourites"
+msgstr "Wybierz z ulubionych"
+
+msgid "Select the search language"
+msgstr "Język wyszukiwania"
+
+msgid "Select your skins"
+msgstr "Skórka"
+
+msgid "Selection down"
+msgstr "Wybór w dół"
+
+msgid "Selection up"
+msgstr "Wybór w górę"
+
+msgid "Series"
+msgstr "Seria"
+
+msgid "Series airing today"
+msgstr "Seriale emitowane dziś"
+
+msgid "Series on the air"
+msgstr "Seriale w emisji"
+
+msgid "Set extended search filter, e.g. ru."
+msgstr "Rozszerzony filtr wyszukiwania, np. ru."
+
+msgid "Settings"
+msgstr "Ustawienia"
+
+msgid "Settings TMBD Details Plugin..."
+msgstr "Ustawienia TMBD..."
+
+msgid "Setup"
+msgstr "Ustawienia"
+
+msgid "Setup menu"
+msgstr "Menu ustawień"
+
+msgid "Show \"TMBD Details: current event\" in extensions menu"
+msgstr "Pokaż \"TMBD Szczegóły: bieżące wydarzenie\" w menu rozszerzeń"
+
+msgid "Show Trailer"
+msgstr "Pokaż trailer"
+
+msgid "Show backdrop images"
+msgstr "Pokaż obrazy tła"
+
+msgid "Show cast photos"
+msgstr "Pokaż zdjęcia obsady"
+
+msgid "Show details"
+msgstr "Pokaż szczegóły"
+
+msgid "Show details if single result"
+msgstr "Pokaż szczegóły, jeśli wynik jest pojedynczy"
+
+msgid "Show info for all types of movies"
+msgstr "Pokaż informacje dla wszystkich typów filmów"
+
+msgid "Show movie details"
+msgstr "Pokaż szczegóły filmu"
+
+msgid "Show plugin in channel selection context menu"
+msgstr "Pokaż wtyczkę w menu kontekstowym listy kanałów"
+
+msgid "Show search results"
+msgstr "Pokaż wyniki"
+
+msgid "Similar"
+msgstr "Podobne"
+
+msgid "Similar movies"
+msgstr "Podobne filmy"
+
+msgid "Small poster"
+msgstr "Mały plakat"
+
+msgid "Spoken languages"
+msgstr "Języki"
+
+msgid "Stop the running movie first."
+msgstr "Najpierw zatrzymaj odtwarzany film."
+
+msgid "Streaming:"
+msgstr "Streaming:"
+
+msgid "Studio:"
+msgstr "Studio:"
+
+msgid "Studios"
+msgstr "Studia"
+
+msgid "SubsSupport downloader"
+msgstr "Pobieranie SubsSupport"
+
+msgid "SubsSupportPro downloader"
+msgstr "Pobieranie SubsSupportPro"
+
+msgid "TEXT"
+msgstr "TEKST"
+
+msgid "TMBD Details"
+msgstr "TMBD Szczegóły"
+
+msgid ""
+"TMBD Details Plugin\n"
+"Developer: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+msgstr ""
+"TMBD Szczegóły\n"
+"Autorzy: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+
+msgid "TMBD Details:current event"
+msgstr "TMBD Szczegóły: bieżące wydarzenie"
+
+msgid "TMBD details for event"
+msgstr "TMBD szczegóły wydarzenia"
+
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (obsada, zwiastuny, obrazy...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "Klucz API TMDB ('intern': klucz wbudowany)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "Listy TMDB (popularne, najwyżej oceniane...)"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "Teaser"
+msgstr "Teaser"
+
+msgid "Text editing"
+msgstr "Edycja tekstu"
+
+msgid "The Internet Movie Database"
+msgstr "The Internet Movie Database"
+
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Ta funkcja wymaga python3-requests:\n"
+"opkg install python3-requests"
+
+msgid "Total results: %s"
+msgstr "Wyników razem: %s"
+
+msgid "Trailer"
+msgstr "Zwiastun"
+
+msgid "Trailer could not be played."
+msgstr "Nie można odtworzyć zwiastuna."
+
+msgid "Trailers"
+msgstr "Zwiastuny"
+
+msgid "Trending today"
+msgstr "Popularne dziś"
+
+msgid "Unknown error!"
+msgstr "Nieznany błąd!"
+
+msgid "Upcoming movies"
+msgstr "Nadchodzące filmy"
+
+msgid "Use DASH MP4 format"
+msgstr "Użyj formatu DASH MP4"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "Użyj formatu DASH MP4, gdy jest potrzebny."
+
+msgid "User Rating"
+msgstr "Ocena użytkowników"
+
+msgid "Vignette"
+msgstr "Winieta"
+
+msgid "Votes"
+msgstr "Głosy"
+
+msgid "What exactly do you want to delete?"
+msgstr "Co dokładnie chcesz usunąć?"
+
+msgid ""
+"What maximum resolution used, if available.\n"
+"If you have a slow Internet connection, you can use a lower resolution."
+msgstr ""
+"Maksymalna rozdzielczość, jeśli dostępna.\n"
+"Przy wolnym internecie użyj niższej rozdzielczości."
+
+msgid "When not enabled, Player close with only stop key."
+msgstr "Gdy wyłączone, odtwarzacz zamyka tylko klawisz STOP."
+
+msgid "Write event to new eit-file:\n"
+msgstr "Zapisz wydarzenie w nowym pliku eit:\n"
+
+msgid "Write to new meta-file for:\n"
+msgstr "Zapisz nowy plik meta dla:\n"
+
+msgid "YELLOW"
+msgstr "ŻÓŁTY"
+
+msgid "YT Trailer-List"
+msgstr "Lista zwiastunów YouTube"
+
+msgid "YT-Trailer Player"
+msgstr "Odtwarzacz zwiastunów YouTube"
+
+msgid "YT-Trailer Setup"
+msgstr "Ustawienia zwiastunów YouTube"
+
+msgid "Yes"
+msgstr "Tak"
+
+msgid "Yes,but write new meta-file"
+msgstr "Tak, ale zapisz nowy plik meta"
+
+msgid "YouTube refused the stream."
+msgstr "YouTube odrzucił strumień."
+
+msgid "ask user"
+msgstr "pytaj"
+
+msgid "choice now/next event"
+msgstr "wybór bieżące/następne wydarzenie"
+
+msgid "classic TMBD"
+msgstr "klasyczny TMBD"
+
+msgid "close"
+msgstr "zamknij"
+
+msgid "disabled"
+msgstr "wyłączone"
+
+msgid "kinopoisk.ru"
+msgstr "kinopoisk.ru"
+
+msgid "kinopoisk.ru (only russian language)"
+msgstr "kinopoisk.ru (tylko po rosyjsku)"
+
+msgid "leave YT-Trailer player..."
+msgstr "zamykanie odtwarzacza YouTube..."
+
+msgid "no user rating yet"
+msgstr "brak ocen"
+
+msgid "only current event"
+msgstr "tylko bieżące wydarzenie"
+
+msgid "only current profile"
+msgstr "tylko bieżący profil"
+
+msgid "page "
+msgstr "strona "
+
+msgid "run first"
+msgstr "uruchom pierwszy"
+
+msgid "show VCS..."
+msgstr "pokaż VCS..."
+
+msgid "show list"
+msgstr "pokaż listę"
+
+msgid "themoviedb.org"
+msgstr "themoviedb.org"
+
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} odcinek"
+msgstr[1] "{n} odcinki"
+msgstr[2] "{n} odcinków"

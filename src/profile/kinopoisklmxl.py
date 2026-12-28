@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 
 
-import http.client
 import urllib.request
 import urllib.parse
 import urllib.error
@@ -17,11 +16,10 @@ except:
 	LMXL = False
 import string
 import time
-import os
 import sys
 import traceback
 import codecs
-#from optparse import OptionParser
+# from optparse import OptionParser
 
 kinopoisk_date = "25.04.2019"
 title = "The kinopoisk.ru Query"
@@ -29,41 +27,45 @@ author = "Alex Vasilyev / mod Dima73"
 usage_examples = ""
 
 U8Translit = {
-	0x0410: "A", 0x0430: "a", # "А", "а",
-	0x0411: "B", 0x0431: "b", # "Б", "б",
-	0x0412: "V", 0x0432: "v", # "В", "в",
-	0x0413: "G", 0x0433: "g", # "Г", "г",
-	0x0414: "D", 0x0434: "d", # "Д", "д",
-	0x0415: "E", 0x0435: "e", # "Е", "е",
-	0x0401: "Yo", 0x0451: "yo", # "Ё", "ё",
-	0x0416: "Zh", 0x0436: "zh", # "Ж", "ж",
-	0x0417: "Z", 0x0437: "z", # "З", "з",
-	0x0418: "I", 0x0438: "i", # "И", "и",
-	0x0419: "J", 0x0439: "j", # "Й", "й",
-	0x041a: "K", 0x043a: "k", # "К", "к",
-	0x041b: "L", 0x043b: "l", # "Л", "л",
-	0x041c: "M", 0x043c: "m", # "М", "м",
-	0x041d: "N", 0x043d: "n", # "Н", "н",
-	0x041e: "O", 0x043e: "o", # "О", "о",
-	0x041f: "P", 0x043f: "p", # "П", "п",
-	0x0420: "R", 0x0440: "r", # "Р", "р",
-	0x0421: "S", 0x0441: "s", # "С", "с",
-	0x0422: "T", 0x0442: "t", # "Т", "т",
-	0x0423: "U", 0x0443: "u", # "У", "у",
-	0x0424: "F", 0x0444: "f", # "Ф", "ф",
-	0x0425: "H", 0x0445: "h", # "Х", "х",
-	0x0426: "Ts", 0x0446: "ts", # "Ц", "ц",
-	0x0427: "Ch", 0x0447: "ch", # "Ч", "ч",
-	0x0428: "Sh", 0x0448: "sh", # "Ш", "ш",
-	0x0429: "Sch", 0x0449: "sch", # "Щ", "щ",
-	0x042a: "'", 0x044a: "'", # "Ъ", "ъ",
-	0x042b: "Yi", 0x044b: "yi", # "Ы", "ы",
-	0x042c: "'", 0x044c: "'", # "Ь", "ь",
-	0x042d: "E", 0x044d: "e", # "Э", "э",
-	0x042e: "Yu", 0x044e: "yu", # "Ю", "ю",
-	0x042f: "Ya", 0x044f: "ya", # "Я", "я",
+	0x0410: "A", 0x0430: "a",  # "А", "а",
+	0x0411: "B", 0x0431: "b",  # "Б", "б",
+	0x0412: "V", 0x0432: "v",  # "В", "в",
+	0x0413: "G", 0x0433: "g",  # "Г", "г",
+	0x0414: "D", 0x0434: "d",  # "Д", "д",
+	0x0415: "E", 0x0435: "e",  # "Е", "е",
+	0x0401: "Yo", 0x0451: "yo",  # "Ё", "ё",
+	0x0416: "Zh", 0x0436: "zh",  # "Ж", "ж",
+	0x0417: "Z", 0x0437: "z",  # "З", "з",
+	0x0418: "I", 0x0438: "i",  # "И", "и",
+	0x0419: "J", 0x0439: "j",  # "Й", "й",
+	0x041a: "K", 0x043a: "k",  # "К", "к",
+	0x041b: "L", 0x043b: "l",  # "Л", "л",
+	0x041c: "M", 0x043c: "m",  # "М", "м",
+	0x041d: "N", 0x043d: "n",  # "Н", "н",
+	0x041e: "O", 0x043e: "o",  # "О", "о",
+	0x041f: "P", 0x043f: "p",  # "П", "п",
+	0x0420: "R", 0x0440: "r",  # "Р", "р",
+	0x0421: "S", 0x0441: "s",  # "С", "с",
+	0x0422: "T", 0x0442: "t",  # "Т", "т",
+	0x0423: "U", 0x0443: "u",  # "У", "у",
+	0x0424: "F", 0x0444: "f",  # "Ф", "ф",
+	0x0425: "H", 0x0445: "h",  # "Х", "х",
+	0x0426: "Ts", 0x0446: "ts",  # "Ц", "ц",
+	0x0427: "Ch", 0x0447: "ch",  # "Ч", "ч",
+	0x0428: "Sh", 0x0448: "sh",  # "Ш", "ш",
+	0x0429: "Sch", 0x0449: "sch",  # "Щ", "щ",
+	0x042a: "'", 0x044a: "'",  # "Ъ", "ъ",
+	0x042b: "Yi", 0x044b: "yi",  # "Ы", "ы",
+	0x042c: "'", 0x044c: "'",  # "Ь", "ь",
+	0x042d: "E", 0x044d: "e",  # "Э", "э",
+	0x042e: "Yu", 0x044e: "yu",  # "Ю", "ю",
+	0x042f: "Ya", 0x044f: "ya",  # "Я", "я",
 	}
 
+
+# debug output (the command line options of the original script)
+VERBOSE = False
+DUMP_RESPONSE = False
 
 def comment_out(str):
 	s = str
@@ -117,8 +119,8 @@ def getText(title):
 	print('%s' % (outstr))
 	return outstr
 
-#Замена различных спецсимволов и тегов HTML на обычные символы,
-#возможно есть более правильное решение, но вроде и это работает.
+# Замена различных спецсимволов и тегов HTML на обычные символы,
+# возможно есть более правильное решение, но вроде и это работает.
 
 
 def normilize_string(processingstring):
@@ -161,7 +163,7 @@ def outXML(rootElm):
     outfile.writelines(handle)
     outfile.close()
 
-#Получение HTML страницы
+# Получение HTML страницы
 
 
 def get_page(address, data=0, title=''):
@@ -169,10 +171,10 @@ def get_page(address, data=0, title=''):
         opener = urllib.request.build_opener()
 
         if data == 0:
-            #address = u'http://s.kinopoisk.ru' + address+urllib.quote(title.encode('utf8'))
+            # address = u'http://s.kinopoisk.ru' + address+urllib.quote(title.encode('utf8'))
             address = 'http://www.kinopoisk.ru' + address + urllib.parse.quote(title.encode('cp1251'))
         else:
-            #address = u'http://www.kinopoisk.ru' + address+urllib.quote(title.encode('utf8'))
+            # address = u'http://www.kinopoisk.ru' + address+urllib.quote(title.encode('utf8'))
             address = 'http://www.kinopoisk.ru' + address + urllib.parse.quote(title.encode('cp1251'))
 
         opener.addheaders = [("Host", "www.kinopoisk.ru"),
@@ -189,7 +191,7 @@ def get_page(address, data=0, title=''):
     except:
         print_exception(traceback.format_exc())
 
-#Ищем обои
+# Ищем обои
 
 
 def search_fanart(uid):
@@ -209,7 +211,7 @@ def search_fanart(uid):
     except:
         print_exception(traceback.format_exc())
 
-#Ищем обложки
+# Ищем обложки
 
 
 def search_poster(uid):
@@ -231,7 +233,7 @@ def search_poster(uid):
     except:
         print_exception(traceback.format_exc())
 
-#Получаем названия фильмов похожие на наш фильм
+# Получаем названия фильмов похожие на наш фильм
 
 
 def search_title(title):
@@ -240,11 +242,11 @@ def search_title(title):
     data = get_page("/index.php?first=no&what=&kp_query=", 1, title.decode('utf8'))
     doc = html.document_fromstring(data)
     search_results = []
-    #Проверяем ту ли страницу (т.е. страницу с результатами поиска) мы получили
+    # Проверяем ту ли страницу (т.е. страницу с результатами поиска) мы получили
     regexp = re.compile(str("Скорее всего, вы ищете:", "utf8"), re.DOTALL)
     result = regexp.search(data)
-    #if result == None:
-        #Если не ту, то парсим страницу фильма на которую нас перенаправил кинопоиск
+    # if result == None:
+        # Если не ту, то парсим страницу фильма на которую нас перенаправил кинопоиск
     #    titlestr = doc.xpath("//h1[@class='moviename-big']") [0].text.strip()
     #    try:
     #        title = '%s' % (normilize_string(titlestr))
@@ -256,14 +258,14 @@ def search_title(title):
     #        idstr = '\nid:n/a'
     #    cur_movie = (title.encode("utf-8"), idstr.encode("utf-8"))
     #    search_results.append(cur_movie)
-        #print '%s' % (search_results)
+        # print '%s' % (search_results)
     #    return search_results
     if result:
         titleNodes = doc.xpath("//div[@class='search_results' or @class='search_results search_results_simple']/div[@class='element most_wanted' or @class='element']/div[@class='info']")
         for titleNode in titleNodes:
             yearInfo = titleNode.xpath("p//span[@class='year']/text()")
             titleInfo = titleNode.xpath("p[@class='name']/a")
-            #rateInfo = titleNode.xpath("div[@class='rating']/text()")
+            # rateInfo = titleNode.xpath("div[@class='rating']/text()")
             genreInfo = titleNode.xpath("span[@class='gray']/text()")
             try:
                 year = yearInfo[0]
@@ -277,9 +279,9 @@ def search_title(title):
                 id = '\nid:%s' % (titleInfo[0].attrib["data-id"])
             except:
                 id = '\nid:n/a'
-            #try:
+            # try:
             #    rate = '\n%s' % (rateInfo[0])
-            #except:
+            # except:
             #    rate = ''
             try:
                 genre = '\n%s\n%s\n%s' % (normilize_string(genreInfo[0]), normilize_string(genreInfo[1].replace(',', '').replace('...', '')), normilize_string(genreInfo[3]))
@@ -287,11 +289,11 @@ def search_title(title):
                 genre = ''
             search = (title.encode("utf-8"), id.encode("utf-8"), genre.encode("utf-8"))
             search_results.append(search)
-            #print '%s %s %s\n' % (title, id, genre)
+            # print '%s %s %s\n' % (title, id, genre)
     return search_results
 
-#Ищем и отдаем метаданные фильма
-#def search_data(uid, rating_country):
+# Ищем и отдаем метаданные фильма
+# def search_data(uid, rating_country):
 
 
 def search_data(uid):
@@ -319,9 +321,9 @@ def search_data(uid):
                 'movie_rating': '',
                 'plot': '',
                 'runtime': ''
-                #'url' : '',
-                #'coverart' : '',
-                #'fanart' : ''
+                # 'url' : '',
+                # 'coverart' : '',
+                # 'fanart' : ''
             }
 
         data = get_page("/level/1/film/" + uid, 1)
@@ -398,21 +400,21 @@ def search_data(uid):
             except:
                 filmdata['plot'] = ''
 
-        #posters = search_poster(uid)
-        #if len(posters):
+        # posters = search_poster(uid)
+        # if len(posters):
         #    try:
         #        filmdata['coverart'] = posters[0]
         #    except:
         #        filmdata['coverart'] = ''
 
-        #fanarts = search_fanart(uid)
-        #if len(fanarts):
+        # fanarts = search_fanart(uid)
+        # if len(fanarts):
         #    try:
         #        filmdata['fanart'] = fanarts[0]
         #    except:
         #        filmdata['fanart'] = ''
 
-        #filmdata['url'] = "http://www.kinopoisk.ru/level/1/film/"+uid
+        # filmdata['url'] = "http://www.kinopoisk.ru/level/1/film/"+uid
 
 #        print("""\
 #            Title:%(title)s
@@ -441,8 +443,8 @@ def search_data(uid):
 def main():
 	pass
 #    parser = OptionParser(usage="""\
-#Usage: %prog [-M TITLE | -D UID [-R COUNTRY[,COUNTRY]] | -P UID | -B UID]
-#""")
+# Usage: %prog [-M TITLE | -D UID [-R COUNTRY[,COUNTRY]] | -P UID | -B UID]
+# """)
 #    parser.add_option(  "-u", "--usage", action="store_true", default=False, dest="usage",
 #                        help=u"Display examples for executing the tmdb script")
 #    parser.add_option(  "-v", "--version", action="store_true", default=False, dest="version",
@@ -481,19 +483,19 @@ def main():
 #        sys.exit(0)
 #    if options.title_search:
 #        search_title(unicode(options.title_search, "utf8"))
-        #search_title(options.title_search)
+        # search_title(options.title_search)
 #    elif options.data_search:
 #        rf = options.ratings_from
 #        if rf:
 #            rf = unicode(rf, "utf8")
-        #search_data(unicode(options.data_search, "utf8"), rf)
+        # search_data(unicode(options.data_search, "utf8"), rf)
 #        search_data(options.data_search, rf)
 #    elif options.poster_search:
 #        search_poster(unicode(options.poster_search, "utf8"))
-        #search_poster(options.poster_search)
+        # search_poster(options.poster_search)
 #    elif options.fanart_search:
 #        search_fanart(unicode(options.fanart_search, "utf8"))
-        #search_fanart(options.fanart_search)
+        # search_fanart(options.fanart_search)
 #    else:
 #        parser.print_usage()
 #        sys.exit(1)

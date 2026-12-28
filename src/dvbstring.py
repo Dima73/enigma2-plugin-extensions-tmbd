@@ -22,7 +22,6 @@
 
 # 8859-x to ucs-16 coding tables. taken from www.unicode.org/Public/MAPPINGS/ISO8859/
 
-from six import PY2
 
 c88592 = [
 0x00A0, 0x0104, 0x02D8, 0x0141, 0x00A4, 0x013D, 0x015A, 0x00A7, 0x00A8, 0x0160, 0x015E, 0x0164, 0x0179, 0x00AD, 0x017D, 0x017B,
@@ -233,16 +232,16 @@ def convertDVBUTF8(data, length, table=None):
 		if (table != 11):
 			table = data[i] + 4
 		i += 1
-		#print "convertDVBUTF8(): (1..11)text encoded in ISO-8859-%d" % (table);
+		# print "convertDVBUTF8(): (1..11)text encoded in ISO-8859-%d" % (table);
 	elif data[0] == 0x10:
 		n = (data[i + 1] << 8) | data[i + 2]
-		#print "convertDVBUTF8(): (0x10)text encoded in ISO-8859-%d" % (n);
+		# print "convertDVBUTF8(): (0x10)text encoded in ISO-8859-%d" % (n);
 		i += 3
 		if n == 12:
 			print("convertDVBUTF8(): unsup. ISO8859-12 enc.")
 		else:
 			table = n
-	elif data[0] == 0x11: #  Basic Multilingual Plane of ISO/IEC 10646-1 enc  (UTF-16... Unicode)
+	elif data[0] == 0x11:  # Basic Multilingual Plane of ISO/IEC 10646-1 enc  (UTF-16... Unicode)
 		table = 65
 		i += 1
 	elif data[0] == 0x12:
@@ -254,7 +253,7 @@ def convertDVBUTF8(data, length, table=None):
 	elif data[0] == 0x14:
 		print("convertDVBUTF8(): unsup. Big5 subset of ISO/IEC 10646-1 enc.")
 		i += 1
-	elif data[0] == 0x15: # UTF-8 encoding of ISO/IEC 10646-1
+	elif data[0] == 0x15:  # UTF-8 encoding of ISO/IEC 10646-1
 		return ''.join([chr(x) for x in data[1:length - 1]])
 	elif data[0] == 0x1F:
 		print("convertDVBUTF8(): unsup. BBC Freesat Huffman enc.")
@@ -263,13 +262,10 @@ def convertDVBUTF8(data, length, table=None):
 		print("convertDVBUTF8(): reserved %d" % (data[0]))
 		i += 1
 
-	if PY2:
-		res = [0] * 2048
-	else:
-		res = []
+	res = []
 	while (i < length):
 		code = 0
-		if (table == 65): # unicode
+		if (table == 65):  # unicode
 			if (i + 1 < length):
 				code = (data[i] << 8) | data[i + 1]
 				i += 2
@@ -279,153 +275,78 @@ def convertDVBUTF8(data, length, table=None):
 		if not code:
 			continue
 		# Unicode->UTF8 encoding
-		if (code < 0x80):	# identity ascii <-> utf8 mapping
-			if PY2:
-				res[t] = chr(code)
-			else:
-				res.append(chr(code))
+		if (code < 0x80):  # identity ascii <-> utf8 mapping
+			res.append(chr(code))
 			t += 1
-		elif (code < 0x800):	# two byte mapping
-			if PY2:
-				res[t + 0] = chr((code >> 6) | 0xC0)
-				res[t + 1] = chr((code & 0x3F) | 0x80)
-			else:
-				res.append(chr((code >> 6) | 0xC0))
-				res.append(chr((code & 0x3F) | 0x80))
+		elif (code < 0x800):  # two byte mapping
+			res.append(chr((code >> 6) | 0xC0))
+			res.append(chr((code & 0x3F) | 0x80))
 			t += 2
-		elif (code < 0x10000):	# three bytes mapping
-			if PY2:
-				res[t + 0] = chr((code >> 12) | 0xE0)
-				res[t + 1] = chr(((code >> 6) & 0x3F) | 0x80)
-				res[t + 2] = chr((code & 0x3F) | 0x80)
-			else:
-				res.append(chr((code >> 12) | 0xE0))
-				res.append(chr(((code >> 6) & 0x3F) | 0x80))
-				res.append(chr((code & 0x3F) | 0x80))
+		elif (code < 0x10000):  # three bytes mapping
+			res.append(chr((code >> 12) | 0xE0))
+			res.append(chr(((code >> 6) & 0x3F) | 0x80))
+			res.append(chr((code & 0x3F) | 0x80))
 			t += 3
 		else:
-			if PY2:
-				res[t + 0] = chr((code >> 18) | 0xF0)
-				res[t + 1] = chr(((code >> 12) & 0x3F) | 0x80)
-				res[t + 2] = chr(((code >> 6) & 0x3F) | 0x80)
-				res[t + 3] = chr((code & 0x3F) | 0x80)
-			else:
-				res.append(chr((code >> 18) | 0xF0))
-				res.append(chr(((code >> 12) & 0x3F) | 0x80))
-				res.append(chr(((code >> 6) & 0x3F) | 0x80))
-				res.append(chr((code & 0x3F) | 0x80))
+			res.append(chr((code >> 18) | 0xF0))
+			res.append(chr(((code >> 12) & 0x3F) | 0x80))
+			res.append(chr(((code >> 6) & 0x3F) | 0x80))
+			res.append(chr((code & 0x3F) | 0x80))
 			t += 4
 		if (t + 4 > 2047):
 			print("convertDVBUTF8():  buffer to small.. break now")
 			break
-	if PY2:
-		return ''.join([x for x in res if x != 0])
-	else:
-		return ''.join(res)
+	return ''.join(res)
 
 
 def convertUTF8DVB(string, table):
-	if PY2:
-		res = ''
-		coding_table = None
-		i = 0
-		length = len(string)
+	res = []
+	coding_table = None
 
-		while i < length:
-			c2 = 0
-			c1 = ord(string[i])
-			if c1 < 0x80:
-				c = c1
-			else:
-				i += 1
-				if i >= length:
-					break
-				c2 = ord(string[i])
-				c = ((c1 & 0x3F) << 6) + (c2 & 0x3F)
-				if table in (0, 1) or (c1 < 0xA0):
-					pass
-				else:
+	# Convert table name (e.g., "rus") to numeric index
+	if isinstance(table, str):
+		for j in range(17):
+			if table in LANGUAGES[j]:
+				table = j
+				break
+
+	# Process each Unicode character in the input string
+	for ch in string:
+		code = ord(ch)
+
+		# Apply DVB recoding only if character code is >= 0xA0
+		if code >= 0xA0:
+			# Load coding table only once (if needed)
+			if coding_table is None:
+				if table in range(2, 17) and table != 12:
+					coding_table = globals().get('c8859%d' % table)
 					if coding_table is None:
-						if isinstance(table, str):
-							for j in range(17):
-								if table in LANGUAGES[j]:
-									table = j
-									break
-						if table in range(2, 17) and table != 12:
-							coding_table = eval('c8859%d' % (table))
-						else:
-							print("unknown coding table:", table)
-							coding_table = 0
-					if coding_table:
-						for j in range(96):
-							if coding_table[j] == c:
-								c = 0xA0 + j
-								break
-			try:
-				res += chr(c)
-			except Exception as e:
-				#fd = open('/tmp/dvbstring.log', 'a+');
-				#print>>fd, 'convertUTF8DVB(): error: %s (c [c1,c2]= 0x%x [0x%02x, 0x%02x]; index/length = %d/%d)' % (e, c, c1, c2, i, length-1);
-				print('convertUTF8DVB - error:', e)
-			i += 1
-		if res:
-			if table in (1, 2, 3, 4, 16):
-				pref = '\20\0' + chr(table)
-			elif table in range(5, 16):
-				pref = chr(table - 4)
-			else:
-				pref = '\0'
-		else:
-			pref = ''
-		return pref, res
-	else:
-		res = []
-		coding_table = None
-
-		# Convert table name (e.g., "rus") to numeric index
-		if isinstance(table, str):
-			for j in range(17):
-				if table in LANGUAGES[j]:
-					table = j
-					break
-
-		# Process each Unicode character in the input string
-		for ch in string:
-			code = ord(ch)
-
-			# Apply DVB recoding only if character code is >= 0xA0
-			if code >= 0xA0:
-				# Load coding table only once (if needed)
-				if coding_table is None:
-					if table in range(2, 17) and table != 12:
-						coding_table = globals().get('c8859%d' % table)
-						if coding_table is None:
-							print("unknown coding table:", table)
-							coding_table = 0
-					else:
+						print("unknown coding table:", table)
 						coding_table = 0
+				else:
+					coding_table = 0
 
-				# If a valid coding table is found, try to recode
-				if coding_table:
-					for j in range(96):
-						if coding_table[j] == code:
-							code = 0xA0 + j
-							break
+			# If a valid coding table is found, try to recode
+			if coding_table:
+				for j in range(96):
+					if coding_table[j] == code:
+						code = 0xA0 + j
+						break
 
-			try:
-				res.append(chr(code))
-			except Exception as e:
-				print('convertUTF8DVB - error:', e)
+		try:
+			res.append(chr(code))
+		except Exception as e:
+			print('convertUTF8DVB - error:', e)
 
-		# Add DVB character table prefix
-		if res:
-			if table in (1, 2, 3, 4, 16):
-				prefix = '\x14\x00' + chr(table)
-			elif table in range(5, 16):
-				prefix = chr(table - 4)
-			else:
-				prefix = '\x00'
+	# Add DVB character table prefix
+	if res:
+		if table in (1, 2, 3, 4, 16):
+			prefix = '\x14\x00' + chr(table)
+		elif table in range(5, 16):
+			prefix = chr(table - 4)
 		else:
-			prefix = ''
+			prefix = '\x00'
+	else:
+		prefix = ''
 
-		return prefix, ''.join(res)
+	return prefix, ''.join(res)

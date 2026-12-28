@@ -1,0 +1,1120 @@
+# TMBD plugin translations
+msgid ""
+msgstr ""
+"Project-Id-Version: TMBD 9.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
+"PO-Revision-Date: 2026-12-28 12:00+0100\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " (%s times)\n"
+msgstr " (%s gånger)\n"
+
+msgid " (%s votes)\n"
+msgstr " (%s röster)\n"
+
+msgid " User Rating: "
+msgstr " Användarbetyg: "
+
+msgid " as alternative language"
+msgstr " som alternativt språk"
+
+msgid " min."
+msgstr " min."
+
+msgid " times"
+msgstr " gånger"
+
+msgid "\"TMBD Details: current event\" quick button"
+msgstr "Snabbknapp \"TMBD Detaljer: aktuellt program\""
+
+msgid "%d bytes"
+msgstr "%d byte"
+
+msgid ""
+"%s\n"
+"Profile: %s\n"
+"Select event for search:"
+msgstr ""
+"%s\n"
+"Profil: %s\n"
+"Välj program att söka efter:"
+
+msgid "%s eit-file removed!"
+msgstr "eit-filen %s borttagen!"
+
+msgid "%s meta-file removed!"
+msgstr "meta-filen %s borttagen!"
+
+msgid "%s poster removed!"
+msgstr "Affischen %s borttagen!"
+
+msgid "/ Duration: "
+msgstr "/ Längd: "
+
+msgid "0 min."
+msgstr "0 min."
+
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: bild   CH+/-: 9 bilder"
+
+msgid "< empty >"
+msgstr "< tom >"
+
+msgid "< text >"
+msgstr "< text >"
+
+msgid "Activate Poster Preview"
+msgstr "Aktivera förhandsvisning av affisch"
+
+msgid "Actors"
+msgstr "Skådespelare"
+
+msgid "Actors:"
+msgstr "Skådespelare:"
+
+msgid "Add \"Search event in TMBD\"  to event menu"
+msgstr "Lägg till \"Sök program i TMBD\" i programmenyn"
+
+msgid "Add \"open plugin VCS\" Info/EPG Button to nStreamVOD"
+msgstr "Lägg till Info/EPG-knappen \"öppna VCS\" i nStreamVOD"
+
+msgid "Add \"search in TMBD\" Info/EPG Button to nStreamVOD"
+msgstr "Lägg till Info/EPG-knappen \"sök i TMBD\" i nStreamVOD"
+
+msgid "Add yt-trailer to context menu EPG"
+msgstr "Lägg till YouTube-trailer i EPG-menyn"
+
+msgid "Age"
+msgstr "Ålder"
+
+msgid "Age:"
+msgstr "Ålder:"
+
+msgid "Aired"
+msgstr "Sänd"
+
+msgid "All details (TMDB)"
+msgstr "Alla detaljer (TMDB)"
+
+msgid "All posters for movie"
+msgstr "Alla affischer för filmen"
+
+msgid "All posters removed!"
+msgstr "Alla affischer borttagna!"
+
+msgid "Alternative language"
+msgstr "Alternativt språk"
+
+msgid "Alternative language for search"
+msgstr "Alternativt språk för sökning"
+
+msgid "Appeared"
+msgstr "Premiär"
+
+msgid "Appeared: "
+msgstr "Premiär: "
+
+msgid "Author"
+msgstr "Författare"
+
+msgid "Author:"
+msgstr "Författare:"
+
+msgid "Back 9 images"
+msgstr "9 bilder bakåt"
+
+msgid "Backdrop saved!"
+msgstr "Bakgrund sparad!"
+
+msgid "Backdrops"
+msgstr "Bakgrunder"
+
+msgid "Backdrops / posters / logos"
+msgstr "Bakgrunder / affischer / logotyper"
+
+msgid "Behavior after searching trailers"
+msgstr "Beteende efter trailersökning"
+
+msgid "Behind the scenes"
+msgstr "Bakom kulisserna"
+
+msgid "Best rated movies"
+msgstr "Högst rankade filmer"
+
+msgid "Best rated series"
+msgstr "Högst rankade serier"
+
+msgid "Best resolution for first found"
+msgstr "Bästa upplösning för den första träffen"
+
+msgid "Birthplace"
+msgstr "Födelseort"
+
+msgid "Bloopers"
+msgstr "Bloopers"
+
+msgid "Born"
+msgstr "Född"
+
+msgid "Budget"
+msgstr "Budget"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: sida   MENU: inställningar"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: rulla text"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Canceled"
+msgstr "Nedlagd"
+
+msgid "Cast"
+msgstr "Rollista"
+
+msgid "Cast and crew"
+msgstr "Rollista och filmteam"
+
+msgid "Certification"
+msgstr "Åldersgräns"
+
+msgid "Change Poster Preview position"
+msgstr "Ändra position för förhandsvisningen"
+
+msgid "Change profile"
+msgstr "Byt profil"
+
+msgid "Channel Selection"
+msgstr "Kanalval"
+
+msgid "Check SSL certificate"
+msgstr "Kontrollera SSL-certifikat"
+
+msgid "Check status Internet"
+msgstr "Kontrollera internetanslutningen"
+
+msgid "Choice database to search"
+msgstr "Databas för sökning"
+
+msgid "Choice profile in search"
+msgstr "Val av profil vid sökning"
+
+msgid "Choice profile in search:"
+msgstr "Val av profil vid sökning:"
+
+msgid "Choose a movie list"
+msgstr "Välj en filmlista"
+
+msgid "Choose action:"
+msgstr "Välj åtgärd:"
+
+msgid "Clip"
+msgstr "Klipp"
+
+msgid "Close Player with exit-key"
+msgstr "Stäng spelaren med EXIT-knappen"
+
+msgid "Close plugin EXIT Button"
+msgstr "EXIT-knappen stänger tillägget"
+
+msgid "Close plugin?"
+msgstr "Stänga tillägget?"
+
+msgid "Collapse"
+msgstr "Fäll ihop"
+
+msgid "Collection"
+msgstr "Samling"
+
+msgid "Countries:"
+msgstr "Länder:"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Country (age rating / streaming)"
+msgstr "Land (åldersgräns / streaming)"
+
+msgid "Country:"
+msgstr "Land:"
+
+msgid "Cover and backdrop resolution"
+msgstr "Upplösning för omslag och bakgrund"
+
+msgid "Cover saved!"
+msgstr "Omslag sparat!"
+
+msgid "Created by:"
+msgstr "Skapad av:"
+
+msgid "Crew"
+msgstr "Filmteam"
+
+msgid "Current movies in cinemas"
+msgstr "Filmer på bio nu"
+
+msgid "Current poster and info"
+msgstr "Aktuell affisch och info"
+
+msgid "Data processing method for Kinopoisk.ru"
+msgstr "Databehandlingsmetod för Kinopoisk.ru"
+
+msgid "Deactivate Poster Preview"
+msgstr "Avaktivera förhandsvisning av affisch"
+
+msgid "Delete movie EIT file"
+msgstr "Ta bort filmens EIT-fil"
+
+msgid "Details"
+msgstr "Detaljer"
+
+msgid "Details for: %s"
+msgstr "Detaljer för: %s"
+
+msgid "Died"
+msgstr "Död"
+
+msgid "Director"
+msgstr "Regi"
+
+msgid "Director:"
+msgstr "Regi:"
+
+msgid "Duration"
+msgstr "Längd"
+
+msgid "EIT file deleted!"
+msgstr "EIT-filen borttagen!"
+
+msgid "EPGSelection (context menu)"
+msgstr "EPG-val (snabbmeny)"
+
+msgid "EPGSelection/EventView/EventInfo plugins"
+msgstr "EPG-val/Programvy/Programinfo-tillägg"
+
+msgid "Edit search"
+msgstr "Redigera sökning"
+
+msgid "Edit text to search for"
+msgstr "Redigera söktexten"
+
+msgid "Ended"
+msgstr "Avslutad"
+
+msgid "Enter or choose event for search ..."
+msgstr "Ange eller välj program att söka efter..."
+
+msgid "Enter text for search YT-Trailer:"
+msgstr "Text för att söka YouTube-trailer:"
+
+msgid "Enter text to search for"
+msgstr "Ange söktext"
+
+msgid "Episodes"
+msgstr "Avsnitt"
+
+msgid "Episodes number"
+msgstr "Antal avsnitt"
+
+msgid "Event mode for search"
+msgstr "Program att söka efter"
+
+msgid "EventView (context menu)/EventInfo plugins"
+msgstr "Programvy (snabbmeny)/Programinfo-tillägg"
+
+msgid "Examples languages"
+msgstr "Exempel på språk"
+
+msgid "Exit"
+msgstr "Avsluta"
+
+msgid "Expand"
+msgstr "Fäll ut"
+
+msgid "Expand/collapse season"
+msgstr "Fäll ut/ihop säsong"
+
+msgid "Extended search filter"
+msgstr "Utökat sökfilter"
+
+msgid "Featurette"
+msgstr "Featurette"
+
+msgid "Female"
+msgstr "Kvinna"
+
+msgid "Filmography"
+msgstr "Filmografi"
+
+msgid "Forward 9 images"
+msgstr "9 bilder framåt"
+
+msgid "GREEN"
+msgstr "GRÖN"
+
+msgid "Gender"
+msgstr "Kön"
+
+msgid "Genre"
+msgstr "Genre"
+
+msgid "Genre:"
+msgstr "Genre:"
+
+msgid "Guest stars"
+msgstr "Gästroller"
+
+msgid "HELP"
+msgstr "HJÄLP"
+
+msgid "How many search results will be returned in list mode."
+msgstr "Hur många sökträffar som visas i listan."
+
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: recensioner   3: bilder   5: mer"
+
+msgid "Images"
+msgstr "Bilder"
+
+msgid "In production"
+msgstr "I produktion"
+
+msgid "Include adult content"
+msgstr "Ta med vuxeninnehåll"
+
+msgid "Info:"
+msgstr "Info:"
+
+msgid "Interview"
+msgstr "Intervju"
+
+msgid "Keywords"
+msgstr "Nyckelord"
+
+msgid ""
+"Kinopoisk.ru\n"
+"Developer: Dima73(Dimitrij) 2012/2014"
+msgstr ""
+"Kinopoisk.ru\n"
+"Utvecklare: Dima73(Dimitrij) 2012/2014"
+
+msgid "Known acting credits"
+msgstr "Kända roller"
+
+msgid "Known as: "
+msgstr "Även känd som: "
+
+msgid "Known for"
+msgstr "Känd för"
+
+msgid "Known for:"
+msgstr "Känd för:"
+
+msgid "Language:"
+msgstr "Språk:"
+
+msgid "Large poster"
+msgstr "Stor affisch"
+
+msgid "Last episode"
+msgstr "Senaste avsnitt"
+
+msgid ""
+"Library lmxl is not installed!\n"
+"Try to install the library again or change the method of processing data in the settings menu."
+msgstr ""
+"Biblioteket lxml är inte installerat!\n"
+"Installera det igen eller ändra databehandlingsmetoden i inställningarna."
+
+msgid "List shows as search results"
+msgstr "Lista som sökträffar"
+
+msgid "List: kinopoisk.ru / themoviedb.org"
+msgstr "Lista: kinopoisk.ru / themoviedb.org"
+
+msgid "List: themoviedb.org / kinopoisk.ru"
+msgstr "Lista: themoviedb.org / kinopoisk.ru"
+
+msgid "Lists"
+msgstr "Listor"
+
+msgid "Loading trailer..."
+msgstr "Laddar trailer..."
+
+msgid "Loading..."
+msgstr "Laddar..."
+
+msgid "Logos"
+msgstr "Logotyper"
+
+msgid "Lookup in TMBD"
+msgstr "Sök i TMBD"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Main language"
+msgstr "Huvudspråk"
+
+msgid "Male"
+msgstr "Man"
+
+msgid "Manual input"
+msgstr "Manuell inmatning"
+
+msgid "Manual search"
+msgstr "Manuell sökning"
+
+msgid "More"
+msgstr "Mer"
+
+msgid "Movie"
+msgstr "Film"
+
+msgid "Movie description saved!"
+msgstr "Filmbeskrivning sparad!"
+
+msgid "NONE"
+msgstr "INGEN"
+
+msgid "Network:"
+msgstr "Kanal:"
+
+msgid "Next episode"
+msgstr "Nästa avsnitt"
+
+msgid "Next image"
+msgstr "Nästa bild"
+
+msgid "Next list page / overview down"
+msgstr "Nästa sida / beskrivning nedåt"
+
+msgid "Next result page"
+msgstr "Nästa resultatsida"
+
+msgid "Next: %s"
+msgstr "Nästa: %s"
+
+msgid "No"
+msgstr "Nej"
+
+msgid "No acting credits found"
+msgstr "Inga roller hittades"
+
+msgid "No connect to kinopoisk.ru..."
+msgstr "Ingen anslutning till kinopoisk.ru..."
+
+msgid "No connect to www.themoviedb.org"
+msgstr "Ingen anslutning till www.themoviedb.org"
+
+msgid "No description available."
+msgstr "Ingen beskrivning tillgänglig."
+
+msgid "No images."
+msgstr "Inga bilder."
+
+msgid "No rating"
+msgstr "Inget betyg"
+
+msgid "No results for %s"
+msgstr "Inga träffar för %s"
+
+msgid "No results found"
+msgstr "Inga träffar"
+
+msgid "No results found, or does not respond!"
+msgstr "Inga träffar, eller inget svar!"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"Inga recensioner för %s än.\n"
+"\n"
+"TMDB:s recensioner skrivs av användarna, mest på engelska."
+
+msgid "No trailer available."
+msgstr "Ingen trailer tillgänglig."
+
+msgid "Non-binary"
+msgstr "Icke-binär"
+
+msgid "Not found network connection..."
+msgstr "Ingen nätverksanslutning hittades..."
+
+msgid "Nothing found for: %s"
+msgstr "Inget hittades för: %s"
+
+msgid "Nothing found for: %s or no answer in kinopoisk.ru"
+msgstr "Inget hittades för: %s, eller kinopoisk.ru svarar inte"
+
+msgid "Now: %s"
+msgstr "Nu: %s"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Official"
+msgstr "Officiell"
+
+msgid "Only current info"
+msgstr "Endast aktuell info"
+
+msgid "Only current poster"
+msgstr "Endast aktuell affisch"
+
+msgid "Only poster"
+msgstr "Endast affisch"
+
+msgid "Open VirtualKeyBoard"
+msgstr "Öppna virtuellt tangentbord"
+
+msgid "Open plugin if there is no event"
+msgstr "Öppna tillägget även utan program"
+
+msgid "Open yt-trailer setup"
+msgstr "Öppna inställningar för YouTube-trailer"
+
+msgid "Opening credits"
+msgstr "Förtexter"
+
+msgid "Option for all images"
+msgstr "Alternativ för alla images"
+
+msgid "Option only python 2.7 images"
+msgstr "Alternativ endast för python 2.7-images"
+
+msgid "Original title:"
+msgstr "Originaltitel:"
+
+msgid "Page down"
+msgstr "Sida ned"
+
+msgid "Page up"
+msgstr "Sida upp"
+
+msgid "Person"
+msgstr "Person"
+
+msgid "Pilot"
+msgstr "Pilotavsnitt"
+
+msgid "Planned"
+msgstr "Planerad"
+
+msgid "Play"
+msgstr "Spela"
+
+msgid "Please select the matching entry:"
+msgstr "Välj den matchande posten:"
+
+msgid "Popular movies"
+msgstr "Populära filmer"
+
+msgid "Popular series"
+msgstr "Populära serier"
+
+msgid "Post production"
+msgstr "Efterproduktion"
+
+msgid "Poster %s saved!"
+msgstr "Affischen %s sparad!"
+
+msgid "Poster Preview"
+msgstr "Förhandsvisning av affisch"
+
+msgid "Poster Preview (TMBD)"
+msgstr "Förhandsvisning av affisch (TMBD)"
+
+msgid "Posters"
+msgstr "Affischer"
+
+msgid "Press OK"
+msgstr "Tryck OK"
+
+msgid "Press OK for manual search YT-Trailer."
+msgstr "Tryck OK för att söka YouTube-trailer manuellt."
+
+msgid "Previous image"
+msgstr "Föregående bild"
+
+msgid "Previous list page / overview up"
+msgstr "Föregående sida / beskrivning uppåt"
+
+msgid "Previous result page"
+msgstr "Föregående resultatsida"
+
+msgid "Problems with YT-Feeds!"
+msgstr "Problem med YouTube-flödena!"
+
+msgid "Producers"
+msgstr "Producenter"
+
+msgid "Profile movielist context menu"
+msgstr "Profil i inspelningslistans snabbmeny"
+
+msgid "Profile: kinopoisk.ru"
+msgstr "Profil: kinopoisk.ru"
+
+msgid "Profile: themoviedb.org"
+msgstr "Profil: themoviedb.org"
+
+msgid "Promo"
+msgstr "Promo"
+
+msgid "Published"
+msgstr "Publicerad"
+
+msgid "Query details from the Internet Movie Database"
+msgstr "Detaljer från Internet Movie Database"
+
+msgid "RADIO"
+msgstr "RADIO"
+
+msgid "RED"
+msgstr "RÖD"
+
+msgid "Rating"
+msgstr "Betyg"
+
+msgid "Rating:"
+msgstr "Betyg:"
+
+msgid "Recommendations"
+msgstr "Rekommendationer"
+
+msgid "Release:"
+msgstr "Premiär:"
+
+msgid "Remove all posters?"
+msgstr "Ta bort alla affischer?"
+
+msgid ""
+"Remove current poster and info for:\n"
+"%s ?"
+msgstr ""
+"Ta bort aktuell affisch och info för:\n"
+"%s ?"
+
+msgid "Remove poster / info"
+msgstr "Ta bort affisch / info"
+
+msgid "Rent/Buy"
+msgstr "Hyr/köp"
+
+msgid "Resolution of the saved backdrop"
+msgstr "Upplösning för sparad bakgrund"
+
+msgid "Resolution of the saved cover"
+msgstr "Upplösning för sparat omslag"
+
+msgid "Restart the GUI now?"
+msgstr "Starta om GUI nu?"
+
+msgid "Results for %s"
+msgstr "Träffar för %s"
+
+msgid "Results in list mode"
+msgstr "Träffar i listan"
+
+msgid "Returning series"
+msgstr "Pågående serie"
+
+msgid "Revenue"
+msgstr "Intäkter"
+
+msgid "Reviews"
+msgstr "Recensioner"
+
+msgid "Roles duplicated"
+msgstr "Dubbade roller"
+
+msgid "Roles duplicated:"
+msgstr "Dubbade roller:"
+
+msgid "Rumored"
+msgstr "Ryktas"
+
+msgid "Runtime:"
+msgstr "Längd:"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "Save description + cover + backdrop"
+msgstr "Spara beskrivning + omslag + bakgrund"
+
+msgid "Save info / poster"
+msgstr "Spara info / affisch"
+
+msgid "Save movie backdrop"
+msgstr "Spara filmens bakgrund"
+
+msgid "Save movie cover"
+msgstr "Spara filmens omslag"
+
+msgid "Save movie description"
+msgstr "Spara filmens beskrivning"
+
+msgid ""
+"Save poster and info for:\n"
+" %s ?"
+msgstr ""
+"Spara affisch och info för:\n"
+" %s ?"
+
+msgid "Search TV-series"
+msgstr "Sök TV-serie"
+
+msgid "Search Trailer"
+msgstr "Sök trailer"
+
+msgid "Search YouTube trailer"
+msgstr "Sök trailer på YouTube"
+
+msgid "Search event in TMBD"
+msgstr "Sök program i TMBD"
+
+msgid "Search for %s ..."
+msgstr "Söker efter %s ..."
+
+msgid "Search for Movie:"
+msgstr "Sök film:"
+
+msgid "Search for movie in TMBD"
+msgstr "Sök filmen i TMBD"
+
+msgid "Search in kinopoisk.ru ,please wait ..."
+msgstr "Söker i kinopoisk.ru, vänta..."
+
+msgid "Search in themoviedb.org ,please wait ..."
+msgstr "Söker i themoviedb.org, vänta..."
+
+msgid "Search movie in TMBD"
+msgstr "Sök film i TMBD"
+
+msgid "Search on alternative language"
+msgstr "Sök på det alternativa språket"
+
+msgid "Search results for: %s"
+msgstr "Sökträffar för: %s"
+
+msgid "Search screen"
+msgstr "Sökskärm"
+
+msgid "Search yt-trailer for event"
+msgstr "Sök YouTube-trailer för programmet"
+
+msgid "Season"
+msgstr "Säsong"
+
+msgid "Seasons"
+msgstr "Säsonger"
+
+msgid "Seasons and episodes"
+msgstr "Säsonger och avsnitt"
+
+msgid "Seasons number"
+msgstr "Antal säsonger"
+
+msgid "Seasons:"
+msgstr "Säsonger:"
+
+msgid "Select Profile"
+msgstr "Välj profil"
+
+msgid "Select a movie or series first"
+msgstr "Välj först en film eller serie"
+
+msgid "Select action:"
+msgstr "Välj åtgärd:"
+
+msgid "Select folder for covers"
+msgstr "Mapp för omslag"
+
+msgid "Select from Favourites"
+msgstr "Välj från favoriter"
+
+msgid "Select the search language"
+msgstr "Sökspråk"
+
+msgid "Select your skins"
+msgstr "Skin"
+
+msgid "Selection down"
+msgstr "Markering nedåt"
+
+msgid "Selection up"
+msgstr "Markering uppåt"
+
+msgid "Series"
+msgstr "Serie"
+
+msgid "Series airing today"
+msgstr "Serier som sänds idag"
+
+msgid "Series on the air"
+msgstr "Serier som sänds"
+
+msgid "Set extended search filter, e.g. ru."
+msgstr "Utökat sökfilter, t.ex. ru."
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Settings TMBD Details Plugin..."
+msgstr "Inställningar för TMBD..."
+
+msgid "Setup"
+msgstr "Inställningar"
+
+msgid "Setup menu"
+msgstr "Inställningsmeny"
+
+msgid "Show \"TMBD Details: current event\" in extensions menu"
+msgstr "Visa \"TMBD Detaljer: aktuellt program\" i tilläggsmenyn"
+
+msgid "Show Trailer"
+msgstr "Visa trailer"
+
+msgid "Show backdrop images"
+msgstr "Visa bakgrundsbilder"
+
+msgid "Show cast photos"
+msgstr "Visa foton av skådespelare"
+
+msgid "Show details"
+msgstr "Visa detaljer"
+
+msgid "Show details if single result"
+msgstr "Visa detaljer vid en enda träff"
+
+msgid "Show info for all types of movies"
+msgstr "Visa info för alla typer av filmer"
+
+msgid "Show movie details"
+msgstr "Visa filmdetaljer"
+
+msgid "Show plugin in channel selection context menu"
+msgstr "Visa tillägget i kanallistans snabbmeny"
+
+msgid "Show search results"
+msgstr "Visa sökträffar"
+
+msgid "Similar"
+msgstr "Liknande"
+
+msgid "Similar movies"
+msgstr "Liknande filmer"
+
+msgid "Small poster"
+msgstr "Liten affisch"
+
+msgid "Spoken languages"
+msgstr "Talade språk"
+
+msgid "Stop the running movie first."
+msgstr "Stoppa först filmen som spelas."
+
+msgid "Streaming:"
+msgstr "Streaming:"
+
+msgid "Studio:"
+msgstr "Studio:"
+
+msgid "Studios"
+msgstr "Studior"
+
+msgid "SubsSupport downloader"
+msgstr "SubsSupport-nedladdning"
+
+msgid "SubsSupportPro downloader"
+msgstr "SubsSupportPro-nedladdning"
+
+msgid "TEXT"
+msgstr "TEXT"
+
+msgid "TMBD Details"
+msgstr "TMBD Detaljer"
+
+msgid ""
+"TMBD Details Plugin\n"
+"Developer: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+msgstr ""
+"TMBD Detaljer\n"
+"Utvecklare: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+
+msgid "TMBD Details:current event"
+msgstr "TMBD Detaljer: aktuellt program"
+
+msgid "TMBD details for event"
+msgstr "TMBD detaljer för programmet"
+
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (rollista, trailers, bilder...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "TMDB API-nyckel ('intern': inbyggd nyckel)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "TMDB-listor (populära, högst rankade...)"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "Teaser"
+msgstr "Teaser"
+
+msgid "Text editing"
+msgstr "Redigera text"
+
+msgid "The Internet Movie Database"
+msgstr "The Internet Movie Database"
+
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Den här funktionen kräver python3-requests:\n"
+"opkg install python3-requests"
+
+msgid "Total results: %s"
+msgstr "Totalt antal träffar: %s"
+
+msgid "Trailer"
+msgstr "Trailer"
+
+msgid "Trailer could not be played."
+msgstr "Trailern kunde inte spelas."
+
+msgid "Trailers"
+msgstr "Trailers"
+
+msgid "Trending today"
+msgstr "Trendar idag"
+
+msgid "Unknown error!"
+msgstr "Okänt fel!"
+
+msgid "Upcoming movies"
+msgstr "Kommande filmer"
+
+msgid "Use DASH MP4 format"
+msgstr "Använd formatet DASH MP4"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "Använd formatet DASH MP4 vid behov."
+
+msgid "User Rating"
+msgstr "Användarbetyg"
+
+msgid "Vignette"
+msgstr "Vinjett"
+
+msgid "Votes"
+msgstr "Röster"
+
+msgid "What exactly do you want to delete?"
+msgstr "Vad vill du ta bort?"
+
+msgid ""
+"What maximum resolution used, if available.\n"
+"If you have a slow Internet connection, you can use a lower resolution."
+msgstr ""
+"Högsta upplösning som används, om den finns.\n"
+"Med långsam anslutning kan du använda en lägre upplösning."
+
+msgid "When not enabled, Player close with only stop key."
+msgstr "När inaktiverat stängs spelaren bara med STOP-knappen."
+
+msgid "Write event to new eit-file:\n"
+msgstr "Skriv programmet till en ny eit-fil:\n"
+
+msgid "Write to new meta-file for:\n"
+msgstr "Skriv en ny meta-fil för:\n"
+
+msgid "YELLOW"
+msgstr "GUL"
+
+msgid "YT Trailer-List"
+msgstr "Lista över YouTube-trailers"
+
+msgid "YT-Trailer Player"
+msgstr "Spelare för YouTube-trailers"
+
+msgid "YT-Trailer Setup"
+msgstr "Inställningar för YouTube-trailer"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Yes,but write new meta-file"
+msgstr "Ja, men skriv en ny meta-fil"
+
+msgid "YouTube refused the stream."
+msgstr "YouTube avvisade strömmen."
+
+msgid "ask user"
+msgstr "fråga"
+
+msgid "choice now/next event"
+msgstr "välj aktuellt/nästa program"
+
+msgid "classic TMBD"
+msgstr "klassisk TMBD"
+
+msgid "close"
+msgstr "stäng"
+
+msgid "disabled"
+msgstr "inaktiverad"
+
+msgid "kinopoisk.ru"
+msgstr "kinopoisk.ru"
+
+msgid "kinopoisk.ru (only russian language)"
+msgstr "kinopoisk.ru (endast ryska)"
+
+msgid "leave YT-Trailer player..."
+msgstr "lämnar YouTube-spelaren..."
+
+msgid "no user rating yet"
+msgstr "inget användarbetyg än"
+
+msgid "only current event"
+msgstr "endast aktuellt program"
+
+msgid "only current profile"
+msgstr "endast aktuell profil"
+
+msgid "page "
+msgstr "sida "
+
+msgid "run first"
+msgstr "starta den första"
+
+msgid "show VCS..."
+msgstr "visa VCS..."
+
+msgid "show list"
+msgstr "visa lista"
+
+msgid "themoviedb.org"
+msgstr "themoviedb.org"
+
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} avsnitt"
+msgstr[1] "{n} avsnitt"

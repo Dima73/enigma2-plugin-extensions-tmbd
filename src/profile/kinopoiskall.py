@@ -1,15 +1,12 @@
 # -*- coding: UTF-8 -*-
-#BY Nikolasi for indb
+# BY Nikolasi for indb
 
 import re
 from urllib.request import Request, urlopen as urlopen2
-from urllib.error import URLError, HTTPError
-from urllib.parse import quote as urllib2_quote, unquote as urllib2_unquote
+from urllib.error import URLError
 import urllib.request
 import urllib.parse
 import urllib.error
-from socket import gaierror, error
-import http.client
 import urllib.request
 import urllib.parse
 import urllib.error
@@ -18,18 +15,18 @@ import urllib.request
 import urllib.error
 import urllib.parse
 import string
-import time
-import os
 import socket
-import sys
 import traceback
-import codecs
-from http.client import HTTPConnection, CannotSendRequest, BadStatusLine, HTTPException
+from http.client import HTTPException
 std_headers = {'User-Agent': 'Mozilla/5.0 (Windows; U; Windows NT 6.0; en-US; rv:1.9.1.2) Gecko/20090729 Firefox/3.5.2',
  'Accept-Charset': 'windows-1251,utf-8;q=0.7,*;q=0.7',
  'Accept': 'text/xml,application/xml,application/xhtml+xml,text/html;q=0.9,text/plain;q=0.8,image/png,*/*;q=0.5',
  'Accept-Language': 'ru,en-us;q=0.7,en;q=0.3'}
 
+
+# debug output (the command line options of the original script)
+VERBOSE = False
+DUMP_RESPONSE = False
 
 def comment_out(str):
     s = str
@@ -281,7 +278,7 @@ def singleValue(content, matchstring):
     result = ''
     regexp = re.compile(matchstring, re.DOTALL)
     result = regexp.search(content)
-    if result != None:
+    if result is not None:
         result = result.group(1)
         return result
     else:

@@ -1,0 +1,1120 @@
+# TMBD plugin translations
+msgid ""
+msgstr ""
+"Project-Id-Version: TMBD 9.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
+"PO-Revision-Date: 2026-12-28 12:00+0100\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " (%s times)\n"
+msgstr " (%s alkalommal)\n"
+
+msgid " (%s votes)\n"
+msgstr " (%s szavazat)\n"
+
+msgid " User Rating: "
+msgstr " Felhasználói értékelés: "
+
+msgid " as alternative language"
+msgstr " alternatív nyelvként"
+
+msgid " min."
+msgstr " perc"
+
+msgid " times"
+msgstr " alkalommal"
+
+msgid "\"TMBD Details: current event\" quick button"
+msgstr "\"TMBD Részletek: aktuális műsor\" gyorsgomb"
+
+msgid "%d bytes"
+msgstr "%d bájt"
+
+msgid ""
+"%s\n"
+"Profile: %s\n"
+"Select event for search:"
+msgstr ""
+"%s\n"
+"Profil: %s\n"
+"Válassza ki a keresendő műsort:"
+
+msgid "%s eit-file removed!"
+msgstr "%s eit-fájl törölve!"
+
+msgid "%s meta-file removed!"
+msgstr "%s meta-fájl törölve!"
+
+msgid "%s poster removed!"
+msgstr "%s plakát törölve!"
+
+msgid "/ Duration: "
+msgstr "/ Hossz: "
+
+msgid "0 min."
+msgstr "0 perc"
+
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: kép   CH+/-: 9 kép"
+
+msgid "< empty >"
+msgstr "< üres >"
+
+msgid "< text >"
+msgstr "< szöveg >"
+
+msgid "Activate Poster Preview"
+msgstr "Plakát-előnézet bekapcsolása"
+
+msgid "Actors"
+msgstr "Szereplők"
+
+msgid "Actors:"
+msgstr "Szereplők:"
+
+msgid "Add \"Search event in TMBD\"  to event menu"
+msgstr "\"Műsor keresése a TMBD-ben\" hozzáadása a műsor menühöz"
+
+msgid "Add \"open plugin VCS\" Info/EPG Button to nStreamVOD"
+msgstr "\"VCS bővítmény megnyitása\" Info/EPG gomb hozzáadása az nStreamVOD-hoz"
+
+msgid "Add \"search in TMBD\" Info/EPG Button to nStreamVOD"
+msgstr "\"Keresés a TMBD-ben\" Info/EPG gomb hozzáadása az nStreamVOD-hoz"
+
+msgid "Add yt-trailer to context menu EPG"
+msgstr "YouTube előzetes hozzáadása az EPG helyi menüjéhez"
+
+msgid "Age"
+msgstr "Korhatár"
+
+msgid "Age:"
+msgstr "Korhatár:"
+
+msgid "Aired"
+msgstr "Sugárzás"
+
+msgid "All details (TMDB)"
+msgstr "Minden részlet (TMDB)"
+
+msgid "All posters for movie"
+msgstr "A film összes plakátja"
+
+msgid "All posters removed!"
+msgstr "Minden plakát törölve!"
+
+msgid "Alternative language"
+msgstr "Alternatív nyelv"
+
+msgid "Alternative language for search"
+msgstr "Alternatív keresési nyelv"
+
+msgid "Appeared"
+msgstr "Megjelenés"
+
+msgid "Appeared: "
+msgstr "Megjelenés: "
+
+msgid "Author"
+msgstr "Író"
+
+msgid "Author:"
+msgstr "Író:"
+
+msgid "Back 9 images"
+msgstr "9 kép vissza"
+
+msgid "Backdrop saved!"
+msgstr "Háttérkép mentve!"
+
+msgid "Backdrops"
+msgstr "Háttérképek"
+
+msgid "Backdrops / posters / logos"
+msgstr "Háttérképek / plakátok / logók"
+
+msgid "Behavior after searching trailers"
+msgstr "Teendő az előzetesek keresése után"
+
+msgid "Behind the scenes"
+msgstr "A kulisszák mögött"
+
+msgid "Best rated movies"
+msgstr "Legjobbra értékelt filmek"
+
+msgid "Best rated series"
+msgstr "Legjobbra értékelt sorozatok"
+
+msgid "Best resolution for first found"
+msgstr "Legjobb felbontás az első találathoz"
+
+msgid "Birthplace"
+msgstr "Születési hely"
+
+msgid "Bloopers"
+msgstr "Bakik"
+
+msgid "Born"
+msgstr "Született"
+
+msgid "Budget"
+msgstr "Költségvetés"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: oldal   MENU: beállítások"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: szöveg görgetése"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid "Canceled"
+msgstr "Törölve"
+
+msgid "Cast"
+msgstr "Szereplők"
+
+msgid "Cast and crew"
+msgstr "Szereplők és stáb"
+
+msgid "Certification"
+msgstr "Korhatár-besorolás"
+
+msgid "Change Poster Preview position"
+msgstr "Plakát-előnézet helyének módosítása"
+
+msgid "Change profile"
+msgstr "Profil váltása"
+
+msgid "Channel Selection"
+msgstr "Csatornaválasztás"
+
+msgid "Check SSL certificate"
+msgstr "SSL-tanúsítvány ellenőrzése"
+
+msgid "Check status Internet"
+msgstr "Internetkapcsolat ellenőrzése"
+
+msgid "Choice database to search"
+msgstr "Keresési adatbázis"
+
+msgid "Choice profile in search"
+msgstr "Profil választása kereséskor"
+
+msgid "Choice profile in search:"
+msgstr "Profil választása kereséskor:"
+
+msgid "Choose a movie list"
+msgstr "Válasszon filmlistát"
+
+msgid "Choose action:"
+msgstr "Válasszon műveletet:"
+
+msgid "Clip"
+msgstr "Klip"
+
+msgid "Close Player with exit-key"
+msgstr "Lejátszó bezárása az EXIT gombbal"
+
+msgid "Close plugin EXIT Button"
+msgstr "Az EXIT gomb bezárja a bővítményt"
+
+msgid "Close plugin?"
+msgstr "Bezárja a bővítményt?"
+
+msgid "Collapse"
+msgstr "Összecsukás"
+
+msgid "Collection"
+msgstr "Gyűjtemény"
+
+msgid "Countries:"
+msgstr "Országok:"
+
+msgid "Country"
+msgstr "Ország"
+
+msgid "Country (age rating / streaming)"
+msgstr "Ország (korhatár / streaming)"
+
+msgid "Country:"
+msgstr "Ország:"
+
+msgid "Cover and backdrop resolution"
+msgstr "Borító és háttérkép felbontása"
+
+msgid "Cover saved!"
+msgstr "Borító mentve!"
+
+msgid "Created by:"
+msgstr "Alkotók:"
+
+msgid "Crew"
+msgstr "Stáb"
+
+msgid "Current movies in cinemas"
+msgstr "Mozikban most"
+
+msgid "Current poster and info"
+msgstr "Aktuális plakát és adatok"
+
+msgid "Data processing method for Kinopoisk.ru"
+msgstr "Adatfeldolgozási mód a Kinopoisk.ru-hoz"
+
+msgid "Deactivate Poster Preview"
+msgstr "Plakát-előnézet kikapcsolása"
+
+msgid "Delete movie EIT file"
+msgstr "A film EIT-fájljának törlése"
+
+msgid "Details"
+msgstr "Részletek"
+
+msgid "Details for: %s"
+msgstr "Részletek: %s"
+
+msgid "Died"
+msgstr "Elhunyt"
+
+msgid "Director"
+msgstr "Rendező"
+
+msgid "Director:"
+msgstr "Rendező:"
+
+msgid "Duration"
+msgstr "Hossz"
+
+msgid "EIT file deleted!"
+msgstr "EIT-fájl törölve!"
+
+msgid "EPGSelection (context menu)"
+msgstr "EPG-választás (helyi menü)"
+
+msgid "EPGSelection/EventView/EventInfo plugins"
+msgstr "EPG-választás/Műsornézet/Műsorinfó bővítmények"
+
+msgid "Edit search"
+msgstr "Keresés szerkesztése"
+
+msgid "Edit text to search for"
+msgstr "Keresendő szöveg szerkesztése"
+
+msgid "Ended"
+msgstr "Befejeződött"
+
+msgid "Enter or choose event for search ..."
+msgstr "Adja meg vagy válassza ki a keresendő műsort..."
+
+msgid "Enter text for search YT-Trailer:"
+msgstr "Szöveg a YouTube előzetes kereséséhez:"
+
+msgid "Enter text to search for"
+msgstr "Adja meg a keresendő szöveget"
+
+msgid "Episodes"
+msgstr "Epizódok"
+
+msgid "Episodes number"
+msgstr "Epizódok száma"
+
+msgid "Event mode for search"
+msgstr "Keresendő műsor"
+
+msgid "EventView (context menu)/EventInfo plugins"
+msgstr "Műsornézet (helyi menü)/Műsorinfó bővítmények"
+
+msgid "Examples languages"
+msgstr "Nyelvi példák"
+
+msgid "Exit"
+msgstr "Kilépés"
+
+msgid "Expand"
+msgstr "Kibontás"
+
+msgid "Expand/collapse season"
+msgstr "Évad kibontása/összecsukása"
+
+msgid "Extended search filter"
+msgstr "Bővített keresési szűrő"
+
+msgid "Featurette"
+msgstr "Featurette"
+
+msgid "Female"
+msgstr "Nő"
+
+msgid "Filmography"
+msgstr "Filmográfia"
+
+msgid "Forward 9 images"
+msgstr "9 kép előre"
+
+msgid "GREEN"
+msgstr "ZÖLD"
+
+msgid "Gender"
+msgstr "Nem"
+
+msgid "Genre"
+msgstr "Műfaj"
+
+msgid "Genre:"
+msgstr "Műfaj:"
+
+msgid "Guest stars"
+msgstr "Vendégszereplők"
+
+msgid "HELP"
+msgstr "SÚGÓ"
+
+msgid "How many search results will be returned in list mode."
+msgstr "Hány találat jelenjen meg a listában."
+
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: kritikák   3: képek   5: több"
+
+msgid "Images"
+msgstr "Képek"
+
+msgid "In production"
+msgstr "Gyártás alatt"
+
+msgid "Include adult content"
+msgstr "Felnőtt tartalom is"
+
+msgid "Info:"
+msgstr "Infó:"
+
+msgid "Interview"
+msgstr "Interjú"
+
+msgid "Keywords"
+msgstr "Kulcsszavak"
+
+msgid ""
+"Kinopoisk.ru\n"
+"Developer: Dima73(Dimitrij) 2012/2014"
+msgstr ""
+"Kinopoisk.ru\n"
+"Fejlesztő: Dima73(Dimitrij) 2012/2014"
+
+msgid "Known acting credits"
+msgstr "Ismert szerepek"
+
+msgid "Known as: "
+msgstr "Más néven: "
+
+msgid "Known for"
+msgstr "Ismert"
+
+msgid "Known for:"
+msgstr "Ismert:"
+
+msgid "Language:"
+msgstr "Nyelv:"
+
+msgid "Large poster"
+msgstr "Nagy plakát"
+
+msgid "Last episode"
+msgstr "Utolsó epizód"
+
+msgid ""
+"Library lmxl is not installed!\n"
+"Try to install the library again or change the method of processing data in the settings menu."
+msgstr ""
+"Az lxml könyvtár nincs telepítve!\n"
+"Telepítse újra, vagy módosítsa az adatfeldolgozási módot a beállításokban."
+
+msgid "List shows as search results"
+msgstr "Lista keresési találatként"
+
+msgid "List: kinopoisk.ru / themoviedb.org"
+msgstr "Lista: kinopoisk.ru / themoviedb.org"
+
+msgid "List: themoviedb.org / kinopoisk.ru"
+msgstr "Lista: themoviedb.org / kinopoisk.ru"
+
+msgid "Lists"
+msgstr "Listák"
+
+msgid "Loading trailer..."
+msgstr "Előzetes betöltése..."
+
+msgid "Loading..."
+msgstr "Betöltés..."
+
+msgid "Logos"
+msgstr "Logók"
+
+msgid "Lookup in TMBD"
+msgstr "Keresés a TMBD-ben"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Main language"
+msgstr "Fő nyelv"
+
+msgid "Male"
+msgstr "Férfi"
+
+msgid "Manual input"
+msgstr "Kézi bevitel"
+
+msgid "Manual search"
+msgstr "Kézi keresés"
+
+msgid "More"
+msgstr "Több"
+
+msgid "Movie"
+msgstr "Film"
+
+msgid "Movie description saved!"
+msgstr "Filmleírás mentve!"
+
+msgid "NONE"
+msgstr "NINCS"
+
+msgid "Network:"
+msgstr "Csatorna:"
+
+msgid "Next episode"
+msgstr "Következő epizód"
+
+msgid "Next image"
+msgstr "Következő kép"
+
+msgid "Next list page / overview down"
+msgstr "Következő oldal / leírás le"
+
+msgid "Next result page"
+msgstr "Következő találati oldal"
+
+msgid "Next: %s"
+msgstr "Következő: %s"
+
+msgid "No"
+msgstr "Nem"
+
+msgid "No acting credits found"
+msgstr "Nem található szerep"
+
+msgid "No connect to kinopoisk.ru..."
+msgstr "Nincs kapcsolat a kinopoisk.ru-val..."
+
+msgid "No connect to www.themoviedb.org"
+msgstr "Nincs kapcsolat a www.themoviedb.org-gal"
+
+msgid "No description available."
+msgstr "Nincs leírás."
+
+msgid "No images."
+msgstr "Nincsenek képek."
+
+msgid "No rating"
+msgstr "Nincs értékelés"
+
+msgid "No results for %s"
+msgstr "Nincs találat erre: %s"
+
+msgid "No results found"
+msgstr "Nincs találat"
+
+msgid "No results found, or does not respond!"
+msgstr "Nincs találat, vagy nincs válasz!"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"%s még nem kapott kritikát.\n"
+"\n"
+"A TMDB kritikáit a felhasználók írják, főleg angolul."
+
+msgid "No trailer available."
+msgstr "Nincs előzetes."
+
+msgid "Non-binary"
+msgstr "Nem bináris"
+
+msgid "Not found network connection..."
+msgstr "Nem található hálózati kapcsolat..."
+
+msgid "Nothing found for: %s"
+msgstr "Nincs találat erre: %s"
+
+msgid "Nothing found for: %s or no answer in kinopoisk.ru"
+msgstr "Nincs találat erre: %s, vagy a kinopoisk.ru nem válaszol"
+
+msgid "Now: %s"
+msgstr "Most: %s"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Official"
+msgstr "Hivatalos"
+
+msgid "Only current info"
+msgstr "Csak az aktuális adatok"
+
+msgid "Only current poster"
+msgstr "Csak az aktuális plakát"
+
+msgid "Only poster"
+msgstr "Csak plakát"
+
+msgid "Open VirtualKeyBoard"
+msgstr "Virtuális billentyűzet megnyitása"
+
+msgid "Open plugin if there is no event"
+msgstr "Bővítmény megnyitása műsor nélkül is"
+
+msgid "Open yt-trailer setup"
+msgstr "YouTube előzetes beállításai"
+
+msgid "Opening credits"
+msgstr "Nyitó stáblista"
+
+msgid "Option for all images"
+msgstr "Opció minden image-hez"
+
+msgid "Option only python 2.7 images"
+msgstr "Opció csak python 2.7 image-ekhez"
+
+msgid "Original title:"
+msgstr "Eredeti cím:"
+
+msgid "Page down"
+msgstr "Oldal le"
+
+msgid "Page up"
+msgstr "Oldal fel"
+
+msgid "Person"
+msgstr "Személy"
+
+msgid "Pilot"
+msgstr "Pilot epizód"
+
+msgid "Planned"
+msgstr "Tervezett"
+
+msgid "Play"
+msgstr "Lejátszás"
+
+msgid "Please select the matching entry:"
+msgstr "Válassza ki a megfelelő tételt:"
+
+msgid "Popular movies"
+msgstr "Népszerű filmek"
+
+msgid "Popular series"
+msgstr "Népszerű sorozatok"
+
+msgid "Post production"
+msgstr "Utómunka"
+
+msgid "Poster %s saved!"
+msgstr "%s plakát mentve!"
+
+msgid "Poster Preview"
+msgstr "Plakát-előnézet"
+
+msgid "Poster Preview (TMBD)"
+msgstr "Plakát-előnézet (TMBD)"
+
+msgid "Posters"
+msgstr "Plakátok"
+
+msgid "Press OK"
+msgstr "Nyomja meg az OK gombot"
+
+msgid "Press OK for manual search YT-Trailer."
+msgstr "Nyomja meg az OK-t a YouTube előzetes kézi kereséséhez."
+
+msgid "Previous image"
+msgstr "Előző kép"
+
+msgid "Previous list page / overview up"
+msgstr "Előző oldal / leírás fel"
+
+msgid "Previous result page"
+msgstr "Előző találati oldal"
+
+msgid "Problems with YT-Feeds!"
+msgstr "Problémák a YouTube csatornákkal!"
+
+msgid "Producers"
+msgstr "Producerek"
+
+msgid "Profile movielist context menu"
+msgstr "Profil a felvétellista helyi menüjében"
+
+msgid "Profile: kinopoisk.ru"
+msgstr "Profil: kinopoisk.ru"
+
+msgid "Profile: themoviedb.org"
+msgstr "Profil: themoviedb.org"
+
+msgid "Promo"
+msgstr "Promó"
+
+msgid "Published"
+msgstr "Közzétéve"
+
+msgid "Query details from the Internet Movie Database"
+msgstr "Részletek az Internet Movie Database-ből"
+
+msgid "RADIO"
+msgstr "RÁDIÓ"
+
+msgid "RED"
+msgstr "PIROS"
+
+msgid "Rating"
+msgstr "Értékelés"
+
+msgid "Rating:"
+msgstr "Értékelés:"
+
+msgid "Recommendations"
+msgstr "Ajánlások"
+
+msgid "Release:"
+msgstr "Megjelenés:"
+
+msgid "Remove all posters?"
+msgstr "Minden plakátot töröl?"
+
+msgid ""
+"Remove current poster and info for:\n"
+"%s ?"
+msgstr ""
+"Törli az aktuális plakátot és adatokat ehhez:\n"
+"%s ?"
+
+msgid "Remove poster / info"
+msgstr "Plakát / adatok törlése"
+
+msgid "Rent/Buy"
+msgstr "Kölcsönzés/vásárlás"
+
+msgid "Resolution of the saved backdrop"
+msgstr "A mentett háttérkép felbontása"
+
+msgid "Resolution of the saved cover"
+msgstr "A mentett borító felbontása"
+
+msgid "Restart the GUI now?"
+msgstr "Újraindítja most a GUI-t?"
+
+msgid "Results for %s"
+msgstr "Találatok erre: %s"
+
+msgid "Results in list mode"
+msgstr "Találatok a listában"
+
+msgid "Returning series"
+msgstr "Folytatódó sorozat"
+
+msgid "Revenue"
+msgstr "Bevétel"
+
+msgid "Reviews"
+msgstr "Kritikák"
+
+msgid "Roles duplicated"
+msgstr "Szinkronszerepek"
+
+msgid "Roles duplicated:"
+msgstr "Szinkronszerepek:"
+
+msgid "Rumored"
+msgstr "Pletyka"
+
+msgid "Runtime:"
+msgstr "Hossz:"
+
+msgid "Save"
+msgstr "Mentés"
+
+msgid "Save description + cover + backdrop"
+msgstr "Leírás + borító + háttérkép mentése"
+
+msgid "Save info / poster"
+msgstr "Adatok / plakát mentése"
+
+msgid "Save movie backdrop"
+msgstr "A film háttérképének mentése"
+
+msgid "Save movie cover"
+msgstr "A film borítójának mentése"
+
+msgid "Save movie description"
+msgstr "A film leírásának mentése"
+
+msgid ""
+"Save poster and info for:\n"
+" %s ?"
+msgstr ""
+"Menti a plakátot és az adatokat ehhez:\n"
+" %s ?"
+
+msgid "Search TV-series"
+msgstr "TV-sorozat keresése"
+
+msgid "Search Trailer"
+msgstr "Előzetes keresése"
+
+msgid "Search YouTube trailer"
+msgstr "Előzetes keresése a YouTube-on"
+
+msgid "Search event in TMBD"
+msgstr "Műsor keresése a TMBD-ben"
+
+msgid "Search for %s ..."
+msgstr "Keresés: %s ..."
+
+msgid "Search for Movie:"
+msgstr "Film keresése:"
+
+msgid "Search for movie in TMBD"
+msgstr "A film keresése a TMBD-ben"
+
+msgid "Search in kinopoisk.ru ,please wait ..."
+msgstr "Keresés a kinopoisk.ru-n, kérem várjon..."
+
+msgid "Search in themoviedb.org ,please wait ..."
+msgstr "Keresés a themoviedb.org-on, kérem várjon..."
+
+msgid "Search movie in TMBD"
+msgstr "Film keresése a TMBD-ben"
+
+msgid "Search on alternative language"
+msgstr "Keresés az alternatív nyelven"
+
+msgid "Search results for: %s"
+msgstr "Keresési találatok: %s"
+
+msgid "Search screen"
+msgstr "Keresőképernyő"
+
+msgid "Search yt-trailer for event"
+msgstr "YouTube előzetes keresése a műsorhoz"
+
+msgid "Season"
+msgstr "Évad"
+
+msgid "Seasons"
+msgstr "Évadok"
+
+msgid "Seasons and episodes"
+msgstr "Évadok és epizódok"
+
+msgid "Seasons number"
+msgstr "Évadok száma"
+
+msgid "Seasons:"
+msgstr "Évadok:"
+
+msgid "Select Profile"
+msgstr "Profil választása"
+
+msgid "Select a movie or series first"
+msgstr "Előbb válasszon filmet vagy sorozatot"
+
+msgid "Select action:"
+msgstr "Válasszon műveletet:"
+
+msgid "Select folder for covers"
+msgstr "Borítók mappája"
+
+msgid "Select from Favourites"
+msgstr "Választás a kedvencekből"
+
+msgid "Select the search language"
+msgstr "Keresési nyelv"
+
+msgid "Select your skins"
+msgstr "Skin"
+
+msgid "Selection down"
+msgstr "Kijelölés le"
+
+msgid "Selection up"
+msgstr "Kijelölés fel"
+
+msgid "Series"
+msgstr "Sorozat"
+
+msgid "Series airing today"
+msgstr "Ma sugárzott sorozatok"
+
+msgid "Series on the air"
+msgstr "Műsoron lévő sorozatok"
+
+msgid "Set extended search filter, e.g. ru."
+msgstr "Bővített keresési szűrő, pl. ru."
+
+msgid "Settings"
+msgstr "Beállítások"
+
+msgid "Settings TMBD Details Plugin..."
+msgstr "TMBD beállításai..."
+
+msgid "Setup"
+msgstr "Beállítások"
+
+msgid "Setup menu"
+msgstr "Beállítások menü"
+
+msgid "Show \"TMBD Details: current event\" in extensions menu"
+msgstr "\"TMBD Részletek: aktuális műsor\" a bővítmények menüben"
+
+msgid "Show Trailer"
+msgstr "Előzetes megjelenítése"
+
+msgid "Show backdrop images"
+msgstr "Háttérképek megjelenítése"
+
+msgid "Show cast photos"
+msgstr "Szereplők fotóinak megjelenítése"
+
+msgid "Show details"
+msgstr "Részletek megjelenítése"
+
+msgid "Show details if single result"
+msgstr "Részletek egyetlen találatnál"
+
+msgid "Show info for all types of movies"
+msgstr "Adatok minden filmtípushoz"
+
+msgid "Show movie details"
+msgstr "Filmrészletek megjelenítése"
+
+msgid "Show plugin in channel selection context menu"
+msgstr "Bővítmény a csatornalista helyi menüjében"
+
+msgid "Show search results"
+msgstr "Találatok megjelenítése"
+
+msgid "Similar"
+msgstr "Hasonlók"
+
+msgid "Similar movies"
+msgstr "Hasonló filmek"
+
+msgid "Small poster"
+msgstr "Kis plakát"
+
+msgid "Spoken languages"
+msgstr "Beszélt nyelvek"
+
+msgid "Stop the running movie first."
+msgstr "Előbb állítsa le a futó filmet."
+
+msgid "Streaming:"
+msgstr "Streaming:"
+
+msgid "Studio:"
+msgstr "Stúdió:"
+
+msgid "Studios"
+msgstr "Stúdiók"
+
+msgid "SubsSupport downloader"
+msgstr "SubsSupport letöltő"
+
+msgid "SubsSupportPro downloader"
+msgstr "SubsSupportPro letöltő"
+
+msgid "TEXT"
+msgstr "SZÖVEG"
+
+msgid "TMBD Details"
+msgstr "TMBD Részletek"
+
+msgid ""
+"TMBD Details Plugin\n"
+"Developer: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+msgstr ""
+"TMBD Részletek\n"
+"Fejlesztők: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+
+msgid "TMBD Details:current event"
+msgstr "TMBD Részletek: aktuális műsor"
+
+msgid "TMBD details for event"
+msgstr "TMBD részletek a műsorhoz"
+
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (szereplők, előzetesek, képek...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "TMDB API-kulcs ('intern': beépített kulcs)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "TMDB listák (népszerű, legjobbra értékelt...)"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "Teaser"
+msgstr "Teaser"
+
+msgid "Text editing"
+msgstr "Szöveg szerkesztése"
+
+msgid "The Internet Movie Database"
+msgstr "The Internet Movie Database"
+
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Ehhez a funkcióhoz python3-requests kell:\n"
+"opkg install python3-requests"
+
+msgid "Total results: %s"
+msgstr "Összes találat: %s"
+
+msgid "Trailer"
+msgstr "Előzetes"
+
+msgid "Trailer could not be played."
+msgstr "Az előzetest nem sikerült lejátszani."
+
+msgid "Trailers"
+msgstr "Előzetesek"
+
+msgid "Trending today"
+msgstr "Ma felkapott"
+
+msgid "Unknown error!"
+msgstr "Ismeretlen hiba!"
+
+msgid "Upcoming movies"
+msgstr "Hamarosan érkező filmek"
+
+msgid "Use DASH MP4 format"
+msgstr "DASH MP4 formátum használata"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "DASH MP4 formátum használata, ha szükséges."
+
+msgid "User Rating"
+msgstr "Felhasználói értékelés"
+
+msgid "Vignette"
+msgstr "Vignetta"
+
+msgid "Votes"
+msgstr "Szavazatok"
+
+msgid "What exactly do you want to delete?"
+msgstr "Pontosan mit szeretne törölni?"
+
+msgid ""
+"What maximum resolution used, if available.\n"
+"If you have a slow Internet connection, you can use a lower resolution."
+msgstr ""
+"Legnagyobb használt felbontás, ha elérhető.\n"
+"Lassú internetnél kisebb felbontást is használhat."
+
+msgid "When not enabled, Player close with only stop key."
+msgstr "Kikapcsolva a lejátszót csak a STOP gomb zárja be."
+
+msgid "Write event to new eit-file:\n"
+msgstr "Műsor írása új eit-fájlba:\n"
+
+msgid "Write to new meta-file for:\n"
+msgstr "Új meta-fájl írása ehhez:\n"
+
+msgid "YELLOW"
+msgstr "SÁRGA"
+
+msgid "YT Trailer-List"
+msgstr "YouTube előzetesek listája"
+
+msgid "YT-Trailer Player"
+msgstr "YouTube előzetes-lejátszó"
+
+msgid "YT-Trailer Setup"
+msgstr "YouTube előzetes beállításai"
+
+msgid "Yes"
+msgstr "Igen"
+
+msgid "Yes,but write new meta-file"
+msgstr "Igen, de új meta-fájllal"
+
+msgid "YouTube refused the stream."
+msgstr "A YouTube elutasította a streamet."
+
+msgid "ask user"
+msgstr "kérdezze meg"
+
+msgid "choice now/next event"
+msgstr "aktuális/következő műsor választása"
+
+msgid "classic TMBD"
+msgstr "klasszikus TMBD"
+
+msgid "close"
+msgstr "bezárás"
+
+msgid "disabled"
+msgstr "kikapcsolva"
+
+msgid "kinopoisk.ru"
+msgstr "kinopoisk.ru"
+
+msgid "kinopoisk.ru (only russian language)"
+msgstr "kinopoisk.ru (csak oroszul)"
+
+msgid "leave YT-Trailer player..."
+msgstr "kilépés a YouTube lejátszóból..."
+
+msgid "no user rating yet"
+msgstr "még nincs értékelés"
+
+msgid "only current event"
+msgstr "csak az aktuális műsor"
+
+msgid "only current profile"
+msgstr "csak az aktuális profil"
+
+msgid "page "
+msgstr "oldal "
+
+msgid "run first"
+msgstr "az első indítása"
+
+msgid "show VCS..."
+msgstr "VCS megjelenítése..."
+
+msgid "show list"
+msgstr "lista megjelenítése"
+
+msgid "themoviedb.org"
+msgstr "themoviedb.org"
+
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} epizód"
+msgstr[1] "{n} epizód"

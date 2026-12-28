@@ -1,0 +1,1120 @@
+# TMBD plugin translations
+msgid ""
+msgstr ""
+"Project-Id-Version: TMBD 9.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 12:00+0000\n"
+"PO-Revision-Date: 2026-12-28 12:00+0100\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " (%s times)\n"
+msgstr " (%s kez)\n"
+
+msgid " (%s votes)\n"
+msgstr " (%s oy)\n"
+
+msgid " User Rating: "
+msgstr " Kullanıcı puanı: "
+
+msgid " as alternative language"
+msgstr " alternatif dil olarak"
+
+msgid " min."
+msgstr " dk."
+
+msgid " times"
+msgstr " kez"
+
+msgid "\"TMBD Details: current event\" quick button"
+msgstr "\"TMBD Ayrıntılar: geçerli program\" hızlı tuşu"
+
+msgid "%d bytes"
+msgstr "%d bayt"
+
+msgid ""
+"%s\n"
+"Profile: %s\n"
+"Select event for search:"
+msgstr ""
+"%s\n"
+"Profil: %s\n"
+"Aranacak programı seçin:"
+
+msgid "%s eit-file removed!"
+msgstr "%s eit dosyası silindi!"
+
+msgid "%s meta-file removed!"
+msgstr "%s meta dosyası silindi!"
+
+msgid "%s poster removed!"
+msgstr "%s afişi silindi!"
+
+msgid "/ Duration: "
+msgstr "/ Süre: "
+
+msgid "0 min."
+msgstr "0 dk."
+
+msgid "< >: image   CH+/-: 9 images"
+msgstr "< >: resim   CH+/-: 9 resim"
+
+msgid "< empty >"
+msgstr "< boş >"
+
+msgid "< text >"
+msgstr "< metin >"
+
+msgid "Activate Poster Preview"
+msgstr "Afiş önizlemesini aç"
+
+msgid "Actors"
+msgstr "Oyuncular"
+
+msgid "Actors:"
+msgstr "Oyuncular:"
+
+msgid "Add \"Search event in TMBD\"  to event menu"
+msgstr "Program menüsüne \"TMBD'de program ara\" ekle"
+
+msgid "Add \"open plugin VCS\" Info/EPG Button to nStreamVOD"
+msgstr "nStreamVOD'a \"VCS eklentisini aç\" Info/EPG tuşunu ekle"
+
+msgid "Add \"search in TMBD\" Info/EPG Button to nStreamVOD"
+msgstr "nStreamVOD'a \"TMBD'de ara\" Info/EPG tuşunu ekle"
+
+msgid "Add yt-trailer to context menu EPG"
+msgstr "EPG menüsüne YouTube fragmanı ekle"
+
+msgid "Age"
+msgstr "Yaş"
+
+msgid "Age:"
+msgstr "Yaş:"
+
+msgid "Aired"
+msgstr "Yayınlandı"
+
+msgid "All details (TMDB)"
+msgstr "Tüm ayrıntılar (TMDB)"
+
+msgid "All posters for movie"
+msgstr "Filmin tüm afişleri"
+
+msgid "All posters removed!"
+msgstr "Tüm afişler silindi!"
+
+msgid "Alternative language"
+msgstr "Alternatif dil"
+
+msgid "Alternative language for search"
+msgstr "Arama için alternatif dil"
+
+msgid "Appeared"
+msgstr "Çıkış"
+
+msgid "Appeared: "
+msgstr "Çıkış: "
+
+msgid "Author"
+msgstr "Yazar"
+
+msgid "Author:"
+msgstr "Yazar:"
+
+msgid "Back 9 images"
+msgstr "9 resim geri"
+
+msgid "Backdrop saved!"
+msgstr "Arka plan kaydedildi!"
+
+msgid "Backdrops"
+msgstr "Arka planlar"
+
+msgid "Backdrops / posters / logos"
+msgstr "Arka planlar / afişler / logolar"
+
+msgid "Behavior after searching trailers"
+msgstr "Fragman aramasından sonraki davranış"
+
+msgid "Behind the scenes"
+msgstr "Kamera arkası"
+
+msgid "Best rated movies"
+msgstr "En yüksek puanlı filmler"
+
+msgid "Best rated series"
+msgstr "En yüksek puanlı diziler"
+
+msgid "Best resolution for first found"
+msgstr "İlk bulunan için en iyi çözünürlük"
+
+msgid "Birthplace"
+msgstr "Doğum yeri"
+
+msgid "Bloopers"
+msgstr "Hatalı çekimler"
+
+msgid "Born"
+msgstr "Doğum"
+
+msgid "Budget"
+msgstr "Bütçe"
+
+msgid "CH+/-  < >: page   MENU: setup"
+msgstr "CH+/-  < >: sayfa   MENU: ayarlar"
+
+msgid "CH+/-: scroll text"
+msgstr "CH+/-: metni kaydır"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Canceled"
+msgstr "İptal edildi"
+
+msgid "Cast"
+msgstr "Oyuncular"
+
+msgid "Cast and crew"
+msgstr "Oyuncular ve ekip"
+
+msgid "Certification"
+msgstr "Yaş sınırı"
+
+msgid "Change Poster Preview position"
+msgstr "Afiş önizlemesinin konumunu değiştir"
+
+msgid "Change profile"
+msgstr "Profili değiştir"
+
+msgid "Channel Selection"
+msgstr "Kanal seçimi"
+
+msgid "Check SSL certificate"
+msgstr "SSL sertifikasını denetle"
+
+msgid "Check status Internet"
+msgstr "İnternet bağlantısını denetle"
+
+msgid "Choice database to search"
+msgstr "Arama veritabanı"
+
+msgid "Choice profile in search"
+msgstr "Aramada profil seçimi"
+
+msgid "Choice profile in search:"
+msgstr "Aramada profil seçimi:"
+
+msgid "Choose a movie list"
+msgstr "Bir film listesi seçin"
+
+msgid "Choose action:"
+msgstr "İşlem seçin:"
+
+msgid "Clip"
+msgstr "Klip"
+
+msgid "Close Player with exit-key"
+msgstr "Oynatıcıyı EXIT tuşuyla kapat"
+
+msgid "Close plugin EXIT Button"
+msgstr "EXIT tuşu eklentiyi kapatır"
+
+msgid "Close plugin?"
+msgstr "Eklenti kapatılsın mı?"
+
+msgid "Collapse"
+msgstr "Daralt"
+
+msgid "Collection"
+msgstr "Koleksiyon"
+
+msgid "Countries:"
+msgstr "Ülkeler:"
+
+msgid "Country"
+msgstr "Ülke"
+
+msgid "Country (age rating / streaming)"
+msgstr "Ülke (yaş sınırı / yayın)"
+
+msgid "Country:"
+msgstr "Ülke:"
+
+msgid "Cover and backdrop resolution"
+msgstr "Kapak ve arka plan çözünürlüğü"
+
+msgid "Cover saved!"
+msgstr "Kapak kaydedildi!"
+
+msgid "Created by:"
+msgstr "Yaratıcı:"
+
+msgid "Crew"
+msgstr "Ekip"
+
+msgid "Current movies in cinemas"
+msgstr "Vizyondaki filmler"
+
+msgid "Current poster and info"
+msgstr "Geçerli afiş ve bilgiler"
+
+msgid "Data processing method for Kinopoisk.ru"
+msgstr "Kinopoisk.ru için veri işleme yöntemi"
+
+msgid "Deactivate Poster Preview"
+msgstr "Afiş önizlemesini kapat"
+
+msgid "Delete movie EIT file"
+msgstr "Filmin EIT dosyasını sil"
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "Details for: %s"
+msgstr "Ayrıntılar: %s"
+
+msgid "Died"
+msgstr "Ölüm"
+
+msgid "Director"
+msgstr "Yönetmen"
+
+msgid "Director:"
+msgstr "Yönetmen:"
+
+msgid "Duration"
+msgstr "Süre"
+
+msgid "EIT file deleted!"
+msgstr "EIT dosyası silindi!"
+
+msgid "EPGSelection (context menu)"
+msgstr "EPG seçimi (menü)"
+
+msgid "EPGSelection/EventView/EventInfo plugins"
+msgstr "EPG seçimi/Program görünümü/Program bilgisi eklentileri"
+
+msgid "Edit search"
+msgstr "Aramayı düzenle"
+
+msgid "Edit text to search for"
+msgstr "Aranacak metni düzenle"
+
+msgid "Ended"
+msgstr "Sona erdi"
+
+msgid "Enter or choose event for search ..."
+msgstr "Aranacak programı girin veya seçin..."
+
+msgid "Enter text for search YT-Trailer:"
+msgstr "YouTube fragmanı arama metni:"
+
+msgid "Enter text to search for"
+msgstr "Aranacak metni girin"
+
+msgid "Episodes"
+msgstr "Bölümler"
+
+msgid "Episodes number"
+msgstr "Bölüm sayısı"
+
+msgid "Event mode for search"
+msgstr "Aranacak program"
+
+msgid "EventView (context menu)/EventInfo plugins"
+msgstr "Program görünümü (menü)/Program bilgisi eklentileri"
+
+msgid "Examples languages"
+msgstr "Örnek diller"
+
+msgid "Exit"
+msgstr "Çıkış"
+
+msgid "Expand"
+msgstr "Genişlet"
+
+msgid "Expand/collapse season"
+msgstr "Sezonu genişlet/daralt"
+
+msgid "Extended search filter"
+msgstr "Genişletilmiş arama filtresi"
+
+msgid "Featurette"
+msgstr "Featurette"
+
+msgid "Female"
+msgstr "Kadın"
+
+msgid "Filmography"
+msgstr "Filmografi"
+
+msgid "Forward 9 images"
+msgstr "9 resim ileri"
+
+msgid "GREEN"
+msgstr "YEŞİL"
+
+msgid "Gender"
+msgstr "Cinsiyet"
+
+msgid "Genre"
+msgstr "Tür"
+
+msgid "Genre:"
+msgstr "Tür:"
+
+msgid "Guest stars"
+msgstr "Konuk oyuncular"
+
+msgid "HELP"
+msgstr "YARDIM"
+
+msgid "How many search results will be returned in list mode."
+msgstr "Listede kaç arama sonucu gösterilir."
+
+msgid "INFO: reviews   3: images   5: more"
+msgstr "INFO: eleştiriler   3: resimler   5: daha fazla"
+
+msgid "Images"
+msgstr "Resimler"
+
+msgid "In production"
+msgstr "Yapım aşamasında"
+
+msgid "Include adult content"
+msgstr "Yetişkin içeriğini dahil et"
+
+msgid "Info:"
+msgstr "Bilgi:"
+
+msgid "Interview"
+msgstr "Röportaj"
+
+msgid "Keywords"
+msgstr "Anahtar kelimeler"
+
+msgid ""
+"Kinopoisk.ru\n"
+"Developer: Dima73(Dimitrij) 2012/2014"
+msgstr ""
+"Kinopoisk.ru\n"
+"Geliştirici: Dima73(Dimitrij) 2012/2014"
+
+msgid "Known acting credits"
+msgstr "Bilinen rolleri"
+
+msgid "Known as: "
+msgstr "Diğer adı: "
+
+msgid "Known for"
+msgstr "Bilindiği yapımlar"
+
+msgid "Known for:"
+msgstr "Bilindiği yapımlar:"
+
+msgid "Language:"
+msgstr "Dil:"
+
+msgid "Large poster"
+msgstr "Büyük afiş"
+
+msgid "Last episode"
+msgstr "Son bölüm"
+
+msgid ""
+"Library lmxl is not installed!\n"
+"Try to install the library again or change the method of processing data in the settings menu."
+msgstr ""
+"lxml kitaplığı kurulu değil!\n"
+"Kitaplığı yeniden kurun veya ayarlardan veri işleme yöntemini değiştirin."
+
+msgid "List shows as search results"
+msgstr "Arama sonuçları olarak gösterilen liste"
+
+msgid "List: kinopoisk.ru / themoviedb.org"
+msgstr "Liste: kinopoisk.ru / themoviedb.org"
+
+msgid "List: themoviedb.org / kinopoisk.ru"
+msgstr "Liste: themoviedb.org / kinopoisk.ru"
+
+msgid "Lists"
+msgstr "Listeler"
+
+msgid "Loading trailer..."
+msgstr "Fragman yükleniyor..."
+
+msgid "Loading..."
+msgstr "Yükleniyor..."
+
+msgid "Logos"
+msgstr "Logolar"
+
+msgid "Lookup in TMBD"
+msgstr "TMBD'de ara"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Main language"
+msgstr "Ana dil"
+
+msgid "Male"
+msgstr "Erkek"
+
+msgid "Manual input"
+msgstr "Elle giriş"
+
+msgid "Manual search"
+msgstr "Elle arama"
+
+msgid "More"
+msgstr "Daha fazla"
+
+msgid "Movie"
+msgstr "Film"
+
+msgid "Movie description saved!"
+msgstr "Film açıklaması kaydedildi!"
+
+msgid "NONE"
+msgstr "YOK"
+
+msgid "Network:"
+msgstr "Kanal:"
+
+msgid "Next episode"
+msgstr "Sonraki bölüm"
+
+msgid "Next image"
+msgstr "Sonraki resim"
+
+msgid "Next list page / overview down"
+msgstr "Sonraki sayfa / özet aşağı"
+
+msgid "Next result page"
+msgstr "Sonraki sonuç sayfası"
+
+msgid "Next: %s"
+msgstr "Sonraki: %s"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "No acting credits found"
+msgstr "Rol bulunamadı"
+
+msgid "No connect to kinopoisk.ru..."
+msgstr "kinopoisk.ru ile bağlantı yok..."
+
+msgid "No connect to www.themoviedb.org"
+msgstr "www.themoviedb.org ile bağlantı yok"
+
+msgid "No description available."
+msgstr "Açıklama yok."
+
+msgid "No images."
+msgstr "Resim yok."
+
+msgid "No rating"
+msgstr "Puan yok"
+
+msgid "No results for %s"
+msgstr "%s için sonuç yok"
+
+msgid "No results found"
+msgstr "Sonuç bulunamadı"
+
+msgid "No results found, or does not respond!"
+msgstr "Sonuç bulunamadı veya yanıt yok!"
+
+msgid ""
+"No reviews for %s yet.\n"
+"\n"
+"TMDB reviews are written by its users, mostly in English."
+msgstr ""
+"%s için henüz eleştiri yok.\n"
+"\n"
+"TMDB eleştirilerini kullanıcıları yazar, çoğunlukla İngilizce."
+
+msgid "No trailer available."
+msgstr "Fragman yok."
+
+msgid "Non-binary"
+msgstr "İkili olmayan"
+
+msgid "Not found network connection..."
+msgstr "Ağ bağlantısı bulunamadı..."
+
+msgid "Nothing found for: %s"
+msgstr "Sonuç bulunamadı: %s"
+
+msgid "Nothing found for: %s or no answer in kinopoisk.ru"
+msgstr "Sonuç bulunamadı: %s veya kinopoisk.ru yanıt vermiyor"
+
+msgid "Now: %s"
+msgstr "Şimdi: %s"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Official"
+msgstr "Resmi"
+
+msgid "Only current info"
+msgstr "Yalnızca geçerli bilgiler"
+
+msgid "Only current poster"
+msgstr "Yalnızca geçerli afiş"
+
+msgid "Only poster"
+msgstr "Yalnızca afiş"
+
+msgid "Open VirtualKeyBoard"
+msgstr "Sanal klavyeyi aç"
+
+msgid "Open plugin if there is no event"
+msgstr "Program yoksa da eklentiyi aç"
+
+msgid "Open yt-trailer setup"
+msgstr "YouTube fragmanı ayarlarını aç"
+
+msgid "Opening credits"
+msgstr "Açılış jeneriği"
+
+msgid "Option for all images"
+msgstr "Tüm imajlar için seçenek"
+
+msgid "Option only python 2.7 images"
+msgstr "Yalnızca python 2.7 imajları için seçenek"
+
+msgid "Original title:"
+msgstr "Özgün ad:"
+
+msgid "Page down"
+msgstr "Sayfa aşağı"
+
+msgid "Page up"
+msgstr "Sayfa yukarı"
+
+msgid "Person"
+msgstr "Kişi"
+
+msgid "Pilot"
+msgstr "Pilot bölüm"
+
+msgid "Planned"
+msgstr "Planlandı"
+
+msgid "Play"
+msgstr "Oynat"
+
+msgid "Please select the matching entry:"
+msgstr "Uygun girişi seçin:"
+
+msgid "Popular movies"
+msgstr "Popüler filmler"
+
+msgid "Popular series"
+msgstr "Popüler diziler"
+
+msgid "Post production"
+msgstr "Post prodüksiyon"
+
+msgid "Poster %s saved!"
+msgstr "%s afişi kaydedildi!"
+
+msgid "Poster Preview"
+msgstr "Afiş önizlemesi"
+
+msgid "Poster Preview (TMBD)"
+msgstr "Afiş önizlemesi (TMBD)"
+
+msgid "Posters"
+msgstr "Afişler"
+
+msgid "Press OK"
+msgstr "OK'e basın"
+
+msgid "Press OK for manual search YT-Trailer."
+msgstr "YouTube fragmanını elle aramak için OK'e basın."
+
+msgid "Previous image"
+msgstr "Önceki resim"
+
+msgid "Previous list page / overview up"
+msgstr "Önceki sayfa / özet yukarı"
+
+msgid "Previous result page"
+msgstr "Önceki sonuç sayfası"
+
+msgid "Problems with YT-Feeds!"
+msgstr "YouTube akışlarında sorun var!"
+
+msgid "Producers"
+msgstr "Yapımcılar"
+
+msgid "Profile movielist context menu"
+msgstr "Kayıt listesi menüsündeki profil"
+
+msgid "Profile: kinopoisk.ru"
+msgstr "Profil: kinopoisk.ru"
+
+msgid "Profile: themoviedb.org"
+msgstr "Profil: themoviedb.org"
+
+msgid "Promo"
+msgstr "Tanıtım"
+
+msgid "Published"
+msgstr "Yayınlandı"
+
+msgid "Query details from the Internet Movie Database"
+msgstr "Internet Movie Database'den ayrıntılar"
+
+msgid "RADIO"
+msgstr "RADYO"
+
+msgid "RED"
+msgstr "KIRMIZI"
+
+msgid "Rating"
+msgstr "Puan"
+
+msgid "Rating:"
+msgstr "Puan:"
+
+msgid "Recommendations"
+msgstr "Öneriler"
+
+msgid "Release:"
+msgstr "Çıkış:"
+
+msgid "Remove all posters?"
+msgstr "Tüm afişler silinsin mi?"
+
+msgid ""
+"Remove current poster and info for:\n"
+"%s ?"
+msgstr ""
+"Şunun geçerli afişi ve bilgileri silinsin mi:\n"
+"%s ?"
+
+msgid "Remove poster / info"
+msgstr "Afişi / bilgileri sil"
+
+msgid "Rent/Buy"
+msgstr "Kirala/satın al"
+
+msgid "Resolution of the saved backdrop"
+msgstr "Kaydedilen arka planın çözünürlüğü"
+
+msgid "Resolution of the saved cover"
+msgstr "Kaydedilen kapağın çözünürlüğü"
+
+msgid "Restart the GUI now?"
+msgstr "GUI şimdi yeniden başlatılsın mı?"
+
+msgid "Results for %s"
+msgstr "%s için sonuçlar"
+
+msgid "Results in list mode"
+msgstr "Listedeki sonuçlar"
+
+msgid "Returning series"
+msgstr "Devam eden dizi"
+
+msgid "Revenue"
+msgstr "Hasılat"
+
+msgid "Reviews"
+msgstr "Eleştiriler"
+
+msgid "Roles duplicated"
+msgstr "Seslendirilen roller"
+
+msgid "Roles duplicated:"
+msgstr "Seslendirilen roller:"
+
+msgid "Rumored"
+msgstr "Söylenti"
+
+msgid "Runtime:"
+msgstr "Süre:"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Save description + cover + backdrop"
+msgstr "Açıklamayı + kapağı + arka planı kaydet"
+
+msgid "Save info / poster"
+msgstr "Bilgileri / afişi kaydet"
+
+msgid "Save movie backdrop"
+msgstr "Filmin arka planını kaydet"
+
+msgid "Save movie cover"
+msgstr "Filmin kapağını kaydet"
+
+msgid "Save movie description"
+msgstr "Filmin açıklamasını kaydet"
+
+msgid ""
+"Save poster and info for:\n"
+" %s ?"
+msgstr ""
+"Şunun afişi ve bilgileri kaydedilsin mi:\n"
+" %s ?"
+
+msgid "Search TV-series"
+msgstr "Dizi ara"
+
+msgid "Search Trailer"
+msgstr "Fragman ara"
+
+msgid "Search YouTube trailer"
+msgstr "YouTube'da fragman ara"
+
+msgid "Search event in TMBD"
+msgstr "TMBD'de program ara"
+
+msgid "Search for %s ..."
+msgstr "%s aranıyor ..."
+
+msgid "Search for Movie:"
+msgstr "Film ara:"
+
+msgid "Search for movie in TMBD"
+msgstr "Filmi TMBD'de ara"
+
+msgid "Search in kinopoisk.ru ,please wait ..."
+msgstr "kinopoisk.ru'da aranıyor, lütfen bekleyin..."
+
+msgid "Search in themoviedb.org ,please wait ..."
+msgstr "themoviedb.org'da aranıyor, lütfen bekleyin..."
+
+msgid "Search movie in TMBD"
+msgstr "TMBD'de film ara"
+
+msgid "Search on alternative language"
+msgstr "Alternatif dilde ara"
+
+msgid "Search results for: %s"
+msgstr "Arama sonuçları: %s"
+
+msgid "Search screen"
+msgstr "Arama ekranı"
+
+msgid "Search yt-trailer for event"
+msgstr "Program için YouTube fragmanı ara"
+
+msgid "Season"
+msgstr "Sezon"
+
+msgid "Seasons"
+msgstr "Sezonlar"
+
+msgid "Seasons and episodes"
+msgstr "Sezonlar ve bölümler"
+
+msgid "Seasons number"
+msgstr "Sezon sayısı"
+
+msgid "Seasons:"
+msgstr "Sezonlar:"
+
+msgid "Select Profile"
+msgstr "Profil seçin"
+
+msgid "Select a movie or series first"
+msgstr "Önce bir film veya dizi seçin"
+
+msgid "Select action:"
+msgstr "İşlem seçin:"
+
+msgid "Select folder for covers"
+msgstr "Kapak klasörü"
+
+msgid "Select from Favourites"
+msgstr "Favorilerden seç"
+
+msgid "Select the search language"
+msgstr "Arama dili"
+
+msgid "Select your skins"
+msgstr "Skin"
+
+msgid "Selection down"
+msgstr "Seçim aşağı"
+
+msgid "Selection up"
+msgstr "Seçim yukarı"
+
+msgid "Series"
+msgstr "Dizi"
+
+msgid "Series airing today"
+msgstr "Bugün yayınlanan diziler"
+
+msgid "Series on the air"
+msgstr "Yayındaki diziler"
+
+msgid "Set extended search filter, e.g. ru."
+msgstr "Genişletilmiş arama filtresi, örn. ru."
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Settings TMBD Details Plugin..."
+msgstr "TMBD ayarları..."
+
+msgid "Setup"
+msgstr "Ayarlar"
+
+msgid "Setup menu"
+msgstr "Ayarlar menüsü"
+
+msgid "Show \"TMBD Details: current event\" in extensions menu"
+msgstr "Eklentiler menüsünde \"TMBD Ayrıntılar: geçerli program\" göster"
+
+msgid "Show Trailer"
+msgstr "Fragmanı göster"
+
+msgid "Show backdrop images"
+msgstr "Arka plan resimlerini göster"
+
+msgid "Show cast photos"
+msgstr "Oyuncu fotoğraflarını göster"
+
+msgid "Show details"
+msgstr "Ayrıntıları göster"
+
+msgid "Show details if single result"
+msgstr "Tek sonuçta ayrıntıları göster"
+
+msgid "Show info for all types of movies"
+msgstr "Tüm film türleri için bilgi göster"
+
+msgid "Show movie details"
+msgstr "Film ayrıntılarını göster"
+
+msgid "Show plugin in channel selection context menu"
+msgstr "Eklentiyi kanal listesi menüsünde göster"
+
+msgid "Show search results"
+msgstr "Sonuçları göster"
+
+msgid "Similar"
+msgstr "Benzerleri"
+
+msgid "Similar movies"
+msgstr "Benzer filmler"
+
+msgid "Small poster"
+msgstr "Küçük afiş"
+
+msgid "Spoken languages"
+msgstr "Konuşulan diller"
+
+msgid "Stop the running movie first."
+msgstr "Önce oynatılan filmi durdurun."
+
+msgid "Streaming:"
+msgstr "Yayın:"
+
+msgid "Studio:"
+msgstr "Stüdyo:"
+
+msgid "Studios"
+msgstr "Stüdyolar"
+
+msgid "SubsSupport downloader"
+msgstr "SubsSupport indirme"
+
+msgid "SubsSupportPro downloader"
+msgstr "SubsSupportPro indirme"
+
+msgid "TEXT"
+msgstr "METİN"
+
+msgid "TMBD Details"
+msgstr "TMBD Ayrıntılar"
+
+msgid ""
+"TMBD Details Plugin\n"
+"Developer: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+msgstr ""
+"TMBD Ayrıntılar\n"
+"Geliştiriciler: Nikolasi,vlamo,Dima73\n"
+"(c)2012"
+
+msgid "TMBD Details:current event"
+msgstr "TMBD Ayrıntılar: geçerli program"
+
+msgid "TMBD details for event"
+msgstr "Program için TMBD ayrıntıları"
+
+msgid "TMDB (cast, trailers, images...)"
+msgstr "TMDB (oyuncular, fragmanlar, resimler...)"
+
+msgid "TMDB API key ('intern': built-in key)"
+msgstr "TMDB API anahtarı ('intern': yerleşik anahtar)"
+
+msgid "TMDB lists (trending, popular, top rated...)"
+msgstr "TMDB listeleri (popüler, en yüksek puanlı...)"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "Teaser"
+msgstr "Teaser"
+
+msgid "Text editing"
+msgstr "Metin düzenleme"
+
+msgid "The Internet Movie Database"
+msgstr "The Internet Movie Database"
+
+msgid ""
+"This function needs python3-requests:\n"
+"opkg install python3-requests"
+msgstr ""
+"Bu işlev için python3-requests gerekir:\n"
+"opkg install python3-requests"
+
+msgid "Total results: %s"
+msgstr "Toplam sonuç: %s"
+
+msgid "Trailer"
+msgstr "Fragman"
+
+msgid "Trailer could not be played."
+msgstr "Fragman oynatılamadı."
+
+msgid "Trailers"
+msgstr "Fragmanlar"
+
+msgid "Trending today"
+msgstr "Bugün popüler"
+
+msgid "Unknown error!"
+msgstr "Bilinmeyen hata!"
+
+msgid "Upcoming movies"
+msgstr "Yakında çıkacak filmler"
+
+msgid "Use DASH MP4 format"
+msgstr "DASH MP4 biçimini kullan"
+
+msgid "Use DASH MP4 format when this need."
+msgstr "Gerektiğinde DASH MP4 biçimini kullan."
+
+msgid "User Rating"
+msgstr "Kullanıcı puanı"
+
+msgid "Vignette"
+msgstr "Vinyet"
+
+msgid "Votes"
+msgstr "Oylar"
+
+msgid "What exactly do you want to delete?"
+msgstr "Tam olarak neyi silmek istiyorsunuz?"
+
+msgid ""
+"What maximum resolution used, if available.\n"
+"If you have a slow Internet connection, you can use a lower resolution."
+msgstr ""
+"Varsa kullanılacak en yüksek çözünürlük.\n"
+"Yavaş bağlantıda daha düşük bir çözünürlük kullanabilirsiniz."
+
+msgid "When not enabled, Player close with only stop key."
+msgstr "Kapalıyken oynatıcı yalnızca STOP tuşuyla kapanır."
+
+msgid "Write event to new eit-file:\n"
+msgstr "Programı yeni eit dosyasına yaz:\n"
+
+msgid "Write to new meta-file for:\n"
+msgstr "Yeni meta dosyası yaz:\n"
+
+msgid "YELLOW"
+msgstr "SARI"
+
+msgid "YT Trailer-List"
+msgstr "YouTube fragman listesi"
+
+msgid "YT-Trailer Player"
+msgstr "YouTube fragman oynatıcısı"
+
+msgid "YT-Trailer Setup"
+msgstr "YouTube fragman ayarları"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "Yes,but write new meta-file"
+msgstr "Evet, ama yeni meta dosyası yaz"
+
+msgid "YouTube refused the stream."
+msgstr "YouTube akışı reddetti."
+
+msgid "ask user"
+msgstr "kullanıcıya sor"
+
+msgid "choice now/next event"
+msgstr "geçerli/sonraki programı seç"
+
+msgid "classic TMBD"
+msgstr "klasik TMBD"
+
+msgid "close"
+msgstr "kapat"
+
+msgid "disabled"
+msgstr "kapalı"
+
+msgid "kinopoisk.ru"
+msgstr "kinopoisk.ru"
+
+msgid "kinopoisk.ru (only russian language)"
+msgstr "kinopoisk.ru (yalnızca Rusça)"
+
+msgid "leave YT-Trailer player..."
+msgstr "YouTube oynatıcısından çıkılıyor..."
+
+msgid "no user rating yet"
+msgstr "henüz kullanıcı puanı yok"
+
+msgid "only current event"
+msgstr "yalnızca geçerli program"
+
+msgid "only current profile"
+msgstr "yalnızca geçerli profil"
+
+msgid "page "
+msgstr "sayfa "
+
+msgid "run first"
+msgstr "ilkini başlat"
+
+msgid "show VCS..."
+msgstr "VCS'yi göster..."
+
+msgid "show list"
+msgstr "listeyi göster"
+
+msgid "themoviedb.org"
+msgstr "themoviedb.org"
+
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} bölüm"
+msgstr[1] "{n} bölüm"
