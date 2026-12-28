@@ -66,7 +66,7 @@ class PagedList(Sequence):
             raise IndexError("list index outside range")
         if (index >= len(self._data)) \
                 or isinstance(self._data[index], UnpagedData):
-            self._populatepage(index / self._pagesize + 1)
+            self._populatepage(index // self._pagesize + 1)
         return self._data[index]
 
     def __setitem__(self, index, value):
@@ -109,7 +109,8 @@ class PagedRequest(PagedList):
     def _getpage(self, page):
         req = self._request.new(page=page)
         res = req.readJSON()
-        self._len = res['total_results']
+        # TMDB serves at most 500 pages of 20 results: never ask for page 501
+        self._len = min(res['total_results'], 500 * 20)
         for item in res['results']:
             if item is None:
                 yield None
