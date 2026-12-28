@@ -47,7 +47,6 @@ import array
 import struct
 import fcntl
 import shutil
-from six import PY2
 from socket import socket, AF_INET, SOCK_STREAM, SOCK_DGRAM, SHUT_RDWR
 from .event import Event, ShortEventDescriptor, ExtendedEventDescriptor
 from time import strftime, localtime, mktime
@@ -549,20 +548,12 @@ class TMBD(Screen):
 		self.testThread.start()
 
 	def get_iface_list(self):
-		if PY2:
-			names = array.array('B', '\0' * BYTES)
-			sck = socket(AF_INET, SOCK_DGRAM)
-			bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
-			sck.close()
-			namestr = names.tostring()
-			return [namestr[i:i + 32].split('\0', 1)[0] for i in range(0, bytelen, 32)]
-		else:
-			names = array.array('B', b'\0' * BYTES)
-			sck = socket(AF_INET, SOCK_DGRAM)
-			bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
-			sck.close()
-			namestr = names.tobytes()
-			return [namestr[i:i + 32].split(b'\0', 1)[0] for i in range(0, bytelen, 32)]
+		names = array.array('B', b'\0' * BYTES)
+		sck = socket(AF_INET, SOCK_DGRAM)
+		bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
+		sck.close()
+		namestr = names.tobytes()
+		return [namestr[i:i + 32].split(b'\0', 1)[0] for i in range(0, bytelen, 32)]
 
 	def test(self):
 		global testOK
@@ -628,7 +619,8 @@ class TMBD(Screen):
 		self.session.open(MessageBox, _("TMBD Details Plugin\nDeveloper: Nikolasi,vlamo,Dima73\n(c)2012") + "-2023", MessageBox.TYPE_INFO)
 
 	def removCovers(self):
-		os.system('[ -x /tmp/preview.jpg ] && /rm -rf /tmp/preview.jpg')
+		if os.path.exists("/tmp/preview.jpg"):
+			os.remove("/tmp/preview.jpg")
 
 	def resetLabels(self):
 		try:
@@ -739,10 +731,7 @@ class TMBD(Screen):
 							res = None
 						if res != None:
 							page = res.read()
-							if PY2:
-								file = open(jpg_file, 'w')
-							else:
-								file = open(jpg_file, 'wb')
+							file = open(jpg_file, 'wb')
 							file.write(page)
 							file.close()
 							self.refreshTimer.start(300, True)
@@ -1972,20 +1961,12 @@ class KinoRu(Screen):
 		self.testThread.start()
 
 	def get_iface_list(self):
-		if PY2:
-			names = array.array('B', '\0' * BYTES)
-			sck = socket(AF_INET, SOCK_DGRAM)
-			bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
-			sck.close()
-			namestr = names.tostring()
-			return [namestr[i:i + 32].split('\0', 1)[0] for i in range(0, bytelen, 32)]
-		else:
-			names = array.array('B', b'\0' * BYTES)
-			sck = socket(AF_INET, SOCK_DGRAM)
-			bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
-			sck.close()
-			namestr = names.tobytes()
-			return [namestr[i:i + 32].split(b'\0', 1)[0] for i in range(0, bytelen, 32)]
+		names = array.array('B', b'\0' * BYTES)
+		sck = socket(AF_INET, SOCK_DGRAM)
+		bytelen = struct.unpack('iL', fcntl.ioctl(sck.fileno(), SIOCGIFCONF, struct.pack('iL', BYTES, names.buffer_info()[0])))[0]
+		sck.close()
+		namestr = names.tobytes()
+		return [namestr[i:i + 32].split(b'\0', 1)[0] for i in range(0, bytelen, 32)]
 
 	def test(self):
 		global testOK
@@ -2046,7 +2027,8 @@ class KinoRu(Screen):
 		self.session.open(MessageBox, _("Kinopoisk.ru\nDeveloper: Dima73(Dimitrij) 2012/2014") + "\nNikolasi" + "\nNo support at the moment!", MessageBox.TYPE_INFO)
 
 	def removCovers(self):
-		os.system('rm -rf /tmp/preview.jpg')
+		if os.path.exists("/tmp/preview.jpg"):
+			os.remove("/tmp/preview.jpg")
 
 	def resetLabels(self):
 		try:
@@ -2301,10 +2283,7 @@ class KinoRu(Screen):
 				res = None
 			if res != None:
 				page = res.read()
-				if PY2:
-					file = open('/tmp/preview.jpg', 'w')
-				else:
-					file = open('/tmp/preview.jpg', 'wb')
+				file = open('/tmp/preview.jpg', 'wb')
 				file.write(page)
 				file.close()
 				self["kino"].hide()

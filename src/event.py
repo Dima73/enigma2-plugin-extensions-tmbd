@@ -22,7 +22,6 @@
 
 import array
 import time
-from six import PY2
 from .dvbstring import convertDVBUTF8, convertUTF8DVB
 
 
@@ -228,10 +227,7 @@ class Event:
 			textlen = len(text)
 			length = 5 + namelen + textlen			# max. length == 253 (or 255???)
 
-			if PY2:
-				sbuf = array.array('B', '\0' * (length + 2))	# +2 for tag and length bytes
-			else:
-				sbuf = array.array('B', b'\0' * (length + 2))	# +2 for tag and length bytes
+			sbuf = array.array('B', b'\0' * (length + 2))	# +2 for tag and length bytes
 			sbuf[0] = self.EIT_SHORT_EVENT_DESCRIPTOR
 			sbuf[1] = length
 			for i in range(2, 5):
@@ -261,10 +257,7 @@ class Event:
 			textlen = min(self.MAX_DESCRIPTOR_LOOP_LENGTH, len(text))
 			tablelen = len(table)
 			MAX_LEN = 247 - tablelen	# may be '249-tablelen'???
-			if PY2:
-				lastDescriptorNumber = (textlen + MAX_LEN - 1) / MAX_LEN - 1
-			else:
-				lastDescriptorNumber = (textlen + MAX_LEN - 1) // MAX_LEN - 1
+			lastDescriptorNumber = (textlen + MAX_LEN - 1) // MAX_LEN - 1
 			remainingTextLength = textlen - lastDescriptorNumber * MAX_LEN
 			while (lastDescriptorNumber + 1) * 256 + descriptorsLoopLength > self.MAX_DESCRIPTOR_LOOP_LENGTH:
 				lastDescriptorNumber -= 1
@@ -276,10 +269,7 @@ class Event:
 				curtext = table + text[descrIndex * MAX_LEN:descrIndex * MAX_LEN + curtextlen]
 				length = 6 + itemlen + curtextlen + tablelen	# max. length == 253 (or 255???)
 
-				if PY2:
-					ebuf = array.array('B', '\0' * (length + 2))	# +2 for tag and length bytes
-				else:
-					ebuf = array.array('B', b'\0' * (length + 2))	# +2 for tag and length bytes
+				ebuf = array.array('B', b'\0' * (length + 2))	# +2 for tag and length bytes
 				ebuf[0] = self.EIT_EXTENDED_EVENT_DESCRIPTOR
 				ebuf[1] = length
 				ebuf[2] = (descrIndex << 4) | lastDescriptorNumber
@@ -306,10 +296,7 @@ class Event:
 	def readFromFile(self, filename):
 		buffer = None
 		try:
-			if PY2:
-				buffer = array.array('B', open(filename, 'rb').read())
-			else:
-				buffer = array.array('B', open(filename, 'rb').read())
+			buffer = array.array('B', open(filename, 'rb').read())
 			self.__readFromBuffer(buffer)
 		except:
 			import traceback
@@ -320,16 +307,10 @@ class Event:
 
 	def saveToFile(self, filename):
 		try:
-			if PY2:
-				buffer = array.array('B', '\0' * 12)
-			else:
-				buffer = array.array('B', b'\0' * 12)
+			buffer = array.array('B', b'\0' * 12)
 			self.__saveToBuffer(buffer)
 			res = buffer.buffer_info()[1]
-			if PY2:
-				fd = open(filename, 'w')
-			else:
-				fd = open(filename, 'wb')
+			fd = open(filename, 'wb')
 			buffer.tofile(fd)
 			fd.flush()
 			fd.close()

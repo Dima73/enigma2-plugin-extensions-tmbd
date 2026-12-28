@@ -530,7 +530,7 @@ class Tag(PageElement):
             k, val = kval
             if val is None:
                 return kval
-            return (k, re.sub("&(#\d+|#x[0-9a-fA-F]+|\w+);",
+            return (k, re.sub(r"&(#\d+|#x[0-9a-fA-F]+|\w+);",
                               self._convertEntities, val))
         self.attrs = list(map(convert, self.attrs))
 
@@ -625,7 +625,7 @@ class Tag(PageElement):
         return self.decode(eventualEncoding=encoding)
 
     BARE_AMPERSAND_OR_BRACKET = re.compile("([<>]|"
-                                           + "&(?!#\d+;|#x[0-9a-fA-F]+;|\w+;)"
+                                           + r"&(?!#\d+;|#x[0-9a-fA-F]+;|\w+;)"
                                            + ")")
 
     def _sub_entity(self, x):
@@ -1158,7 +1158,7 @@ class BeautifulStoneSoup(Tag):
 
     MARKUP_MASSAGE = [(re.compile('(<[^<>]*)/>'),
                        lambda x: x.group(1) + ' />'),
-                      (re.compile('<!\s+([^<>]*)>'),
+                      (re.compile(r'<!\s+([^<>]*)>'),
                        lambda x: '<!' + x.group(1) + '>')
                       ]
 
@@ -1560,7 +1560,7 @@ class BeautifulSoup(BeautifulStoneSoup):
                                 NESTABLE_LIST_TAGS, NESTABLE_TABLE_TAGS)
 
     # Used to detect the charset in a META tag; see start_meta
-    CHARSET_RE = re.compile("((^|;)\s*charset=)([^;]*)", re.M)
+    CHARSET_RE = re.compile(r"((^|;)\s*charset=)([^;]*)", re.M)
 
     def extractCharsetFromMeta(self, attrs):
         """Beautiful Soup can detect a charset included in a META tag,
@@ -1926,10 +1926,10 @@ class UnicodeDammit:
                 pass
         except:
             xml_encoding_match = None
-        xml_encoding_re = '^<\?.*encoding=[\'"](.*?)[\'"].*\?>'.encode()
+        xml_encoding_re = rb'^<\?.*encoding=[\'"](.*?)[\'"].*\?>'
         xml_encoding_match = re.compile(xml_encoding_re).match(xml_data)
         if not xml_encoding_match and isHTML:
-            meta_re = '<\s*meta[^>]+charset=([^>]*?)[;\'">]'.encode()
+            meta_re = rb'<\s*meta[^>]+charset=([^>]*?)[;\'">]'
             regexp = re.compile(meta_re, re.I)
             xml_encoding_match = regexp.search(xml_data)
         if xml_encoding_match is not None:

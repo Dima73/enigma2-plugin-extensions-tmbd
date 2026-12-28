@@ -2,7 +2,6 @@
 from Components.Language import language
 from Tools.Directories import resolveFilename, SCOPE_PLUGINS, SCOPE_LANGUAGE
 from os import environ as os_environ
-from sys import version_info
 import gettext
 
 
@@ -22,11 +21,10 @@ def _(txt):
 localeInit()
 language.addCallback(localeInit)
 
-# Disable certificate verification on python 2.7.9
+# no certificate verification: the certificate stores of receivers are often outdated
 sslContext = None
-if version_info >= (2, 7, 9):
-	try:
-		import ssl
-		sslContext = ssl._create_unverified_context()
-	except:
-		pass
+try:
+	import ssl
+	sslContext = ssl._create_unverified_context()
+except (ImportError, AttributeError):
+	pass
