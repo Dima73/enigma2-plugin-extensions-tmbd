@@ -1,7 +1,14 @@
 # -*- coding: utf-8 -*-
 # Minimal TMDB API v3 client with the interface of tmdbsimple (only the calls
-# the plugin uses): no extra package is needed on the receiver.
-import requests
+# the plugin uses). python3-requests when installed, else urllib.
+import json
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+
+try:
+	import requests
+except ImportError:  # python3-requests missing: plain urllib for the TMDB API
+	requests = None
 
 API_KEY = ""
 USE_BEARER_AUTH = False  # True: API_KEY is a v4 read access token
@@ -11,12 +18,16 @@ REQUESTS_TIMEOUT = (5, 30)
 
 
 def _get(path, params):
-	params = {k: v for k, v in params.items() if v is not None}
+	params = {k: (str(v).lower() if isinstance(v, bool) else v) for k, v in params.items() if v is not None}
 	headers = {"Accept": "application/json"}
 	if USE_BEARER_AUTH:
 		headers["Authorization"] = "Bearer %s" % API_KEY
 	else:
 		params["api_key"] = API_KEY
+	if requests is None:
+		request = Request(f"{BASE_URL}{path}?{urlencode(params)}", headers=headers)
+		with urlopen(request, timeout=REQUESTS_TIMEOUT[1]) as response:  # raises HTTPError on 4xx / 5xx
+			return json.loads(response.read().decode("utf-8"))
 	session = REQUESTS_SESSION or requests
 	response = session.get(BASE_URL + path, params=params, headers=headers, timeout=REQUESTS_TIMEOUT)
 	response.raise_for_status()
