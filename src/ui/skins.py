@@ -39,16 +39,11 @@ C_ACCENT = "#00ffc107"
 C_TEXT = "#00f2f2f2"
 C_DIM = "#00a8b0b8"
 C_BASE = "#00101418"
+OPAQUE = {"panel": "#00141820", "card": "#001c2230", "bar": "#00000000"}  # opaque, no blending
 C_BLACK = "#00000000"
 TRANSPARENT = 'transparent="1"'
 NOWRAP = 'noWrap="1"'
 FONT = "Regular"
-
-PANEL_RGBA = {
-	"panel": (12, 15, 22, 196),
-	"card": (22, 26, 36, 220),
-	"bar": (0, 0, 0, 200),
-}
 
 
 def update_scale():
@@ -74,35 +69,6 @@ def _save(img, name):
 	if not exists(path):
 		img.save(path)
 	return path
-
-
-def make_panel(kind, width, height):
-	"""Rounded semi-transparent rectangle of the exact size. None without PIL."""
-	if Image is None or width <= 0 or height <= 0:
-		return None
-	name = f"{kind}_{width}x{height}.png"
-	if exists(f"{UI_CACHE}{name}"):
-		return f"{UI_CACHE}{name}"
-	img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
-	radius = 0 if kind == "bar" else max(2, px(12))
-	ImageDraw.Draw(img).rounded_rectangle((0, 0, width - 1, height - 1), radius=radius, fill=PANEL_RGBA.get(kind, PANEL_RGBA["panel"]))
-	return _save(img, name)
-
-
-def make_overlay(width, height):
-	"""Dark vignette over the backdrop: stronger on the left and at the bottom."""
-	if Image is None:
-		return None
-	name = f"overlay_{width}x{height}.png"
-	if exists(f"{UI_CACHE}{name}"):
-		return f"{UI_CACHE}{name}"
-	small = Image.new("RGBA", (96, 54))
-	pixels = small.load()
-	for y in range(54):
-		for x in range(96):
-			alpha = 150 + int(60 * (1 - x / 95.0) ** 2) + int(45 * (y / 53.0) ** 3)
-			pixels[x, y] = (8, 10, 16, min(240, alpha))
-	return _save(small.resize((width, height), Image.BILINEAR), name)
 
 
 def make_play(size):
@@ -146,8 +112,15 @@ def _panel_tag(match):
 	w, h = (int(v) for v in attrs["size"].split(","))
 	kind = attrs.get("kind", "panel")
 	z = attrs.get("z", "-3")
-	makers = {"overlay": lambda: make_overlay(w, h), "play": lambda: make_play(w), "logo": lambda: make_logo(w, h)}
-	path = makers.get(kind, lambda: make_panel(kind, w, h))()
+	# panels, bars and the backdrop shade are opaque eLabels: large semi-transparent PNGs
+	# (alphatest="blend") are decoded and blended by the CPU on every redraw on images
+	# without GPU drawing (OpenPLi): screens took 2-3 s to open and redrew like a shutter
+	if kind == "overlay":
+		return ""
+	if kind in OPAQUE:
+		return f'<eLabel position="{x},{y}" size="{w},{h}" backgroundColor="{OPAQUE[kind]}" zPosition="{z}"/>'
+	makers = {"play": lambda: make_play(w), "logo": lambda: make_logo(w, h)}
+	path = makers.get(kind, lambda: None)()
 	name = f' name="{attrs["name"]}"' if "name" in attrs else ""
 	if path:
 		tag = "widget" if name else "ePixmap"
