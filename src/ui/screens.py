@@ -808,7 +808,7 @@ class TmdbScreen(TmdbBase):
 		self.onClose.append(self.auto_timer.stop)
 
 	def start(self):
-		self["hint"].setText(_("CH+/-  < >: page   MENU: setup"))
+		self["hint"].setText(_("End of the list: next page   FF/REW: page"))
 		if self.text or self.results or self.mode != DEFAULT:
 			self.search()
 		else:
@@ -903,6 +903,7 @@ class TmdbScreen(TmdbBase):
 		return self.ref["media"] if self.mode in RELATED_LISTS else self.default_media
 
 	def got_results(self, data, error):
+		self.paging = False
 		if error is not None:
 			self.fail(error)
 			return
@@ -914,7 +915,9 @@ class TmdbScreen(TmdbBase):
 		media = self.list_media()
 		names = media_labels()
 		self.rows = [td.parse_search_result(r, media) for r in results if r.get("id")]
-		self["list"].set_entries([(td.result_label(r, names), i, r["vote"]) for i, r in enumerate(self.rows)])
+		index = len(self.rows) - 1 if getattr(self, "select_last", False) else 0
+		self.select_last = False
+		self["list"].set_entries([(td.result_label(r, names), i, r["vote"]) for i, r in enumerate(self.rows)], index)
 		if not self.rows:
 			self["overview"].setText("")
 			self.show_pic("cover", NO_COVER)
@@ -982,6 +985,46 @@ class TmdbScreen(TmdbBase):
 			self.session.open(TmdbScreenPerson, cover, row["id"], "0", PERSON)
 		else:
 			self.session.open(TmdbScreenMovie, row["title"], row["media"], cover, row["id"], self.save_filename, row["backdrop"])
+
+	# the list shows one TMDB page (20 results): at its end UP / DOWN / LEFT / RIGHT
+	# load the previous / next page, so all pages can be reached with the arrow keys
+	def can_page(self, delta):
+		target = self.page + delta
+		return self.total_pages > 1 and not self.results and 1 <= target <= self.total_pages
+
+	def at_end(self, last):
+		if not self.rows:
+			return False
+		index = self["list"].getSelectionIndex()
+		return index >= len(self.rows) - 1 if last else index <= 0
+
+	def page_at_end(self, delta):
+		"""Load the next / previous TMDB page when the selection is at the end of the list."""
+		if getattr(self, "paging", False):  # the page is still loading: no second request
+			return True
+		if self.at_end(delta > 0) and self.can_page(delta):
+			self.paging = True
+			self.page += delta
+			self.select_last = delta < 0
+			self.search()
+			return True
+		return False
+
+	def key_down(self):
+		if not self.page_at_end(1):
+			TmdbBase.key_down(self)
+
+	def key_up(self):
+		if not self.page_at_end(-1):
+			TmdbBase.key_up(self)
+
+	def key_right(self):
+		if not self.page_at_end(1):
+			TmdbBase.key_right(self)
+
+	def key_left(self):
+		if not self.page_at_end(-1):
+			TmdbBase.key_left(self)
 
 	def next_page(self):
 		if self.total_pages > 1 and not self.results:

@@ -166,9 +166,6 @@ msgstr "Narozen"
 msgid "Budget"
 msgstr "Rozpočet"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: stránka   MENU: nastavení"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: posun textu"
 
@@ -306,6 +303,9 @@ msgstr "Upravit hledání"
 
 msgid "Edit text to search for"
 msgstr "Upravit hledaný text"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Konec seznamu: další stránka   FF/REW: stránka"
 
 msgid "Ended"
 msgstr "Ukončeno"

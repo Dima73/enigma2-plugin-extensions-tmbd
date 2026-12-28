@@ -172,9 +172,6 @@ msgstr "Nascimento"
 msgid "Budget"
 msgstr "Orçamento"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: página   MENU: definições"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: deslocar o texto"
 
@@ -312,6 +309,9 @@ msgstr "Editar a pesquisa"
 
 msgid "Edit text to search for"
 msgstr "Editar texto a pesquisar"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Fim da lista: página seguinte   FF/REW: página"
 
 msgid "Ended"
 msgstr "Terminada"

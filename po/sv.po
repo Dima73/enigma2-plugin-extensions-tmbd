@@ -166,9 +166,6 @@ msgstr "Född"
 msgid "Budget"
 msgstr "Budget"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: sida   MENU: inställningar"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: rulla text"
 
@@ -306,6 +303,9 @@ msgstr "Redigera sökning"
 
 msgid "Edit text to search for"
 msgstr "Redigera söktexten"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Slutet av listan: nästa sida   FF/REW: sida"
 
 msgid "Ended"
 msgstr "Avslutad"

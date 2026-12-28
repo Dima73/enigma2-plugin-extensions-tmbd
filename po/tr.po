@@ -166,9 +166,6 @@ msgstr "Doğum"
 msgid "Budget"
 msgstr "Bütçe"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: sayfa   MENU: ayarlar"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: metni kaydır"
 
@@ -306,6 +303,9 @@ msgstr "Aramayı düzenle"
 
 msgid "Edit text to search for"
 msgstr "Aranacak metni düzenle"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Liste sonu: sonraki sayfa   FF/REW: sayfa"
 
 msgid "Ended"
 msgstr "Sona erdi"

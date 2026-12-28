@@ -166,9 +166,6 @@ msgstr "Γέννηση"
 msgid "Budget"
 msgstr "Προϋπολογισμός"
 
-msgid "CH+/-  < >: page   MENU: setup"
-msgstr "CH+/-  < >: σελίδα   MENU: ρυθμίσεις"
-
 msgid "CH+/-: scroll text"
 msgstr "CH+/-: κύλιση κειμένου"
 
@@ -306,6 +303,9 @@ msgstr "Επεξεργασία αναζήτησης"
 
 msgid "Edit text to search for"
 msgstr "Επεξεργασία κειμένου αναζήτησης"
+
+msgid "End of the list: next page   FF/REW: page"
+msgstr "Τέλος λίστας: επόμενη σελίδα   FF/REW: σελίδα"
 
 msgid "Ended"
 msgstr "Ολοκληρώθηκε"
